@@ -2,15 +2,40 @@ See also [[Juptyer Lab Tips]]
 
 ## One-time setup
 
+You will need to do the following before you can use jupyter on the cluster for the first time.
+
 1. Install/Active your python environment [(see here)](https://github.com/kuochuanpan/fomalhaut/wiki/Python)
 
 2. Install Jupyterlab: `conda install -c conda-forge jupyterlab`
 
+You can install jupyterlab into the base conda environment, and/or into any other conda environment you prefer.
+
 ## Running a Jupyter Lab Server using SLURM
 
-This is the preferred way to use jupyter lab on the cluster.
+This is the best-practice way to use jupyter lab on the cluster. 
 
-See also [[Juptyer Lab Tips]]
+First, on the cluster login node, create a job script by copying the following example. This could be called `jupyter-slurm.sh` and live under `~/jupyter`. Note that (by default) log files will be written to the same place as this job script.
+
+```bash
+#!/bin/bash
+#SBATCH --partition mem
+#SBATCH --nodelist m01
+#SBATCH --nodes 1
+#SBATCH --ntasks-per-node 2
+#SBATCH --mem-per-cpu 32G
+#SBATCH --job-name jupyter
+#SBATCH --output jupyter-%J.log
+
+module load python
+source activate mypy
+cd $HOME
+jupyter lab --no-browser --port $MY_PORT_NUMBER
+```
+
+This example requests 32GB of RAM and 2 cores. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. 
+
+If you're happy to over-write the log file every time you start a new server, you can remove the `-%J` from the last `#SBATCH` command.
+
 
 ## One-time setup
 
