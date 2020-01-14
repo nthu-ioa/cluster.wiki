@@ -40,6 +40,13 @@ python do_something.py
 
 #### Array jobs
 
+```
+#SBATCH --array=1-10
+#SBATCH -o job.%A.%a.out
+#SBATCH -e job.%A.%a.err
+```
+
+Each instance of the job will have `$SLURM_ARRAY_TASK_ID` set individually (in this example, from 1 to 10).
 
 ### Torque-to-Slurm
 
