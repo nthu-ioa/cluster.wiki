@@ -8,7 +8,7 @@ Submit a job script: `sbatch my_job.sh`
 
 See `sbatch --help` or `srun --help` for the options to request different resources.
 
-`scancel 12345`
+Kill a job using its job ID: `scancel 12345`
 
 ### Interactive jobs
 
