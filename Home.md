@@ -1,6 +1,8 @@
 # CICA Cluster
 
-[[Technical description|cluster-spec]] of the cluster
+Welcome to the CICA cluster, operated by NTHU IoA.
+
+ * [[Technical description|cluster-spec]] of the cluster
 
 ## Software and Environment Modules
 
