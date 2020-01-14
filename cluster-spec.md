@@ -1,5 +1,3 @@
-# Technical Specification
-
 ## Operating System
 
 Centos 7
