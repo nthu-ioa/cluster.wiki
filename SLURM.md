@@ -15,11 +15,13 @@ Kill a job using its job ID: `scancel 12345`
 The important things are: single node, get a terminal with `--pty`, start a shell (zsh in these examples).
 
 Single node, 8 logical cores for 1 hour:
+
 `srun --nodes=1 --ntasks-per-node=8 --time=1:00:00 --pty zsh`
 
 Some options can be shortened, e.g. `-N1` instead of `--nodes=1` (see `srun --help`).
 
 Specify a partition and request a specific amount of RAM:
+
 `srun -N1 --ntasks-per-node=1 --time=1:00:00 --mem=32GB -p mem --pty zsh`
 
 ### Environment variables
