@@ -35,9 +35,16 @@ cd $HOME
 jupyter lab --no-browser --port {MY PORT NUMBER}
 ```
 
-This example requests 32GB of RAM and 2 cores. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. 
+This example requests 32GB of RAM and 2 cores. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. The `cd $HOME` line is just to set the root of the file tree in jupyterlab to something more useful than the directory where your job script lives.
 
 If you're happy to over-write the log file every time you start a new server, you can remove the `-%J` from the last `#SBATCH` command.
+
+Submit this job script, verify that the job is running on the cluster and check its slurm JOB_ID. For example:
+```bash
+sbatch jupyter-server.sh
+squeue
+```
+Your job will now stay running until you kill it with `scancel {JOB ID}`. 
 
 Now, on your local machine, connect to the jupyter server with an SSH tunnel as follows
 
