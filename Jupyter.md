@@ -41,7 +41,7 @@ If you're happy to over-write the log file every time you start a new server, yo
 
 Submit this job script, verify that the job is running on the cluster and check its slurm JOB_ID. For example:
 ```bash
-sbatch jupyter-server.sh
+sbatch jupyter-slurm.sh
 squeue
 ```
 Your job will now stay running until you kill it with `scancel {JOB ID}`. 
