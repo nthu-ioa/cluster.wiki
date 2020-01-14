@@ -2,7 +2,9 @@
 
 ### Basic commands
 
-`sbatch my_job.sh`
+Inspect the state of the queues: `squeue`
+
+Submit a job script: `sbatch my_job.sh`
 
 See `sbatch --help` or `srun --help` for the options to request different resources.
 
