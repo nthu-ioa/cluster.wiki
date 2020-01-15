@@ -1,0 +1,28 @@
+# GCC
+
+## What do command line flags to gcc expand into?
+
+Use a combination of `-Q` and `--help={topic}`. See the manpage for values of `{topic}`
+
+From the manpage:
+```
+If the -Q option appears on the command line before the --help= option, then the descriptive text displayed by --help= is changed.  Instead of describing the displayed options, an indication is given as to whether the option is enabled, disabled or set to a specific value (assuming that the compiler knows this at the point where the --help= option is used).
+```
+
+To check what `-march=native` actually implies: <br>
+`gcc -march=native -Q --help=target | grep -- '-march=' |cut -f3`
+
+On login node: `skylake-avx512` <br>
+On gXX nodes: `skylake-avx512`
+
+Likewise for `-mtune`: <br>
+`gcc -march=native -Q --help=target | grep -- '-tune=' |cut -f3`
+
+On login node: `skylake-avx512` <br>
+On gXX nodes: `skylake-avx512`
+
+So `--march=native` gets the right thing in `--mtune`.
+
+## Cross-compiling on login nodes
+
+It is fine to compile with `--march=native` on the login node and run on the gXX or cXX nodes, as shown above.
