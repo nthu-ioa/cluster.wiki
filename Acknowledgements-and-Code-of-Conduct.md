@@ -30,5 +30,5 @@ Users must contact an administrator as soon as possible if they know of:
 * a serious security flaw or other vulnerability on the cluster.
 
 Users must:
-* Respect the SOPs on [[User Guidelines and Protocols]];
+* Respect the SOPs under [[User Policy and Best Practice]];
 * Treat fellow users with courtesy and respect their privacy.
