@@ -4,6 +4,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Getting started and important information
 
+ * [Connect to the cluster|Cluster-Login](https://github.com/kuochuanpan/fomalhaut/wiki/Connect-to-the-Fomalhaut-Cluster)
  * [[Technical description|Cluster-Specification]] of the cluster
  * [[Software|Cluster-Software]] installed on the cluster, and how to use it (Modules)
  * [[The batch queue system|SLURM]] (SLURM)
@@ -11,7 +12,6 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Tutorials
 * [Tutorial lectures](https://github.com/kuochuanpan/fomalhaut/wiki/Tutorial-Lectures)
-* [Connect to the cluster](https://github.com/kuochuanpan/fomalhaut/wiki/Connect-to-the-Fomalhaut-Cluster)
 * [Use Oh-my-zsh shell](https://github.com/kuochuanpan/fomalhaut/wiki/Use-Oh-my-zsh-shell)
 * [VIM as your IDE](https://github.com/kuochuanpan/fomalhaut/wiki/Improve-your-VIM)
 * [Run FLASH jobs](https://github.com/kuochuanpan/fomalhaut/wiki/Run-FLASH)
