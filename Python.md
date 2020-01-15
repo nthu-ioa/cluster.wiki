@@ -1,5 +1,3 @@
-# Python
-
 ## Quickstart
 
 Load the python module: `module load python` <br>
