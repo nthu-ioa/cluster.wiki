@@ -8,7 +8,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
  * [[Technical description|Cluster-Specification]] of the cluster
  * [[Software|Cluster-Software]] installed on the cluster, and how to use it (Modules)
  * [[The batch queue system|SLURM]] (SLURM)
- * [[[User Policy and Best Practice|User policy and best practice]]
+ * [[User Policy and Best Practice|User policy and best practice]]
  * [[Acknowledging the cluster and user code of conduct|Acknowledgements-and-Code-of-Conduct]]
 
 ## Tutorials
