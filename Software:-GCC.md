@@ -1,5 +1,3 @@
-# GCC
-
 ## What do command line flags to gcc expand into?
 
 Use a combination of `-Q` and `--help={topic}`. See the manpage for values of `{topic}`
