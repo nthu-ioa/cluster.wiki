@@ -4,7 +4,7 @@ See also [[Juptyer Lab Tips|Jupyter-Lab-Tips]].
 
 You will need to do the following before you can use jupyter on the cluster for the first time.
 
-1. Install and activate your python conda environment [(see here)](https://github.com/kuochuanpan/fomalhaut/wiki/Python)
+1. Install and activate your python conda environment: see [[Python]].
 
 2. Install Jupyterlab: `conda install -c conda-forge jupyterlab`
 
