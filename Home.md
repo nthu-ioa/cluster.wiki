@@ -13,7 +13,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Contacts
 
-The following faculty serve as cluster administrators:
+The following people serve as cluster administrators on behalf of the IoA faculty:
  * Kuo-Chuan Pan
  * Andrew Cooper
 
