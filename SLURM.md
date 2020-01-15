@@ -1,4 +1,4 @@
-# SLURM
+The batch queue system on our cluster is called SLURM. This manages the resources allocated to jobs running on the compute nodes.
 
 ### Basic commands
 
