@@ -52,6 +52,8 @@ Each instance of the job will have `$SLURM_ARRAY_TASK_ID` set individually (in t
 
 ### Torque-to-Slurm
 
+* [[Old instructions for Torque|queues-torque]]
+
 https://hpcc.usc.edu/support/documentation/pbs-to-slurm/
 
 #### Important things about Slurm if you're used to Torque
