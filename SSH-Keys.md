@@ -1,0 +1,43 @@
+An ssh key is much more secure than using a password alone. If you use ssh-agent, you can also avoid having to type a password at all.
+
+On your local machine:
+
+`ssh-keygen -t rsa` and follow the instructions. Please don't leave the passphrase empty! You can choose the same password as your fomalhaut account password, but it's more secure if you don't (a good passphrase is an *easy-to-remember* phrase made up of multiple letters, numbers, symbols and spaces, e.g. "4000 angstrom break!").
+
+After this you should have a file `~/.ssh/id_rsa.pub` on your machine.
+
+The following one-line command adds the contents of your `~/.ssh/id_rsa.pub` file to a file called `~/.ssh/authorized_keys` in your fomalhaut homespace. 
+
+`cat ~/.ssh/id_rsa.pub | ssh [USERNAME]@fomalhaut.astr.nthu.edu.tw "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >>  ~/.ssh/authorized_keys"`
+
+Once you have done this, you will be asked for your passphrase (rather than your original password) whenever you log in to the cluster from your machine.
+
+If you have several machines that you use to access the cluster, you can follow the steps above for each of them. Alternatively, you can copy the id_rsa file (not id_rsa.pub) to "~/.ssh" on all the machines you log in from (although this is not good security practice).
+
+ssh-agent can remember your passphrase until you log out of your local machine, so you don't have to type it every time you connect. Starting ssh-agent uses a strange syntax:
+```
+eval "$(ssh-agent -s)"
+```
+
+Once you've started ssh agent, you need to add your key. It will ask for your passphrase.
+```
+ssh-add ~/.ssh/id_rsa
+```
+
+After this, you won't be asked for the passphrase when you connect to fomalhaut.
+
+### Mac-OS
+
+If you use a mac, you will need to add this to your `~/.ssh/config`
+```
+Host *
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_rsa
+```
+
+And call `ssh-add` with a `-K` option:
+```
+ssh-add -K ~/.ssh/id_rsa
+```
+
