@@ -1,5 +1,3 @@
-# Cluster Software
-
 ## Environment Modules
 
 The cluster uses Environment Modules ('Modules' for short). This system lets users make quick and reversible changes to variables like `PATH` using simple commands. This makes it easy to install different versions of the same software on the cluster and switch between them, without conflicts.
