@@ -21,7 +21,7 @@ Users must not:
 * Use the cluster for resource-intensive research projects not related to their work at IoA (for example, running computations for your friends in other universities, unless you will be a named collaborator on their papers -- consult a member of faculty if you are unsure about this).
 * Use the cluster for any other purposes not compatible with the regulations of the University;
 * Exploit security vulnerabilities or knowingly install malicious software on the cluster;
-* Share their account password, SSH keys or other login credentials with anyone;
+* Share their account password, SSH keys or other login credentials with anyone.
 
 Users must contact an administrator as soon as possible if they know of:
 * a violation of this code of conduct or other misuse of the cluster resources;
@@ -29,4 +29,4 @@ Users must contact an administrator as soon as possible if they know of:
 
 Users must:
 * Respect the SOPs on [[User Guidelines and Protocols]];
-* Treat fellow users with courtesy and respect their privacy;
+* Treat fellow users with courtesy and respect their privacy.
