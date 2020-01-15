@@ -11,6 +11,12 @@ Welcome to the CICA cluster, operated by NTHU IoA.
  * [[User policy and best practice|User Policy and Best Practice]]
  * [[Acknowledging the cluster and user code of conduct|Acknowledgements-and-Code-of-Conduct]]
 
+## Contacts
+
+The following faculty serve as cluster administrators:
+ * Kuo-Chuan Pan
+ * Andrew Cooper
+
 ## Tutorials
 * [Tutorial lectures](https://github.com/kuochuanpan/fomalhaut/wiki/Tutorial-Lectures)
 * [Use Oh-my-zsh shell](https://github.com/kuochuanpan/fomalhaut/wiki/Use-Oh-my-zsh-shell)
