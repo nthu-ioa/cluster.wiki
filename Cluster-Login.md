@@ -1,9 +1,9 @@
 To connect to the cluster:
 
-1. Contact Kuo-Chuan to request an account and password
-2. run `ssh -XY your_account_name@fomalhaut.astr.nthu.edu.tw`
+1. Contact Kuo-Chuan or Andrew to request an account and password
+1. Run `ssh -XY your_account_name@fomalhaut.astr.nthu.edu.tw`
 
-You should see this screen
+You should see this screen:
 ```
 ********************************************************
 
@@ -31,6 +31,6 @@ ______                    _ _                 _
 4. (only the first time) Change your password by typing the command `passwd`
 5. Enjoy coding!
 
-*NOTE*: your IP will be banned forever if you fail to log on 5 times.
+*NOTE*: to protect against hacking attempts, your IP address will be banned if you fail to log on 5 times in a short period. If this happens, contact an administrator.
 
 You can also log in using [[ssh keys|SSH Keys]].
