@@ -12,6 +12,8 @@ and National Tsing Hua University.
 ```
 
 ## Code of Conduct [DRAFT]
+*Last updated: 15th Jan 2020*
+
 
 By opening an account on the cluster, you agree to the following basic rules. These apply to all users, regardless of their seniority or affiliation, and including the administrators, collaborators and external engineers. Violations of these rules will lead to sanctions.
 
