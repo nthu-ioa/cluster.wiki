@@ -1,4 +1,4 @@
-See also [[Juptyer Lab Tips]]
+See also [[Juptyer Lab Tips|Jupyter-Lab-Tips]].
 
 ## One-time setup
 
