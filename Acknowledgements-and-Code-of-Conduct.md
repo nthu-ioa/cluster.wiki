@@ -11,3 +11,22 @@ Education of Taiwan, the Ministry of Science and Technology of Taiwan,
 and National Tsing Hua University.
 ```
 
+## Code of Conduct [DRAFT]
+
+By opening an account on the cluster, you agree to the following basic rules. These apply to all users, regardless of their seniority or affiliation, and including the administrators, collaborators and external engineers. Violations of these rules will lead to sanctions.
+
+Users must not:
+* Use the cluster for unethical purposes (including but not limited to hacking or denial-of-service attacks inside or outside the cluster, bitcoin mining, illegal downloads);
+* Use the cluster for resource-intensive personal activities, especially those involving the network (including but not limited to gaming, legal downloads unrelated to work, hosting websites).
+* Use the cluster for resource-intensive research projects not related to their work at IoA (for example, running computations for your friends in other universities, unless you will be a named collaborator on their papers -- consult a member of faculty if you are unsure about this).
+* Use the cluster for any other purposes not compatible with the regulations of the University;
+* Exploit security vulnerabilities or knowingly install malicious software on the cluster;
+* Share their account password, SSH keys or other login credentials with anyone;
+
+Users must contact an administrator as soon as possible if they know of:
+* a violation of this code of conduct or other misuse of the cluster resources;
+* a serious security flaw or other vulnerability on the cluster.
+
+Users must:
+* Respect the SOPs on [[User Guidelines and Protocols]];
+* Treat fellow users with courtesy and respect their privacy;
