@@ -30,4 +30,3 @@ The following people serve as cluster administrators on behalf of the IoA facult
 * [Transfer data from/to fomalhaut](https://github.com/kuochuanpan/fomalhaut/wiki/Data-transfer)
 * [Make simulation movies](https://github.com/kuochuanpan/fomalhaut/wiki/Make-movie-from-frames)
 * [[GCC Usage|GCC-Usage]]
-* [[Installing software (for admins)|Installing-Software-Admin]]
