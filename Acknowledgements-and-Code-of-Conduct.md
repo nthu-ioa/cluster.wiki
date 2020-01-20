@@ -19,7 +19,7 @@ By opening an account on the cluster, you agree to the following basic code of c
 
 Users must never:
 * Use the cluster for illegal or unethical purposes (including but not limited to unauthorized access, hacking or denial-of-service attacks, cryptocurrency mining, illegal downloads);
-* Use the cluster for resource-intensive personal activities, especially those involving the network (including but not limited to gaming, digital rendering, video encoding, legal downloads unrelated to work, hosting websites).
+* Use the cluster for resource-intensive personal activities, especially those involving the network (including but not limited to gaming, digital rendering, audio/video encoding, legal downloads unrelated to work, hosting websites).
 * Use the cluster for resource-intensive research projects not related to their work at IoA, unless given permission (for example, stock market analysis, or running physics computations for your friends in other universities without being a named collaborator on their papers -- consult a member of faculty if you are unsure about a specific case).
 * Use the cluster for any other purposes not compatible with the regulations of the University;
 * Exploit security vulnerabilities or knowingly install malicious software on the cluster;
