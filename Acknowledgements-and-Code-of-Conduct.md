@@ -15,7 +15,7 @@ and National Tsing Hua University.
 *Last updated: 15th Jan 2020*
 
 
-By opening an account on the cluster, you agree to the following basic code of conduct. This applies to all users, regardless of their seniority or affiliation, including the administrators, collaborators and external engineers. Violations of this code will lead to restriction of your account.
+By opening an account on the cluster, you agree to the following basic code of conduct. This applies to all users, regardless of their seniority or affiliation, including the administrators and collaborators. Violations of this code will lead to restriction of your account.
 
 Users must never:
 * Use the cluster for illegal or unethical purposes (including but not limited to hacking or denial-of-service attacks inside or outside the cluster, cryptocurrency mining, illegal downloads);
