@@ -17,6 +17,10 @@ The following people serve as cluster administrators on behalf of the IoA facult
  * Kuo-Chuan Pan
  * Andrew Cooper
 
+## Further information
+
+* [[Python]]
+
 ## Tutorials
 * [Tutorial lectures](https://github.com/kuochuanpan/fomalhaut/wiki/Tutorial-Lectures)
 * [Use Oh-my-zsh shell](https://github.com/kuochuanpan/fomalhaut/wiki/Use-Oh-my-zsh-shell)
