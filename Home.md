@@ -19,7 +19,7 @@ The following people serve as cluster administrators on behalf of the IoA facult
 
 ## Further information
 
-* [[Python|Python and Conda]]
+* [[Python and Conda|Python]]
 
 ## Tutorials
 * [Tutorial lectures](https://github.com/kuochuanpan/fomalhaut/wiki/Tutorial-Lectures)
