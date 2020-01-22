@@ -35,22 +35,29 @@ ______                    _ _                 _
 
 You can also log in using [[ssh keys|SSH Keys]].
 
-### Timeouts and SSH shortcut
+### SSH configuration
 
-If you experience frequent timeouts, try adding the following to the top of your `~/.ssh/config` file:
-```
-Host *
-ServerAliveInterval 10
-ServerAliveCountMax 120
-```
-(this extends the timeout interval for all Hosts defined in your `.ssh/config`. If you prefer, you can create an entry for fomalhaut only:
-
+You can customize ssh connections to individual hosts by adding entries in `~/.ssh/config` file. For example, to define a shortcut to connect to fomalhaut, define a Host called fomalhaut by adding the following lines:
 ```
 Host fomalhaut
 HostName fomalhaut.astr.nthu.edu.tw
 User {your username here}
 ```
-and add the two lines above.
+After adding these lines, you can connect by typing `ssh fomalhaut` rather than `ssh user@fomalhaut.astr.nthu.edu.tw`.
+ 
+### Timeouts
 
-The `Host` and `HostName` lines allow you to connect by typing `ssh fomalhaut` rather than `ssh user@fomalhaut.astr.nthu.edu.tw`.
+If you experience frequent timeouts, define a Host in `~/.ssh/config` as above and add the following two lines:
+```
+ServerAliveInterval 10
+ServerAliveCountMax 120
+```
+
+If you prefer, you can extend the timeouts for *all* hosts in your `~/.ssh/config` by adding these lines to a generic host, as follows:
+```
+Host *
+ServerAliveInterval 10
+ServerAliveCountMax 120
+```
+
 
