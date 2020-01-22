@@ -35,7 +35,7 @@ ______                    _ _                 _
 
 You can also log in using [[ssh keys|SSH Keys]].
 
-### Timeouts
+### Timeouts and SSH shortcut
 
 If you experience frequent timeouts, try adding the following to the top of your `~/.ssh/config` file:
 ```
