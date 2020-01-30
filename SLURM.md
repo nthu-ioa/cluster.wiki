@@ -40,6 +40,19 @@ source activate mycondaenvironment
 python do_something.py
 ```
 
+### Information about jobs
+
+While the job is running, use squeue.
+
+After the job has run, use `sacct`. This will only be available for ~5 minutes after the job has completed.
+
+If you know the job ID, you can get essential information using:
+```
+seff JOBID
+```
+even when the job no longer shows up in `sacct`.
+
+
 #### Array jobs
 
 ```
