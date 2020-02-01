@@ -54,15 +54,20 @@ python do_something.py
 
 ### Information about jobs
 
-While the job is running, use squeue.
+While the job is running, use squeue for an overview.
+
+Use sstat for details on resource usage:
+```
+sstat -o JobID,MaxRSS,AveRSS,MaxPages,AvePages,AveCPU,MaxDiskRead,MaxDiskWrite 173
+```
 
 After the job has run, use `sacct`. This will only be available for ~5 minutes after the job has completed.
 
-If you know the job ID, you can get essential information using:
+If you know the job ID, you can get a nice summary of essential information for completed jobs using:
 ```
 seff JOBID
 ```
-even when the job no longer shows up in `sacct`.
+This will work even when the job no longer shows up in `sacct`.
 
 
 #### Array jobs
