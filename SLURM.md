@@ -10,7 +10,7 @@ Inspect the state of the queues: `squeue`
 
 ```bash
 fomalhaut> squeue
-           JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
                173       mem      zsh apcooper  R   15:57:57      1 m01
 ```
 
