@@ -67,20 +67,6 @@ even when the job no longer shows up in `sacct`.
 
 Each instance of the job will have `$SLURM_ARRAY_TASK_ID` set individually (in this example, from 1 to 10).
 
-### Torque-to-Slurm
+### Moving to Slurm from Torque
 
-* [[Old instructions for Torque|queues-torque]]
-
-https://hpcc.usc.edu/support/documentation/pbs-to-slurm/
-
-#### Important things about Slurm if you're used to Torque
-
-* What Torque calls "queues" (`-q`), Slurm calls "partitions" (`-p`); the option `-q` to `srun` does something else.
-
-* Slurm jobs inherit the environment variables of the shell that they are submitted from (including those added with module commands). If you want a clean environment, use the option `#SBATCH --export=NONE` in your job script. If you just want a clean set of modules, remember to call `module purge` in your script. 
-
-* With Slurm, the working directory when the job starts is the directory of the job script (not the current working directory when you submit, not your home directory).
-
-* With Slurm, the commands to inspect the queues, submit jobs etc. work on the nodes too, so running jobs can call them.
-
-* Slurm can understand torque scripts (with #PBS options). It's probably better not to rely on this, especially if your #PBS options are complicated.
+This is mostly just a matter of translating names for batch scripts and environment variables. See our [[wiki page with some tips|Torque to Slurm]].
