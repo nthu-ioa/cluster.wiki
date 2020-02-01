@@ -1,5 +1,9 @@
 The batch queue system on our cluster is called SLURM. This manages the resources allocated to jobs running on the compute nodes.
 
+### Other examples / tutorials
+
+* https://helpdesk.strw.leidenuniv.nl/wiki/doku.php?id=slurm_tutorial
+
 ### Basic commands
 
 Inspect the state of the queues: `squeue`
