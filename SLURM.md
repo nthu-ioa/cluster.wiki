@@ -8,6 +8,13 @@ The batch queue system on our cluster is called SLURM. This manages the resource
 
 Inspect the state of the queues: `squeue`
 
+```
+           JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+               173       mem      zsh apcooper  R   15:57:57      1 m01
+```
+
+Keywords: jobs have a JOBID and NAME. They run on PARTITIONS. Partitions are groups of NODES.
+
 Submit a job script: `sbatch my_job.sh`
 
 See `sbatch --help` or `srun --help` for the options to request different resources.
@@ -16,7 +23,7 @@ Kill a job using its job ID: `scancel 12345`
 
 ### Interactive jobs
 
-The important things are: single node, get a terminal with `--pty`, start a shell (zsh in these examples).
+The important things are: use a single node, get a terminal with `--pty`, start a shell (zsh in these examples).
 
 Single node, 8 logical cores for 1 hour:
 
