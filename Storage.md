@@ -1,5 +1,9 @@
-`/cluster/home/username`: small, valuable files, e.g. code.
+`/cluster/home/username`: small amounts of valuable data, e.g. code.
 
-`/data/username`: large files, output of compute jobs, log files.
+`/data/username`: large amounts of data, large files, output of compute jobs, log files.
 
-Please avoid writing from the compute nodes to `/cluster/home/`! This slows down everyone else's access, both to the network and to the disk.
+Please avoid long-running/frequent writes and reads from the compute nodes to `/cluster/home/`! 
+
+`/cluster/home` is served from fomalhaut, which means that heavy IO traffic to `home` slows down the network and disk access for everyone. The `/data` disks have a dedicated server that can handle heavier IO loads without disrupting the rest of the network.
+
+Please send the output of your compute jobs, *including log files*, to `/data`.
