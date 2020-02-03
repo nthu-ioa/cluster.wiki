@@ -29,7 +29,6 @@ The following people serve as cluster administrators on behalf of the IoA facult
 * [Run FLASH jobs](https://github.com/kuochuanpan/fomalhaut/wiki/Run-FLASH)
 * Run gamer2 (w/wo GPUs)
 * [Run MESA](https://github.com/kuochuanpan/fomalhaut/wiki/Run-MESA-simulation)
-* [Activate your Python environment](https://github.com/kuochuanpan/fomalhaut/wiki/Python)
 * [yt tutorial](https://github.com/kuochuanpan/yt-tutorial)
 * [Transfer data from/to fomalhaut](https://github.com/kuochuanpan/fomalhaut/wiki/Data-transfer)
 * [Make simulation movies](https://github.com/kuochuanpan/fomalhaut/wiki/Make-movie-from-frames)
