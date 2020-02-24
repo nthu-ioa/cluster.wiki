@@ -36,6 +36,19 @@ Specify a partition and request a specific amount of RAM:
 
 `srun -N1 --ntasks-per-node=1 --time=1:00:00 --mem=32GB -p mem --pty zsh`
 
+### Logs
+
+By default, STDOUT and STDERR are combined into one log stream. To specify a file for this log:
+```
+#SBATCH -o %x.%a.out
+```
+The `%x` will be replaced with the job name, and the `%a` will be replaced with the job id (see also below). You don't have to use these wildcards (e.g. `-o mylogfile.out` is fine) they can be helpful (for example if you don't want to overwrite old logs with new ones).
+
+To write STDERR to a separate file, add:
+```
+#SBATCH -e %x.%a.err
+```
+
 ### Environment variables
 
 ### Example job scripts
