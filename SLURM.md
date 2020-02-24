@@ -81,7 +81,9 @@ The basic syntax for a 10-element array job is:
 ```
 #SBATCH --array=0-9
 ```
-Of course, you could also call `sbatch` as `sbatch --array=0-9`, rather than put this line in the jobscript.
+Of course, you could also call `sbatch` as `sbatch --array=0-9`, rather than put this line in the jobscript. The indices can be anything you like, for example:
+
+`sbatch --array=88,99,888,999`
 
 Access the job ID and array index within other `sbatch` commands using wildcards. For example, to write a separate log file for each element of the array, give the logs unique names as follows:
 ```
