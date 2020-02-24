@@ -1,0 +1,1 @@
+If you're having trouble with shell script syntax, https://www.shellcheck.net/ might be helpful.
