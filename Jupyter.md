@@ -17,7 +17,7 @@ This is the best-practice way to use jupyter lab on the cluster.
 First, on the cluster login node, create a job script by copying the following example. This could be called `jupyter-slurm.sh` and live under `~/jupyter`. Note that (by default) log files will be written to the same place as this job script.
 
 * You need to replace `{MY PORT NUMBER}` with a valid port number (the default is 8888, but you should choose a favorite number between 8888 and 9999). 
-* The line `source activate {MY CONDA ENVIRONMENT}` only applies if you want to start jupyter in a specific conda environment. Note that, if you follow the environment kernel tip on [[Juptyer Lab Tips]], you can switch environments within the jupyter session: you certainly don't need this line in that case.
+* The line `source activate {MY CONDA ENVIRONMENT}` only applies if you want to start jupyter in a specific conda environment. Note that, if you follow the environment kernel tip on [[Jupyter Lab Tips]], you can switch environments within the jupyter session: you certainly don't need this line in that case.
 
 ```bash
 #!/bin/bash
