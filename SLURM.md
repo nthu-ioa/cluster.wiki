@@ -59,10 +59,11 @@ To write STDERR to a separate file, add:
 
 ### Example job scripts
 
-```zsh
-#!/bin/zsh
+```bash
+#!/bin/bash
 #SBATCH --ntasks=8 
 #SBATCH --time=01:00:00
+#SBATCH --mem=32G
 
 module purge
 module load python
@@ -70,6 +71,8 @@ source activate mycondaenvironment
 
 python do_something.py
 ```
+
+You are encouraged to write your job scripts in bash if possible (currently you may run into trouble loading modules if you use other shells).
 
 ### Information about jobs
 
