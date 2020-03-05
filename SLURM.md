@@ -1,12 +1,14 @@
-The batch queue system on our cluster is called SLURM. This manages the resources allocated to jobs running on the compute nodes.
+The batch queue system on our cluster is called Slurm. This manages the resources allocated to jobs running on the compute nodes. Slurm replaces the previous system we used (called Torque/PBS).
 
-### Other examples / tutorials
+### Other examples / tutorials for Slurm
+
+There is lots of useful information about Slurm on the web.
 
 * https://helpdesk.strw.leidenuniv.nl/wiki/doku.php?id=slurm_tutorial
 
 ### Basic commands
 
-Inspect the state of the queues: `squeue`
+Inspect the current state of the queues: `squeue`
 
 ```bash
 fomalhaut> squeue
@@ -49,9 +51,11 @@ To write STDERR to a separate file, add:
 #SBATCH -e %x.%a.err
 ```
 
-**TIP:** Please write your *logs* to the `/data` filesystem rather than `/cluster/home` as well as the output from your code!
+**IMPORTANT:** Please write your *logs* into the `/data` filesystem rather than `/cluster/home`!
 
 ### Environment variables
+
+`sbatch` sets lots of useful environment variables that allow your jobs to learn about the Slurm environment they're running in: https://slurm.schedmd.com/sbatch.html#lbAK
 
 ### Example job scripts
 
