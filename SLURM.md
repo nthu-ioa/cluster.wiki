@@ -67,12 +67,50 @@ To write STDERR to a separate file, add:
 
 module purge
 module load python
-source activate mycondaenvironment
 
 python do_something.py
 ```
 
 You are encouraged to write your job scripts in bash if possible (currently you may run into trouble loading modules if you use other shells).
+
+#### Note on conda environments
+
+If you want to use a conda environment, the following will work:
+
+```bash
+#!/bin/bash
+#SBATCH --ntasks=8 
+#SBATCH --time=01:00:00
+#SBATCH --mem=32G
+
+module purge
+module load python
+source activate mycondaenvironment
+
+python do_something.py
+```
+
+**However**, this will break if it is _submitted_ from a shell in which a conda environment is already activated. The reason for this is complicated (it has to do with how slurm propagates environment variables).
+
+The following version should always work (if you use the bash shell):
+
+```bash
+#!/bin/bash
+#SBATCH --ntasks=8 
+#SBATCH --time=01:00:00
+#SBATCH --mem=32G
+#SBATCH --export=NONE
+
+source ~/.bash_profile
+
+module purge
+module load python
+source activate mycondaenvironment
+
+python do_something.py
+```
+
+The `#SBATCH --export=NONE` line stops slurm propagating _any_ environment variables from the submitting shell. Slurm does not start a login shell, so you have to explicitly source any configuration files that you need to set up your environment. For example, I define custom MODULEPATHs in my `~/.bash_profile`, so I need to `source ~/.bash_profile` in the slurm job script.
 
 ### Information about jobs
 
