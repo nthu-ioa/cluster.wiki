@@ -38,6 +38,8 @@ Specify a partition and request a specific amount of RAM:
 
 `srun -N1 --ntasks-per-node=1 --time=1:00:00 --mem=32GB -p mem --pty zsh`
 
+If you are curious about why `srun` is used for interactive jobs and what is the difference between `srun` and `sbatch`, see this [this StackOverflow post](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters).
+
 ### Logs
 
 By default, STDOUT and STDERR are combined into one log stream. To specify a file for this log:
