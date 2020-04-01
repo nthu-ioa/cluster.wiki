@@ -1,7 +1,7 @@
 To connect to the cluster:
 
 1. Contact Kuo-Chuan or Andrew to request an account and password
-1. Run `ssh -XY your_account_name@fomalhaut.astr.nthu.edu.tw`
+1. Run `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
 
 You should see this screen:
 ```
