@@ -2,15 +2,15 @@ An ssh key is much more secure than using a password alone. If you use ssh-agent
 
 On your local machine:
 
-`ssh-keygen -t rsa` and follow the instructions. Please don't leave the passphrase empty! You can choose the same password as your fomalhaut account password, but it's more secure if you don't (a good passphrase is an *easy-to-remember* phrase made up of multiple letters, numbers, symbols and spaces, e.g. "4000 angstrom break!").
+`ssh-keygen -t rsa` and follow the instructions. Please don't leave the passphrase empty! The passphrase can be the same as your fomalhaut account login password, but it will be more secure if its different (a good passphrase is an *easy-to-remember* phrase made up of multiple letters, numbers, symbols and spaces, e.g. "4000 angstrom break!").
 
 After this you should have a file `~/.ssh/id_rsa.pub` on your machine.
 
-The following one-line command adds the contents of your `~/.ssh/id_rsa.pub` file to a file called `~/.ssh/authorized_keys` in your fomalhaut homespace. 
+The following one-line command on your local machine adds the contents of your `~/.ssh/id_rsa.pub` file to a file called `~/.ssh/authorized_keys` in your fomalhaut home directory.
 
 `cat ~/.ssh/id_rsa.pub | ssh [USERNAME]@fomalhaut.astr.nthu.edu.tw "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >>  ~/.ssh/authorized_keys"`
 
-Once you have done this, you will be asked for your passphrase (rather than your original password) whenever you log in to the cluster from your machine.
+Once you have done this, you should be asked for your *passphrase* (rather than your original password) whenever you log in to the cluster from your machine.
 
 If you have several machines that you use to access the cluster, you can follow the steps above for each of them. Alternatively, you can copy the id_rsa file (not id_rsa.pub) to "~/.ssh" on all the machines you log in from (although this is not good security practice).
 
