@@ -1,7 +1,7 @@
 To connect to the cluster:
 
-1. Contact Kuo-Chuan or Andrew to request an account and password
-1. Run `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
+1. Contact Kuo-Chuan or Andrew to request an account and password.
+1. In a terminal, run `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
 
 You should see this screen:
 ```
@@ -41,10 +41,10 @@ You can customize ssh connections to individual hosts by adding entries in `~/.s
 ```
 Host fomalhaut
 HostName fomalhaut.astr.nthu.edu.tw
-User {your username here}
+User your_username_here
 ```
-After adding these lines, you can connect by typing `ssh fomalhaut` rather than `ssh user@fomalhaut.astr.nthu.edu.tw`.
- 
+After adding these lines, you can connect by typing `ssh fomalhaut`, which is much shorter than `ssh user@fomalhaut.astr.nthu.edu.tw`.
+
 ### Timeouts
 
 If you experience frequent timeouts, define a Host in `~/.ssh/config` as above and add the following two lines:
@@ -59,5 +59,3 @@ Host *
 ServerAliveInterval 10
 ServerAliveCountMax 120
 ```
-
-
