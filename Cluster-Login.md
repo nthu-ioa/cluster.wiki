@@ -8,8 +8,6 @@ _Please tell us what username you prefer. You are free to choose. 3-8 characters
 
 You should see this screen:
 ```
-********************************************************
-
   ______                    _ _                 _
   |  ___|                  | | |               | |
   | |_ ___  _ __ ___   __ _| | |__   __ _ _   _| |_
@@ -24,11 +22,7 @@ You should see this screen:
     -------------------------------------------------
     Unauthorized access to this machine is prohibited
     Press <Ctrl-D> if you are not an authorized user
-    ------------------------------------------
-  Unauthorized access to this machine is prohibited
-  Press <Ctrl-D> if you are not an authorized user
-  @K.-C. Pan 2019.01.21
--------------------------------------------------------
+    -------------------------------------------------
 ```
 3. Type your password now
 4. (only the first time) Change your password by typing the command `passwd`
