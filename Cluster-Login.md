@@ -10,20 +10,20 @@ You should see this screen:
 ```
 ********************************************************
 
-______                    _ _                 _
-|  ___|                  | | |               | |
-| |_ ___  _ __ ___   __ _| | |__   __ _ _   _| |_
-|  _/ _ \| '_ ` _ \ / _` | | '_ \ / _` | | | | __|
-| || (_) | | | | | | (_| | | | | | (_| | |_| | |_
-\_| \___/|_| |_| |_|\__,_|_|_| |_|\__,_|\__,_|\__|
+  ______                    _ _                 _
+  |  ___|                  | | |               | |
+  | |_ ___  _ __ ___   __ _| | |__   __ _ _   _| |_
+  |  _/ _ \| '_ ` _ \ / _` | | '_ \ / _` | | | | __|
+  | || (_) | | | | | | (_| | | | | | (_| | |_| | |_
+  \_| \___/|_| |_| |_|\__,_|_|_| |_|\__,_|\__,_|\__|
 
-    ------------------------------------------
+      ------------------------------------------
 
-    Computational Explosive Astrophysics Group
-        Institute of Astronomy, NTHU, Taiwan
+         Institute of Astronomy, NTHU, Taiwan
 
-         Web: https://kuochuanpan.github.io
-
+    -------------------------------------------------
+    Unauthorized access to this machine is prohibited
+    Press <Ctrl-D> if you are not an authorized user
     ------------------------------------------
   Unauthorized access to this machine is prohibited
   Press <Ctrl-D> if you are not an authorized user
