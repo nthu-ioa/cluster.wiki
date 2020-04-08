@@ -1,6 +1,6 @@
 To connect to the cluster:
 
-1. Contact Kuo-Chuan or Andrew to request an account and password. 
+1. Contact Kuo-Chuan or Andrew to request an account. We will then send you a temporary password. 
 
 _Please tell us what username you prefer. You are free to choose. 3-8 characters is standard. If you have no preference, we suggest your initials followed by your surname (e.g. `apcooper`, `kcpan`). We suggest something fast to type (you will have to type it a lot) and sensible (it will be visible to everyone)._
 
