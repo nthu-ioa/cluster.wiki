@@ -25,7 +25,10 @@ You should see this screen:
     -------------------------------------------------
 ```
 3. Type your password now
-4. (only the first time) Change your password by typing the command `passwd`
+4. (only the first time) Change your password by typing the command `passwd` and follow the instructions.
+
+_Please use a password of at least 7 characters, including upper and lowercase letters and numbers (and ascii symbols too, if you can). Avoid common dictionary words._
+
 5. Enjoy coding!
 
 *NOTE*: to protect against hacking attempts, your IP address will be banned if you fail to log on 5 times in a short period. If this happens, contact an administrator.
