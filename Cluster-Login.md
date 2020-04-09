@@ -24,7 +24,7 @@ You should see this screen:
     Press <Ctrl-D> if you are not an authorized user
     -------------------------------------------------
 ```
-3. Type your password now
+3. Type your temporary password now
 4. (only the first time) Change your password by typing the command `passwd` and follow the instructions.
 
 _Please use a password of at least 7 characters, including upper and lowercase letters and numbers (and ascii symbols too, if you can). Avoid dictionary words._
