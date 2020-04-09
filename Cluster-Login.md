@@ -27,7 +27,7 @@ You should see this screen:
 3. Type your password now
 4. (only the first time) Change your password by typing the command `passwd` and follow the instructions.
 
-_Please use a password of at least 7 characters, including upper and lowercase letters and numbers (and ascii symbols too, if you can). Avoid common dictionary words._
+_Please use a password of at least 7 characters, including upper and lowercase letters and numbers (and ascii symbols too, if you can). Avoid dictionary words._
 
 5. Enjoy coding!
 
