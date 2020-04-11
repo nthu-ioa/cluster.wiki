@@ -53,7 +53,9 @@ To write STDERR to a separate file, add:
 #SBATCH -e %x.%a.err
 ```
 
-**IMPORTANT:** Please write your *logs* into the `/data` filesystem rather than `/cluster/home`!
+:warning: 
+**IMPORTANT:** Please **write your *logs* into the `/data` filesystem**, not into `/cluster/home`!
+:warning: 
 
 ### Environment variables
 
