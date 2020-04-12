@@ -27,7 +27,7 @@ Users must never:
 
 Users must contact an administrator as soon as possible if they know of:
 * a violation of this code of conduct or other misuse of the cluster resources;
-* a serious security flaw or other vulnerability on the cluster.
+* a security flaw or other vulnerability on the cluster.
 
 Users must:
 * Respect the SOPs under [[User Policy and Best Practice]];
