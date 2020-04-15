@@ -51,4 +51,12 @@ Now, on your local machine, connect to the jupyter server with an SSH tunnel as 
 ```
 ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L PORT:localhost:PORT ssh m01 -L PORT:localhost:PORT
 ```
-where PORT is {MY PORT NUMBER} from the previous step.
+where PORT is {MY PORT NUMBER} from the previous step. To save typing, you could make this into a shell script:
+
+```
+#!/bin/sh
+ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L $1:localhost:$1 ssh m01 -L $1:localhost:$1
+```
+
+If you have an entry for fomalhaut in your `.ssh/config`, you would only need `ssh fomalhaut -L ...` in the lines above.
+
