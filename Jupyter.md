@@ -58,5 +58,5 @@ where PORT is {MY PORT NUMBER} from the previous step. To save typing, you could
 ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L $1:localhost:$1 ssh m01 -L $1:localhost:$1
 ```
 
-If you have an entry for fomalhaut in your `.ssh/config`, you would only need `ssh fomalhaut -L ...` in the lines above.
+If you have an entry for fomalhaut in your `.ssh/config` [see here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration) you would only need `ssh fomalhaut -L ...` in the lines above.
 
