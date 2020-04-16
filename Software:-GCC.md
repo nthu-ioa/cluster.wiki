@@ -4,9 +4,9 @@ The SOP is to compile on fomalhaut and then run on the compute nodes. It is gene
 
 Power users may care about small differences, which correspond to the following choices made by `--march=native`:
 
-On Fomalhaut: `l2-cache-size=11264, -mno-avx512vnni`	`
-On `c`/`g` nodes: `l2-cache-size=25344, -mno-avx512vnni`
-On `m` nodes: `l2-cache-size=28160, -mavx512vnni`
+* Fomalhaut: `l2-cache-size=11264, -mno-avx512vnni`	`
+* `c`/`g` nodes: `l2-cache-size=25344, -mno-avx512vnni`
+* `m` nodes: `l2-cache-size=28160, -mavx512vnni`
 
 ## What do command line flags to gcc expand into?
 
