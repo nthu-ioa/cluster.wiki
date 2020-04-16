@@ -1,3 +1,13 @@
+## Cross-compiling on login nodes
+
+The SOP is to compile on fomalhaut and then run on the compute nodes. It is generally fine to compile with `--march=native` on the fomalhaut and run on the gXX or cXX nodes, as shown above. The memory node has the greatest difference with fomalhaut, but the 
+
+Power users may care about small differences, which correspond to the following choices made by `--march=native`:
+
+On Fomalhaut: `l2-cache-size=11264, -mno-avx512vnni`	`
+On `c`/`g` nodes: `l2-cache-size=25344, -mno-avx512vnni`
+On `m` nodes: `l2-cache-size=28160, -mavx512vnni`
+
 ## What do command line flags to gcc expand into?
 
 Use a combination of `-Q` and `--help={topic}`. See the manpage for values of `{topic}`
@@ -25,13 +35,3 @@ On login node: `skylake-avx512` <br>
 On gXX nodes: `skylake-avx512`
 
 So `--march=native` gets the right thing in `--mtune`.
-
-## Cross-compiling on login nodes
-
-It is generally fine to compile with `--march=native` on the login node and run on the gXX or cXX nodes, as shown above.
-
-Power users may care about small differences:
-
-On Fomalhaut: `l2-cache-size=11264, -mno-avx512vnni`	`
-On `c`/`g` nodes: `l2-cache-size=25344, -mno-avx512vnni`
-On `m` nodes: `l2-cache-size=28160, -mavx512vnni`
