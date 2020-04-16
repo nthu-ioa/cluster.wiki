@@ -4,7 +4,12 @@ Use a combination of `-Q` and `--help={topic}`. See the manpage for values of `{
 
 From the manpage:
 ```
-If the -Q option appears on the command line before the --help= option, then the descriptive text displayed by --help= is changed.  Instead of describing the displayed options, an indication is given as to whether the option is enabled, disabled or set to a specific value (assuming that the compiler knows this at the point where the --help= option is used).
+If the -Q option appears on the command line before the --help= option,
+then the descriptive text displayed by --help= is changed.  Instead of 
+describing the displayed options, an indication is given as to whether 
+the option is enabled, disabled or set to a specific value (assuming 
+that the compiler knows this at the point where the --help= option is 
+used).
 ```
 
 To check what `-march=native` actually implies: <br>
