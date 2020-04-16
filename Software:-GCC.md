@@ -1,6 +1,6 @@
 ## Cross-compiling on login nodes
 
-The SOP is to compile on fomalhaut and then run on the compute nodes. It is generally fine to compile with `--march=native` on the fomalhaut and run on the gXX or cXX nodes, as shown above. The memory node has the greatest difference with fomalhaut, but the 
+The SOP is to compile on fomalhaut and then run on the compute nodes. It is generally fine to compile with `--march=native` on the fomalhaut and run on the gXX or cXX nodes, as shown above. The memory node has the greatest difference with fomalhaut, but even this will only be noticeable for intensive calculations (benchmarks would be very welcome). 
 
 Power users may care about small differences, which correspond to the following choices made by `--march=native`:
 
