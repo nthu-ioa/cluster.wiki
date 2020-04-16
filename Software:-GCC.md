@@ -1,3 +1,7 @@
+## Golden rule
+
+Always `module load gcc`, especially for compiling intensive code, otherwise you will get the non-optimized system compiler.
+
 ## Cross-compiling on login nodes
 
 The cluster SOP is to compile on fomalhaut and then run on the compute nodes. It is generally fine to compile code that will be run on the gXX or cXX nodes with `--march=native` on fomalhaut, as shown above. The memory node has the greatest difference with fomalhaut, but even this will only be noticeable for intensive calculations (benchmarks would be very welcome). 
@@ -26,12 +30,16 @@ To check what `-march=native` actually implies: <br>
 `gcc -march=native -Q --help=target | grep -- '-march=' |cut -f3`
 
 On login node: `skylake-avx512` <br>
-On gXX nodes: `skylake-avx512`
+On gXX nodes: `skylake-avx512`<br>
+On cXX nodes: `skylake-avx512` <br>
+On mXX nodes: `skylake-avx512` 
 
 Likewise for `-mtune`: <br>
 `gcc -march=native -Q --help=target | grep -- '-tune=' |cut -f3`
 
 On login node: `skylake-avx512` <br>
-On gXX nodes: `skylake-avx512`
+On gXX nodes: `skylake-avx512` <br>
+On cXX nodes: `skylake-avx512` <br>
+On mXX nodes: `skylake-avx512`
 
 So `--march=native` gets the right thing in `--mtune`.
