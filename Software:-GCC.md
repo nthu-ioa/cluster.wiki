@@ -28,4 +28,10 @@ So `--march=native` gets the right thing in `--mtune`.
 
 ## Cross-compiling on login nodes
 
-It is fine to compile with `--march=native` on the login node and run on the gXX or cXX nodes, as shown above.
+It is generally fine to compile with `--march=native` on the login node and run on the gXX or cXX nodes, as shown above.
+
+Power users may care about small differences:
+
+On Fomalhaut: `l2-cache-size=11264, -mno-avx512vnni`	`
+On `c`/`g` nodes: `l2-cache-size=25344, -mno-avx512vnni`
+On `m` nodes: `l2-cache-size=28160, -mavx512vnni`
