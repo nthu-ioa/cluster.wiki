@@ -1,4 +1,4 @@
-This is just for quick reference. The details are explained on the other wiki pages about Modules.
+This is just for quick reference. The details are explained on [[the other wiki pages about Modules|https://github.com/nthu-ioa/cluster/wiki/Cluster-Software]].
 
 # Commands
 
