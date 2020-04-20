@@ -4,7 +4,7 @@ The cluster uses Environment Modules ('Modules' for short). This system lets use
 
 Using modules is straightforward. Modules is also very useful for managing software you build yourself.
 
-* [List of modules installed on Fomalhaut](https://github.com/kuochuanpan/fomalhaut/wiki/modules-avail)
+* [[List of modules installed on cluster|Modules:-List]]
 
 ### Using Modules
 
