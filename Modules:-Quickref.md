@@ -20,13 +20,6 @@ Other commands described in `man module`.
 
 * Install to `/cluster/software/{module}/{version}/[{toolchain}]/[{flavour}]`. Toolchain and flavour optional.
 * Modulefile in `/cluster/software/modulefiles/{module}/{version}`
-* Optionally, flavour pseudo-module in `cluster/software/modulefiles/flavour/{module}`
 
 `[{toolchain}]` can be a sequence of directories, for example:
 `/cluster/software/hdf5-parallel/1.8.21/gcc--8.3.0/openmpi--3.1.4/`
-
-# Installation (admins only)
-
-Install as `sfw` on head node (unless code *has* to be compiled on compute nodes, e.g. for GPUS).
-
-Edit [[Modules:-List]] after installing.
