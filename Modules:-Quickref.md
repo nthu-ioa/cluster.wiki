@@ -15,11 +15,3 @@ Other commands described in `man module`.
 # Environment
 
 `$MODULEPATH` is used to find modulefiles.
-
-# Paths
-
-* Install to `/cluster/software/{module}/{version}/[{toolchain}]/[{flavour}]`. Toolchain and flavour optional.
-* Modulefile in `/cluster/software/modulefiles/{module}/{version}`
-
-`[{toolchain}]` can be a sequence of directories, for example:
-`/cluster/software/hdf5-parallel/1.8.21/gcc--8.3.0/openmpi--3.1.4/`
