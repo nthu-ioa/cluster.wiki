@@ -1,4 +1,4 @@
-This is just for quick reference -- the details are explained on the other wiki pages about Modules.
+This is just for quick reference. The details are explained on the other wiki pages about Modules.
 
 # Commands
 
@@ -29,4 +29,4 @@ Other commands described in `man module`.
 
 Install as `sfw` on head node (unless code *has* to be compiled on compute nodes, e.g. for GPUS).
 
-Edit https://github.com/kuochuanpan/fomalhaut/wiki/modules-avail after installing.
+Edit [[Modules:-List]] after installing.
