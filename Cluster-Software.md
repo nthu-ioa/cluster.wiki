@@ -8,7 +8,7 @@ Using modules is straightforward. Modules is also very useful for managing softw
 
 ### Using Modules
 
-* [Quick reference](https://github.com/kuochuanpan/fomalhaut/wiki/modules-quickref)
+* [Quick reference](https://github.com/nthu-ioa/cluster/wiki/Modules:-Quickref)
 * [Quick tutorial for users](https://github.com/kuochuanpan/fomalhaut/wiki/modules-usage)
 * [[Extra commands and other details|Modules:-Details]]
 * [`MODULEPATH` and making your own modulefiles](https://github.com/kuochuanpan/fomalhaut/wiki/modules-modulefiles)
