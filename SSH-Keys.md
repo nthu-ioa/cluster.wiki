@@ -52,7 +52,7 @@ ssh-keygen -t rsa -f cluster_internal_rsa -N ''
 cat cluster_internal_rsa.pub >> authorized_keys
 ```
 
-*Only* use this key inside the cluster. If you also want to use ssh keys to connect from fomalhaut to other machines outside, generate a new key with a passphrase.
+**Only use this key inside the cluster**. If you want to use ssh keys to connect from fomalhaut to other machines outside, generate a new key with a passphrase.
 
 Then in ~/.ssh/config on fomalhaut, add the following entry (substituting `your_username`):
 ```
