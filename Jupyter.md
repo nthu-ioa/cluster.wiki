@@ -1,4 +1,4 @@
-See also [[Juptyer Lab Tips|Jupyter-Lab-Tips]].
+See also [[Juptyer Lab Tips|Jupyter-Lab-Tips]] and [[instructions for setting up SSH keys |https://github.com/nthu-ioa/cluster/wiki/SSH-Keys]] for external and internal access to the cluster.
 
 ## One-time setup
 
