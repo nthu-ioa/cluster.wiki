@@ -61,7 +61,7 @@ Then in `~/.ssh/config` on fomalhaut, add the following entry (substituting `you
 Host c?? g?? m??
     User your_username
     IdentitiesOnly yes
-    IdentityFile ~/.ssh/id_rsa
+    IdentityFile ~/.ssh/cluster_internal_rsa
     ForwardX11 yes
     ForwardX11Trusted yes
 ```
