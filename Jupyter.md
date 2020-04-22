@@ -62,3 +62,13 @@ Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port
 
 If you have an entry for fomalhaut in your `.ssh/config` [see here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration) you would only need `ssh fomalhaut -L ...` in the lines above.
 
+## Jupyter kernels for your conda environments
+
+At the top right of a jupyter notebook there is a drop-down menu that lets you choose different *kernels*. You can think of a kernel as being the same thing as a conda environment.
+
+Jupyter doesn't automatically know about your conda environments, so you have to tell it about them if you want them to show up in this menu. If you have a conda environment called 'myenv' you can make it appear in the menu with the following two steps (in a terminal):
+
+1. `source activate myenv`
+2. `python -m ipykernel install --user --name myenv --display-name "Python (myenv)"`
+
+You only need to do this once. When you select "Python (myenv)" from the kernels menu in your notebook, the code in the notebook will execute in that conda environment (i.e. using the interpreter associated with that environment, and when you import a package, you will get the package from that environment).
