@@ -46,8 +46,11 @@ squeue
 ```
 Your job will now stay running until you kill it with `scancel {JOB ID}`. 
 
-Now, on your local machine, connect to the jupyter server with an SSH tunnel as follows
+## Connecting with an SSH tunnel.
 
+First, follow the instructions for [setting up an internal ssh key on the cluster](https://github.com/nthu-ioa/cluster/wiki/SSH-Keys#internal-ssh-keys-on-cluster).
+
+Now, on your local machine, you should be abple connect to the jupyter server with an SSH tunnel as follows
 ```
 ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L PORT:localhost:PORT ssh m01 -L PORT:localhost:PORT
 ```
@@ -60,7 +63,7 @@ ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L $1:localhost:$1 ssh m01 -L
 
 Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port 8888.
 
-If you have an entry for fomalhaut in your `.ssh/config` ([instructionshere](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
+If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
 
 ## Jupyter kernels for your conda environments
 
