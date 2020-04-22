@@ -8,7 +8,7 @@ After this you should have a file `~/.ssh/id_rsa.pub` on your machine.
 
 The following one-line command on your local machine adds the contents of your `~/.ssh/id_rsa.pub` file to a file called `~/.ssh/authorized_keys` in your fomalhaut home directory.
 
-`cat ~/.ssh/id_rsa.pub | ssh [USERNAME]@fomalhaut.astr.nthu.edu.tw "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >>  ~/.ssh/authorized_keys"`
+`cat ~/.ssh/id_rsa.pub | ssh [USERNAME]@fomalhaut.astr.nthu.edu.tw "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >>  ~/.ssh/authorized_keys" && chmod 644 ~/.ssh/authorized_keys`
 
 Once you have done this, you should be asked for your *passphrase* (rather than your original password) whenever you log in to the cluster from your machine.
 
@@ -41,3 +41,25 @@ And call `ssh-add` with a `-K` option:
 ssh-add -K ~/.ssh/id_rsa
 ```
 
+### Internal SSH keys on cluster
+
+It's useful to be able to move between the different nodes on the cluster without typing a password. The simplest way to do this is to create an internal ssh key on fomalhaut with an empty passphrase.
+
+To generate the key, on fomalhaut:
+```
+cd ~/.ssh
+ssh-keygen -t rsa -f cluster_internal_rsa -N ''
+cat cluster_internal_rsa.pub >> authorized_keys
+```
+
+Then in ~/.ssh/config on fomalhaut, add the following entry:
+```
+Host c?? g?? m??
+    User your_username
+    IdentitiesOnly yes
+    IdentityFile ~/.ssh/id_rsa
+    ForwardX11 yes
+    ForwardX11Trusted yes
+```
+
+Now `ssh c01` (for example) should succeed without asking for a password.
