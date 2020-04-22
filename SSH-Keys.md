@@ -43,7 +43,7 @@ ssh-add -K ~/.ssh/id_rsa
 
 ### Internal SSH keys on cluster
 
-Creating an internal ssh key on fomalhaut with an empty passphrase lets you move between the different nodes on the cluster without typing a password. This is necessary for multi-step ssh tunnels (for example, if you're using your laptop to access a jupyter session on one of the memory nodes). The procedure is similar to that above, but easier, because all the nodes on the cluster see the same home directory.
+Creating an internal ssh key on fomalhaut with an empty passphrase lets you move between the different nodes on the cluster without typing a password. This is necessary for multi-step ssh tunnels (for example, if you're using your laptop to access a jupyter session on one of the memory nodes). The procedure is similar to that above, but easier, because all the nodes on the cluster see the same home directory, so there is no need for the `scp` step.
 
 First generate a new key with an empty passphrase on fomalhaut:
 ```
