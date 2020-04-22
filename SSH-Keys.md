@@ -57,7 +57,7 @@ cat cluster_internal_rsa.pub >> authorized_keys
 ```
 
 
-Then in ~/.ssh/config on fomalhaut, add the following entry (substituting `your_username`):
+Then in `~/.ssh/config` on fomalhaut, add the following entry (substituting `your_username`):
 ```
 Host c?? g?? m??
     User your_username
