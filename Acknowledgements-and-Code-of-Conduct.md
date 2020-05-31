@@ -14,7 +14,6 @@ and National Tsing Hua University.
 ## Code of Conduct [DRAFT]
 *Last updated: 1st June 2020*
 
-
 By opening an account on the cluster, you agree to the following basic code of conduct. This applies to all users, regardless of their seniority or affiliation, including the administrators and collaborators. Violations of this code will lead to restriction of your account. The code of conduct for an NTHU computing account also applies.
 
 Users must never:
@@ -33,10 +32,22 @@ Users must:
 * Respect the SOPs under [[User Policy and Best Practice]];
 * Treat fellow users with courtesy and respect their privacy.
 
-As a general principle, users can expect privacy on the cluster. However, when a job is causing a problem, the system administrators reserve the right to inspect running processes, source code, I/O files and directories, and submission scripts, without notice. Users are strongly advised not to store sensitive or personal files on the cluster.
+#### Job awareness
 
-With the agreement of their supervisor, IoA students are welcome to do their NTHU academic work on the cluster. Research work will always have priority. 
+We expect that, if we ask, users can explain what their jobs are doing, how they work, why they need the resources they have requested, and when they are expected to finish. Jobs will to be removed from the queue if requests for this information are not answered in full and in good time, especially if a job is blocking access to the queue. 
 
-Problematic jobs can be killed without notice. Users are advised to discuss time-sensitive jobs with the administrators first, but the uptime of the cluster can never be guaranteed. 
+#### Privacy 
+
+As a general principle, users can expect privacy on the cluster. However, this is a shared system. Be aware that, unless you set file and directory permissions to prevent it, other users may be able to read your files. Administrators can always do, whatever permissions are set (but with the exception below, will not, as a matter of course). For this reason, users are *strongly advised* not to store sensitive or personal files on the cluster.
+
+When a job is causing a problem or behaving suspiciously, the system administrators reserve the right to inspect running processes, source code, I/O files and directories, and submission scripts, without notice.
+
+#### Academic work 
+
+With the agreement of their supervisor, IoA students are welcome to do their NTHU academic work on the cluster. The rules and standards are the same as for all other users. Research work will always have priority. 
+
+#### Urgent jobs
+
+Users are advised to discuss urgent, time-sensitive jobs with the administrators. The uptime of the cluster and the availability of the queues can never be guaranteed. Problematic jobs can be killed without notice. 
 
 
