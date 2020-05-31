@@ -2,10 +2,11 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 
 ### Other examples / tutorials for Slurm
 
-There is lots of useful information about Slurm on the web. If you find helpful information, please add a link here.
+There is lots of useful information about Slurm on the web. Remember that our system might not be configured in the same way as those referred to in the pages below. If you find helpful information, please add a link here.
 
 * https://helpdesk.strw.leidenuniv.nl/wiki/doku.php?id=slurm_tutorial
 * https://arc-ts.umich.edu/beta/slurm-user-guide/
+* https://docs.rc.fas.harvard.edu/kb/convenient-slurm-commands/
 
 ### Basic commands
 
