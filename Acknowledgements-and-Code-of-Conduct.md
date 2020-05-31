@@ -32,6 +32,8 @@ Users must:
 * Respect the SOPs under [[User Policy and Best Practice]];
 * Treat fellow users with courtesy and respect their privacy.
 
+## Policies [DRAFT]
+
 #### Job awareness
 
 We expect that, if we ask, users can explain what their jobs are doing, how they work, why they need the resources they have requested, and when they are expected to finish. Jobs will to be removed from the queue if requests for this information are not answered in full and in good time, especially if a job is blocking access to the queue. 
