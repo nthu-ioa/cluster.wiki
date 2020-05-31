@@ -12,7 +12,7 @@ and National Tsing Hua University.
 ```
 
 ## Code of Conduct [DRAFT]
-*Last updated: 15th Jan 2020*
+*Last updated: 1st June 2020*
 
 
 By opening an account on the cluster, you agree to the following basic code of conduct. This applies to all users, regardless of their seniority or affiliation, including the administrators and collaborators. Violations of this code will lead to restriction of your account. The code of conduct for an NTHU computing account also applies.
@@ -32,3 +32,11 @@ Users must contact an administrator as soon as possible if they know of:
 Users must:
 * Respect the SOPs under [[User Policy and Best Practice]];
 * Treat fellow users with courtesy and respect their privacy.
+
+As a general principle, users can expect privacy on the cluster. However, when a job is causing a problem, the system administrators reserve the right to inspect running processes, source code, I/O files and directories, and submission scripts, without notice. Users are strongly advised not to store sensitive or personal files on the cluster.
+
+With the agreement of their supervisor, IoA students are welcome to do their NTHU academic work on the cluster. Research work will always have priority. 
+
+Problematic jobs can be killed without notice. Users are advised to discuss time-sensitive jobs with the administrators first, but the uptime of the cluster can never be guaranteed. 
+
+
