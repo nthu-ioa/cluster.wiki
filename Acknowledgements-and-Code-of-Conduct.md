@@ -38,7 +38,7 @@ We expect that, if we ask, users can explain what their jobs are doing, how they
 
 #### Privacy 
 
-As a general principle, users can expect privacy on the cluster. However, this is a shared system. Be aware that, unless you set file and directory permissions to prevent it, other users may be able to read your files. Administrators can always do, whatever permissions are set (but with the exception below, will not, as a matter of course). For this reason, users are *strongly advised* not to store sensitive or personal files on the cluster.
+As a general principle, users can expect privacy on the cluster. However, this is a shared system. Be aware that, unless you set file and directory permissions to prevent it, other users may be able to read your files. Administrators can always do so, whatever permissions are set (but with the exception below, will not, as a matter of course). For this reason, users are *strongly advised* not to store sensitive or personal files on the cluster.
 
 When a job is causing a problem or behaving suspiciously, the system administrators reserve the right to inspect running processes, source code, I/O files and directories, and submission scripts, without notice.
 
