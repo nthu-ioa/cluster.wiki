@@ -44,7 +44,7 @@ When a job is causing a problem or behaving suspiciously, the system administrat
 
 #### Academic work 
 
-With the agreement of their supervisor, IoA students are welcome to do their NTHU academic work on the cluster. The rules and standards are the same as for all other users. Research work will always have priority. 
+With the agreement of their supervisor, IoA students are welcome to do their NTHU academic work on the cluster. The rules and standards are the same as for all other users. Research work (and system maintenance) will always have priority. Do not assume the cluster will be available to meet your deadlines.
 
 #### Urgent jobs
 
