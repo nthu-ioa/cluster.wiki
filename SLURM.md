@@ -9,6 +9,8 @@ There is lots of useful information about Slurm on the web. If you find helpful 
 
 ### Basic commands
 
+See also the Slurm manual: https://slurm.schedmd.com/quickstart.html
+
 Inspect the current state of the queues: `squeue`
 
 ```bash
