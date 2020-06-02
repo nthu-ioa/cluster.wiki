@@ -10,8 +10,9 @@
 
 * Slurm can understand torque scripts (with #PBS options). It's probably better not to rely on this, especially if your #PBS options are complicated.
 
-
 ## Other guides
+
+PDF file with one-to-one translation of commands: https://slurm.schedmd.com/rosetta.pdf
 
 https://hpcc.usc.edu/support/documentation/pbs-to-slurm/
 
@@ -23,7 +24,7 @@ These are kept for reference...
 
 All computation jobs have to be submitted through the `qsub` command. Direct ssh to compute nodes is prohibited.  
 
-### Queus 
+### Queues 
 
 * `-q cpu`: for using CPU nodes
 * `-q mem`: for using Memory nodes
