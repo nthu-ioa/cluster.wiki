@@ -32,9 +32,9 @@ Kill a job using its job ID: `scancel 12345`
 
 The important things are: use a single node, get a terminal with `--pty`, start a shell (zsh in these examples).
 
-Single node, 8 logical cores for 1 hour:
+Single node, reserve 8 logical cores for 1 hour, start bash:
 
-`srun --nodes=1 --ntasks-per-node=8 --time=1:00:00 --pty zsh`
+`srun --nodes=1 --ntasks-per-node=1 --cpus-per-task=8 --time=1:00:00 --pty bash`
 
 Some options can be shortened, e.g. `-N1` instead of `--nodes=1` (see `srun --help`).
 
@@ -76,7 +76,7 @@ To write STDERR to a separate file, add:
 module purge
 module load python
 
-python do_something.py
+srun python do_something.py
 ```
 
 You are encouraged to write your job scripts in bash if possible (currently you may run into trouble loading modules if you use other shells).
@@ -95,7 +95,7 @@ module purge
 module load python
 source activate mycondaenvironment
 
-python do_something.py
+srun python do_something.py
 ```
 
 **However**, this will break if it is _submitted_ from a shell in which a conda environment is already activated. The reason for this is complicated (it has to do with how slurm propagates environment variables).
@@ -115,7 +115,7 @@ module purge
 module load python
 source activate mycondaenvironment
 
-python do_something.py
+srun python do_something.py
 ```
 
 The `#SBATCH --export=NONE` line stops slurm propagating _any_ environment variables from the submitting shell. Slurm does not start a login shell, so you have to explicitly source any configuration files that you need to set up your environment. For example, I define custom MODULEPATHs in my `~/.bash_profile`, so I need to `source ~/.bash_profile` in the slurm job script.
