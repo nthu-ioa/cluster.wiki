@@ -31,8 +31,8 @@ First, on the cluster login node, create a job script by copying the following e
 
 module load python
 source activate {MY CONDA ENVIRONMENT}
-cd $HOME
-jupyter lab --no-browser --port {MY PORT NUMBER}
+cd \
+srun jupyter lab --no-browser --port {MY PORT NUMBER}
 ```
 
 This example requests 32GB of RAM and 2 cores. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. The `cd $HOME` line is just to set the root of the file tree in jupyterlab to something more useful than the directory where your job script lives.
