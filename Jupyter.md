@@ -24,7 +24,8 @@ First, on the cluster login node, create a job script by copying the following e
 #SBATCH --partition mem
 #SBATCH --nodelist m01
 #SBATCH --nodes 1
-#SBATCH --ntasks-per-node 2
+#SBATCH --ntasks-per-node 1
+#SBATCH --ncpus-per-task 1
 #SBATCH --mem 32G
 #SBATCH --job-name jupyter
 #SBATCH --output jupyter-%J.log
