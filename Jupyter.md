@@ -31,7 +31,7 @@ First, on the cluster login node, create a job script by copying the following e
 
 module load python
 source activate {MY CONDA ENVIRONMENT}
-cd \
+cd /
 srun jupyter lab --no-browser --port {MY PORT NUMBER}
 ```
 
