@@ -16,8 +16,8 @@ This is the best-practice way to use jupyter lab on the cluster.
 
 First, on the cluster login node, create a job script by copying the following example. This could be called `jupyter-slurm.sh` and live under `~/jupyter`. Note that (by default) log files will be written to the same place as this job script.
 
-* You need to replace `{MY PORT NUMBER}` with a valid port number (the default is 8888, but you should choose a favorite number between 8888 and 9999). 
-* The line `source activate {MY CONDA ENVIRONMENT}` only applies if you want to start jupyter in a specific conda environment. Note that, if you follow the environment kernel tip on [[Jupyter Lab Tips]], you can switch environments within the jupyter session: you certainly don't need this line in that case.
+* You need to replace `MY_PORT_NUMBER` with a valid port number (the default is 8888, but you should choose a favorite number between 8888 and 9999). Your session might end up on a different port if the number you ask for is taken, so you will need to check the log.
+* The line `source activate NAME_OF_YOUR_CONDA_ENVIRONMENT` only applies if you want to start jupyter in a specific conda environment. Note that, if you follow the environment kernel tip on [[Jupyter Lab Tips]], you can switch environments within the jupyter session: you certainly don't need this line in that case.
 
 ```bash
 #!/bin/bash
@@ -25,37 +25,37 @@ First, on the cluster login node, create a job script by copying the following e
 #SBATCH --nodelist m01
 #SBATCH --nodes 1
 #SBATCH --ntasks-per-node 1
-#SBATCH --ncpus-per-task 1
+#SBATCH --cpus-per-task 1
 #SBATCH --mem 32G
 #SBATCH --job-name jupyter
-#SBATCH --output jupyter-%J.log
+#SBATCH --output ${HOME}/jupyter-%J.log
 
 module load python
-source activate {MY CONDA ENVIRONMENT}
+source activate NAME_OF_YOUR_CONDA_ENVIRONMENT
 cd /
-srun jupyter lab --no-browser --port {MY PORT NUMBER}
+srun jupyter lab --no-browser --port MY_PORT_NUMBER
 ```
 
-This example requests 32GB of RAM and 2 cores. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. The `cd $HOME` line is just to set the root of the file tree in jupyterlab to something more useful than the directory where your job script lives.
+This example requests 32GB of RAM and 2 cores. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. The `cd /` line is just to set the root of the file tree in jupyterlab to something more useful than the directory where your job script lives. In this case it sets the root of the jupyter file tree to be the root of our file system, from which you can access /cluster/home/yourusername and /data/yourusername. See our page on [[Slurm]] for the meaning of `srun`.
 
-If you're happy to over-write the log file every time you start a new server, you can remove the `-%J` from the last `#SBATCH` command.
+If you're happy to over-write the log file every time you start a new server, you can remove the `-%J` from the last `#SBATCH` command. You can change the path if you don't want the log file(s) in your home directory.
 
-Submit this job script, verify that the job is running on the cluster and check its slurm JOB_ID. For example:
+Submit this job script, verify that the job is running on the cluster and check its Slurm JOB_ID. For example:
 ```bash
 sbatch jupyter-slurm.sh
 squeue
 ```
 Your job will now stay running until you kill it with `scancel {JOB ID}`. 
 
-## Connecting with an SSH tunnel.
+## Connecting to your jupyter session with an SSH tunnel
 
 First, follow the instructions for [setting up an internal ssh key on the cluster](https://github.com/nthu-ioa/cluster/wiki/SSH-Keys#internal-ssh-keys-on-cluster).
 
-Now, on your local machine, you should be abple connect to the jupyter server with an SSH tunnel as follows
+Now, on your local machine, you should be able to connect to the jupyter server with an SSH tunnel as follows
 ```
 ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L PORT:localhost:PORT ssh m01 -L PORT:localhost:PORT
 ```
-where PORT is {MY PORT NUMBER} from the previous step. To save typing, you could make this into a shell script (which you could call e.g. `clusterjpt`):
+where PORT is MY_PORT_NUMBER from the previous step. To save typing, you could make this into a shell script (which you could call e.g. `clusterjpt`):
 
 ```bash
 #!/bin/sh
