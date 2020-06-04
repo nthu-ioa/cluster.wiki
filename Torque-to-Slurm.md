@@ -2,11 +2,13 @@
 
 * What Torque calls "queues" (`-q`), Slurm calls "partitions" (`-p`); the option `-q` to `srun` does something else.
 
-* Slurm jobs inherit the environment variables of the shell that they are submitted from (including those added with module commands). If you want a clean environment, use the option `#SBATCH --export=NONE` in your job script. If you just want a clean set of modules, remember to call `module purge` in your script. 
+* `sbatch` does not source shell config files like `~/.bashrc` or `~/.profile`, but `srun` does. 
+
+* By default, the commands in `sbatch` see an environment inherited from the submitting shell. If you want a clean environment, use the option `#SBATCH --export=NONE` in your job script. If you just want a clean set of modules, remember to call `module purge` in your script. 
 
 * With Slurm, the working directory when the job starts is the directory of the job script (not the current working directory when you submit, not your home directory).
 
-* With Slurm, the commands to inspect the queues, submit jobs etc. work on the nodes too, so running jobs can call them.
+* If Slurm log file (`--output`) paths are not qualified with a directory name, they will end up in the current working directory. 
 
 * Slurm can understand torque scripts (with #PBS options). It's probably better not to rely on this, especially if your #PBS options are complicated.
 
