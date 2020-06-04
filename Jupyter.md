@@ -1,5 +1,12 @@
 See also [[Juptyer Lab Tips|Jupyter-Lab-Tips]] and [[instructions for setting up SSH keys |https://github.com/nthu-ioa/cluster/wiki/SSH-Keys]].
 
+Jupyter is a good way to work interactively with python on remote machines. 
+
+After some initial setup (see one-time setup below), the basic idea is to:
+
+1. Start a jupyter lab server on the `m01` node using Slurm.
+2. Connect to that server from your personal machine using an ssh tunnel.
+
 ## One-time setup
 
 You will need to do the following before you can use jupyter on the cluster for the first time.
@@ -36,7 +43,7 @@ cd /
 srun jupyter lab --no-browser --port MY_PORT_NUMBER
 ```
 
-This example requests 32GB of RAM and 2 cores. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. The `cd /` line is just to set the root of the file tree in jupyterlab to something more useful than the directory where your job script lives. In this case it sets the root of the jupyter file tree to be the root of our file system, from which you can access /cluster/home/yourusername and /data/yourusername. See our page on [[Slurm]] for the meaning of `srun`.
+This example requests 32GB of RAM and 2 cores. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. The `cd /` line is just to set the root of the file tree in jupyterlab to something more useful than the directory where your job script lives. In this case it sets the root of the jupyter file tree to be the root of our file system, from which you can access `/cluster/home/yourusername` and `/data/yourusername`. See our page on [[Slurm]] for the meaning of `srun`.
 
 If you're happy to over-write the log file every time you start a new server, you can remove the `-%J` from the last `#SBATCH` command. You can change the path if you don't want the log file(s) in your home directory.
 
