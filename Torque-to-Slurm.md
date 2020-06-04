@@ -12,6 +12,8 @@
 
 ## Other guides
 
+https://arc-ts.umich.edu/migrating-from-torque-to-slurm/
+
 PDF file with one-to-one translation of commands: https://slurm.schedmd.com/rosetta.pdf
 
 https://hpcc.usc.edu/support/documentation/pbs-to-slurm/
