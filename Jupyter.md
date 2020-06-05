@@ -80,6 +80,8 @@ Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port
 
 If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
 
+:exclamation: The first time you connect, you will need to follow point 4 under the "one-time setup" heading at the top of this page to set a jupyter lab password.
+
 ## Jupyter kernels for your conda environments
 
 At the top right of a jupyter notebook there is a drop-down menu that lets you choose different *kernels*. You can think of a kernel as being the same thing as a conda environment.
