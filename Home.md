@@ -12,7 +12,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
  * [[Technical description|Cluster-Specification]] of the cluster
  * [[Software|Cluster-Software]] installed on the cluster, and how to use it (Modules)
  * [[Where to put your files|Storage]]
- * How to user [[Python and Conda|Python]] on the cluster
+ * How to user [[Python and Conda|Python]] on the cluster and get started with [[Jupyter]]
  * [[The batch queue system|SLURM]] (SLURM)
  * [[User policy and best practice|User Policy and Best Practice]]
  * [[Acknowledging the cluster and user code of conduct|Acknowledgements-and-Code-of-Conduct]] (please read!)
@@ -23,10 +23,10 @@ The following people serve as cluster administrators on behalf of the IoA facult
  * Kuo-Chuan Pan
  * Andrew Cooper
 
-## Further information
+## Further information 
 
+These links go to the previous wiki...
 
-## Tutorials
 * [Tutorial lectures](https://github.com/kuochuanpan/fomalhaut/wiki/Tutorial-Lectures)
 * [Use Oh-my-zsh shell](https://github.com/kuochuanpan/fomalhaut/wiki/Use-Oh-my-zsh-shell)
 * [VIM as your IDE](https://github.com/kuochuanpan/fomalhaut/wiki/Improve-your-VIM)
