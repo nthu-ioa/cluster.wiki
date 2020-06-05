@@ -1,4 +1,4 @@
-## Important things about Slurm if you're used to Torque
+## Important differences between Slurm and Torque
 
 * What Torque calls "queues" (`-q`), Slurm calls "partitions" (`-p`); the option `-q` to `srun` does something else.
 
