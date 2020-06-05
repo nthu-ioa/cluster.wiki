@@ -17,6 +17,12 @@ You will need to do the following before you can use jupyter on the cluster for 
 
 You can install jupyterlab into the base conda environment, and/or into any other conda environment you prefer.
 
+3. If you are a new user, from fomalhaut, `ssh m01` and answer 'yes' to the question about trusting the host. 
+
+Do all the above before starting to follow the instructions below.
+
+4. A recent change to jupyterlab has introduced an extra "one-off" step that comes *after* you have followed the steps below. The first time you successfully connect your browser to a jupyterlab session, you will be asked to enter your **token** and set a password. The token can be found in the log file that you job has written (look for `token=a_big_long_number`. Copy and paste that into the box that jupyter provides, and choose a password. You will be asked for the password whenever you connect in future. All this does is stop other clusters users spying on your jupyter sessions! 
+
 ## Running a Jupyter Lab Server using SLURM
 
 This is the best-practice way to use jupyter lab on the cluster. 
@@ -35,7 +41,7 @@ First, on the cluster login node, create a job script by copying the following e
 #SBATCH --cpus-per-task 1
 #SBATCH --mem 32G
 #SBATCH --job-name jupyter
-#SBATCH --output ${HOME}/jupyter-%J.log
+#SBATCH --output /data/YOUR_USERNAME/jupyter/jupyter-%J.log
 #SBATCH --time 3-0
 
 module load python
