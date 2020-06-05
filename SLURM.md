@@ -8,6 +8,7 @@ There is lots of useful information about Slurm on the web. Remember that our sy
 * https://arc-ts.umich.edu/beta/slurm-user-guide/
 * https://docs.rc.fas.harvard.edu/kb/convenient-slurm-commands/
 * https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
+* https://rcc.uchicago.edu/docs/tutorials/kicp-tutorials/running-jobs.html
 
 ### Basic commands
 
@@ -184,7 +185,6 @@ Environment variables (e.g. `SLURM_ARRAY_JOB_ID`, `SLURM_ARRAY_TASK_ID`) provide
 --array=100-200%4
 ``` 
 allows only 4 jobs in the array to run simultaneously. 
-
 
 ### Moving to Slurm from Torque
 
