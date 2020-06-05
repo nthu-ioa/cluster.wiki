@@ -50,7 +50,7 @@ cd /
 srun jupyter lab --no-browser --port MY_PORT_NUMBER
 ```
 
-This example requests 32GB of RAM and 2 cores for 3 days. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. The `cd /` line is just to set the root of the file tree in jupyterlab to something more useful than the directory where your job script lives. In this case it sets the root of the jupyter file tree to be the root of our file system, from which you can access `/cluster/home/yourusername` and `/data/yourusername`. See our page on [[Slurm]] for the meaning of `srun`.
+This example requests 32GB of RAM and 1 core for 3 days. If you need more or fewer resources, please adjust this as needed. We prefer interactive jupyter sessions to run on `m01`. The `cd /` line is just to set the root of the file tree in jupyterlab to something more useful than the directory where your job script lives. In this case it sets the root of the jupyter file tree to be the root of our file system, from which you can access `/cluster/home/yourusername` and `/data/yourusername`. See our page on [[Slurm]] for the meaning of `srun`.
 
 If you're happy to over-write the log file every time you start a new server, you can remove the `-%J` from the last `#SBATCH` command. You can change the path if you don't want the log file(s) in your home directory.
 
