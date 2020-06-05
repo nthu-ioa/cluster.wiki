@@ -7,6 +7,7 @@ There is lots of useful information about Slurm on the web. Remember that our sy
 * https://helpdesk.strw.leidenuniv.nl/wiki/doku.php?id=slurm_tutorial
 * https://arc-ts.umich.edu/beta/slurm-user-guide/
 * https://docs.rc.fas.harvard.edu/kb/convenient-slurm-commands/
+* https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
 
 ### Basic commands
 
@@ -119,6 +120,18 @@ srun python do_something.py
 ```
 
 The `#SBATCH --export=NONE` line stops slurm propagating _any_ environment variables from the submitting shell. Slurm does not start a login shell, so you have to explicitly source any configuration files that you need to set up your environment. For example, I define custom MODULEPATHs in my `~/.bash_profile`, so I need to `source ~/.bash_profile` in the slurm job script.
+
+You may want to add:
+
+```
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+```
+
+in your batch scripts to prevent python packages like numpy, numexpr and numba from creating many threads. These packages usually think you have access to all the cores on a machine even if you have only reserved a few of them with `--cpus-per-task`. For python multiprocessing jobs, you usually want multiple tasks with only one cpu/thread per task.
+
+See also:
+* https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
 
 ### Information about jobs
 
