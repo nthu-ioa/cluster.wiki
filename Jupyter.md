@@ -21,7 +21,7 @@ You can install jupyterlab into any of your conda environments.
 
 Do all the above before starting to follow the instructions below.
 
-4. A recent change to jupyterlab has introduced an extra "one-off" step that comes *after* you have followed the steps below. The first time you successfully connect your browser to a jupyterlab session, you will be asked to enter your **token** and set a password. The token can be found in the log file that you job has written (look for `token=a_big_long_number`. Copy and paste that into the box that jupyter provides, and choose a password. You will be asked for the password whenever you connect in future. All this does is stop other clusters users spying on your jupyter sessions! 
+4. A recent change to jupyterlab has introduced an extra "one-off" step. This comes *after* you have followed the steps below. The first time you successfully connect your browser to a jupyterlab session, you will be asked to enter your **token** and set a password. The token can be found in the log file that you job has written (look for `token=a_big_long_number`. Copy and paste that into the box that jupyter provides, and choose a password. You will be asked for the password whenever you connect in future. All this does is stop other clusters users spying on your jupyter sessions! 
 
 ## Running a Jupyter Lab Server using SLURM
 
