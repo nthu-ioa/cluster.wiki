@@ -17,7 +17,7 @@ You will need to do the following before you can use jupyter on the cluster for 
 
 You can install jupyterlab into the base conda environment, and/or into any other conda environment you prefer.
 
-3. If you are a new user, from fomalhaut, `ssh m01` and answer 'yes' to the question about trusting the host. 
+3. If you have never logged on to the `m01` node before: from fomalhaut, `ssh m01` and answer 'yes' to the question about trusting the host. 
 
 Do all the above before starting to follow the instructions below.
 
