@@ -8,7 +8,7 @@ After this you should have a file `~/.ssh/id_rsa.pub` on your machine.
 
 The following one-line command on your local machine adds the contents of your `~/.ssh/id_rsa.pub` file to a file called `~/.ssh/authorized_keys` in your fomalhaut home directory.
 
-`cat ~/.ssh/id_rsa.pub | ssh [USERNAME]@fomalhaut.astr.nthu.edu.tw "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >>  ~/.ssh/authorized_keys" && chmod 644 ~/.ssh/authorized_keys`
+`cat ~/.ssh/id_rsa.pub | ssh [USERNAME]@fomalhaut.astr.nthu.edu.tw "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >>  ~/.ssh/authorized_keys && chmod 644 ~/.ssh/authorized_keys`"
 
 Once you have done this, you should be asked for your *passphrase* (rather than your original password) whenever you log in to the cluster from your machine.
 
