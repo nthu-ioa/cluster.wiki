@@ -10,7 +10,7 @@ The following one-line command on your local machine adds the contents of your `
 
 `cat ~/.ssh/id_rsa.pub | ssh [USERNAME]@fomalhaut.astr.nthu.edu.tw "mkdir -p ~/.ssh && chmod 700 ~/.ssh && cat >>  ~/.ssh/authorized_keys && chmod 644 ~/.ssh/authorized_keys"`
 
-When you first run this command, you will be asked for your password (not the *passphrase* you just created). Starting from the next time you log in after running the command, you should be asked for the passphrase.
+When you first run this command, you will be asked for your password (not the *passphrase* you just created). You should be asked for the passphrase starting from the *next* time you log in, after running the command,
 
 If you have several machines that you use to access the cluster, you can follow the steps above for each of them. Alternatively, you can copy the id_rsa file (not id_rsa.pub) to "~/.ssh" on all the machines you log in from (although this is not good security practice).
 
