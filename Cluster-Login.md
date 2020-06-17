@@ -45,6 +45,8 @@ User your_username_here
 ```
 After adding these lines, you can connect by typing `ssh fomalhaut`, which is much shorter than `ssh user@fomalhaut.astr.nthu.edu.tw`.
 
+Note that `~/.ssh/config` must have restricted write permissions: `chmod 644 ~/.ssh/config`.
+
 ### Timeouts
 
 If you experience frequent timeouts, define a Host in `~/.ssh/config` as above and add the following two lines:
