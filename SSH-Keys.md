@@ -14,6 +14,8 @@ You will be asked for your original password (not the *passphrase* you just crea
 
 If you have several machines that you use to access the cluster, you can follow the steps above for each of them. Alternatively, you can copy the id_rsa file (not id_rsa.pub) to "~/.ssh" on all the machines you log in from (although this is not good security practice).
 
+Note that `~/.ssh/config` must have restricted write permissions: `chmod 644`.
+
 ### ssh-agent
 
 ssh-agent can remember your passphrase until you log out of your local machine, so you don't have to type it every time you connect. Starting ssh-agent uses a strange syntax:
@@ -67,5 +69,7 @@ Host c?? g?? m??
     ForwardX11 yes
     ForwardX11Trusted yes
 ```
+
+Remember, `~/.ssh/config` must have restricted write permissions: `chmod 644`.
 
 Now `ssh c01` (for example) should succeed without asking for a password.
