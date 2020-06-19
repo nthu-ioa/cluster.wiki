@@ -24,7 +24,9 @@ fomalhaut> squeue
                173       mem      zsh apcooper  R   15:57:57      1 m01
 ```
 
-Keywords: jobs have a JOBID and NAME. They run on PARTITIONS. Partitions are groups of NODES.
+Keywords: jobs have a JOBID and NAME. They run on PARTITIONS. Partitions are groups of NODES. Nodes have resources including cpus, memory, and GPUs (for the gpu partition only). 
+
+Users submit requests for these resources to Slurm using the `sbatch` and `srun` commands. 
 
 Submit a job script: `sbatch my_job.sh`
 
