@@ -36,7 +36,13 @@ Kill a job using its job ID: `scancel 12345`
 
 ### Interactive jobs
 
-The important things are: use a single node, get a terminal with `--pty`, start a shell (zsh in these examples).
+The important things are: use a single node, get a terminal with `--pty`, start a shell (bash in these examples).
+
+The simplest command to get an interactive shell is:
+
+`srun --pty bash`
+
+With no extra options, you will be allocated 2 threads on the CPU queue with access to 8 GB of RAM. Your session will have a lifetime of 10 days. You can (and ideally should) request a shorter runtime and only the resources you need for your job.
 
 Single node, reserve 8 logical cores for 1 hour, start bash:
 
@@ -49,6 +55,8 @@ Specify a partition and request a specific amount of RAM:
 `srun -N1 --ntasks-per-node=1 --time=1:00:00 --mem=32GB -p mem --pty zsh`
 
 If you are curious about why `srun` is used for interactive jobs and what is the difference between `srun` and `sbatch`, see this [this StackOverflow post](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters).
+
+**_We prefer uses only use interactive sessions for *really* interactive work, and we strongly discourage starting long-running jobs in interactive terminals._** 
 
 ### Logs
 
