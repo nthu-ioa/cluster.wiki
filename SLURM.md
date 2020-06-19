@@ -1,4 +1,4 @@
-The batch queue system on our cluster is called Slurm. This manages the resources allocated to jobs running on the compute nodes. Slurm replaces the previous system we used (called Torque/PBS).
+The batch queue system on our cluster is called Slurm. This manages the resources allocated to jobs running on the compute nodes. Slurm replaces our previous Torque/PBS system.
 
 ### Other examples / tutorials for Slurm
 
