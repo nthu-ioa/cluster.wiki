@@ -1,5 +1,10 @@
 The batch queue system on our cluster is called Slurm. This manages the resources allocated to jobs running on the compute nodes. Slurm replaces our previous Torque/PBS system.
 
+### Contents 
+
+[[Basic Commands | https://github.com/nthu-ioa/cluster/wiki/SLURM#basic-commands]]
+
+
 ### Other examples / tutorials for Slurm
 
 There is lots of useful information about Slurm on the web. If you find helpful information, please add a link here.
