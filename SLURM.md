@@ -1,6 +1,6 @@
 The batch queue system on our cluster is called Slurm. This manages the resources allocated to jobs running on the compute nodes. Slurm replaces our previous Torque/PBS system.
 
-#### Basic information 
+#### Basic information (on this page)
 
 * [[Basic commands | https://github.com/nthu-ioa/cluster/wiki/SLURM#basic-commands]]
 * [[Interactive jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#interactive-jobs]]
@@ -8,7 +8,7 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 * [[Getting information about jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#information-about-jobs]]
 * [[Environment variables | https://github.com/nthu-ioa/cluster/wiki/SLURM#environment-variables]]
 
-#### More detailed pages about important topics
+#### Other pages with details about important topics
 
 * [[Important notes about using Python, Conda and Jupyter with Slurm | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter]]
 * [[Job arrays | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Job-Arrays]]
