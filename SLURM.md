@@ -2,10 +2,15 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 
 ### Contents 
 
-[[Basic Commands | https://github.com/nthu-ioa/cluster/wiki/SLURM#basic-commands]]
-[[Interactive Jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#interactive-jobs]]
+* [[Basic commands | https://github.com/nthu-ioa/cluster/wiki/SLURM#basic-commands]]
+* [[Interactive jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#interactive-jobs]]
+* [[Logs | https://github.com/nthu-ioa/cluster/wiki/SLURM#logs]]
+* [[Getting information about jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#information-about-jobs]]
+* [[Environment variables | https://github.com/nthu-ioa/cluster/wiki/SLURM#environment-variables]]
 
-[[Slurm and GPUS | https://github.com/nthu-ioa/cluster/wiki/Slurm:-GPUs]]
+* [[Important notes about using Python, Conda and Jupyter with Slurm | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter]]
+* [[Job arrays | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Job-Arrays]]
+* [[Slurm and GPUS | https://github.com/nthu-ioa/cluster/wiki/Slurm:-GPUs]]
 
 ### Other examples / tutorials for Slurm
 
