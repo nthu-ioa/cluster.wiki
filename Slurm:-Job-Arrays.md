@@ -1,4 +1,7 @@
-Job arrays are useful for running many similar instances of a single program. Each instance has a unique 'index' that it can access through environment variables and wildcards in `sbatch` commands. 
+_(See [[SLURM]] for general information about the Slurm batch queue system)_ 
+***
+
+Slurm job arrays are useful for running many similar instances of a single program. Each instance has a unique 'index' that it can access through environment variables and wildcards in `sbatch` commands. 
 
 Grouping jobs into arrays is more efficient and easier to control than using your own loop to submit multiple individual instances of a jobscript. For example, you can easily cancel all the jobs at once.
 
