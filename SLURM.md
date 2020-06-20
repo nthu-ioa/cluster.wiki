@@ -10,7 +10,7 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 
 #### Other pages with details about important topics
 
-* [[Important notes about using Python, Conda and Jupyter with Slurm | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter]]
+* [[Important notes on using Python, Conda and Jupyter with Slurm | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter]]
 * [[Job arrays | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Job-Arrays]]
 * [[Slurm and GPUS | https://github.com/nthu-ioa/cluster/wiki/Slurm:-GPUs]]
 * [[Moving from Torque to Slurm |Torque to Slurm]].
@@ -110,56 +110,6 @@ srun python do_something.py
 
 You are encouraged to write your job scripts in bash if possible (currently you may run into trouble loading modules if you use other shells).
 
-#### Note on conda environments
-
-If you want to use a conda environment, the following will work:
-
-```bash
-#!/bin/bash
-#SBATCH --ntasks=8 
-#SBATCH --time=01:00:00
-#SBATCH --mem=32G
-
-module purge
-module load python
-source activate mycondaenvironment
-
-srun python do_something.py
-```
-
-**However**, this will break if it is _submitted_ from a shell in which a conda environment is already activated. The reason for this is complicated (it has to do with how slurm propagates environment variables).
-
-The following version should always work (if you use the bash shell):
-
-```bash
-#!/bin/bash
-#SBATCH --ntasks=8 
-#SBATCH --time=01:00:00
-#SBATCH --mem=32G
-#SBATCH --export=NONE
-
-source ~/.bash_profile
-
-module purge
-module load python
-source activate mycondaenvironment
-
-srun python do_something.py
-```
-
-The `#SBATCH --export=NONE` line stops slurm propagating _any_ environment variables from the submitting shell. Slurm does not start a login shell, so you have to explicitly source any configuration files that you need to set up your environment. For example, I define custom MODULEPATHs in my `~/.bash_profile`, so I need to `source ~/.bash_profile` in the slurm job script.
-
-You may want to add:
-
-```
-export OMP_NUM_THREADS=1
-export MKL_NUM_THREADS=1
-```
-
-in your batch scripts to prevent python packages like numpy, numexpr and numba from creating many threads. These packages usually think you have access to all the cores on a machine even if you have only reserved a few of them with `--cpus-per-task`. For python multiprocessing jobs, you usually want multiple tasks with only one cpu/thread per task.
-
-See also:
-* https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
 
 ### Information about jobs
 
@@ -169,7 +119,6 @@ Use sstat for details on resource usage:
 ```
 sstat -o JobID,MaxRSS,AveRSS,MaxPages,AvePages,AveCPU,MaxDiskRead,MaxDiskWrite 173
 ```
-
 After the job has run, use `sacct`. This will only be available for ~5 minutes after the job has completed.
 
 If you know the job ID, you can get a nice summary of essential information for completed jobs using:
