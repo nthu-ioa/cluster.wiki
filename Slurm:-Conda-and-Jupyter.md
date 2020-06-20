@@ -17,6 +17,8 @@ See also:
 
 ### Jupyter and Slurm
 
+See [[Jupyter]] page.
+
 ### Conda Environments and Slurm
 
 If you want to use a conda environment in your Slurm job, the following will work:
