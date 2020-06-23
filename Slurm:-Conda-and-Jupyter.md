@@ -1,15 +1,13 @@
 ### Python and Slurm
 
-If you are running Python code in a Slurm job, you may want to add the following lines in your `sbatch` script:
+If you are running Python code in a Slurm job, adding the following lines in your `sbatch` script will prevent python packages like numpy, numexpr and numba from creating many more threads than the number of cores you have requested for your job:
 
 ```
 export OMP_NUM_THREADS=2
 export MKL_NUM_THREADS=2
 ```
 
-This should prevent python packages like numpy, numexpr and numba from creating many more threads than the number of cores you have requested for your job. 
-
-These packages usually think you have access to all the cores on a machine even if you have only reserved a few of them with `--cpus-per-task`. For python multiprocessing jobs, you usually want multiple tasks with only one cpu/thread per task.
+For python multiprocessing jobs, you typically want multiple tasks with only one cpu/thread per task. However, the packages mentioned above usually assume you have access to all the cores on a machine, even if you have only reserved a few of them with `--cpus-per-task`. 
 
 See also:
 * https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
