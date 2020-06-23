@@ -19,7 +19,7 @@ See [[Jupyter]] page.
 
 ### Conda Environments and Slurm
 
-If you want to use a conda environment in your Slurm job, the following will work:
+If you want to use a conda environment in your Slurm job, you can source it in your `sbatch` script (after loading modules, but before starting job steps with `srun`)
 
 ```bash
 #!/bin/bash
