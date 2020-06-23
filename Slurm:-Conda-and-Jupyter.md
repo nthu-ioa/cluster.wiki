@@ -12,6 +12,8 @@ export VECLIB_MAXIMUM_THREADS=2
 
 For python multiprocessing jobs, you typically want multiple tasks with only one cpu/thread per task. However, the packages mentioned above usually assume you have access to all the cores on a machine, even if you have only reserved a few of them with `--cpus-per-task`. 
 
+Creating many more threads than you have CPUs allocated by Slurm will lead to your job running substantially slower, because all the threads will compete for the same limited number of cores. The job statistics reported by sstat/sacct/seff (e.g. MaxRSS) may also be wrong.
+
 See also:
 * https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
 
