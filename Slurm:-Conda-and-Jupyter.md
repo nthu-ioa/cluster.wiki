@@ -5,7 +5,7 @@ If you are running Python code in a Slurm job, adding the following lines in you
 ```
 export OMP_NUM_THREADS=2
 export MKL_NUM_THREADS=2
-export NUMEXPR_NUM_THREADS
+export NUMEXPR_NUM_THREADS=2
 export OPENBLAS_NUM_THREADS=2
 export VECLIB_MAXIMUM_THREADS=2
 ```
