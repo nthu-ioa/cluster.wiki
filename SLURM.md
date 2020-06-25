@@ -26,7 +26,7 @@ There is lots of useful information about Slurm on the web. If you find helpful 
 * https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
 * https://rcc.uchicago.edu/docs/tutorials/kicp-tutorials/running-jobs.html
 
-Remember that our system might not be configured in exactly the same way as those referred to in the pages below. Our current slurm version is 19.05.4.
+Remember that our system might not be configured in the same way as those in the pages above. Our current Slurm version is 19.05.4.
 
 ### Basic commands
 
