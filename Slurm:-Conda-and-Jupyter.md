@@ -27,7 +27,7 @@ source activate mycondaenvironment
 srun python do_something.py
 ```
 
-**However**, this will break if it is _submitted_ from a shell in which a conda environment is already activated. The reason for this is complicated (it has to do with how slurm propagates environment variables).
+**However**, this will break if it is _submitted_ from a shell in which a conda environment is already activated (e.g. from a terminal inside a jupyterlab session). The reason for this is complicated (it has to do with how Slurm propagates environment variables).
 
 The following version should always work (if you use the bash shell):
 
@@ -47,5 +47,5 @@ source activate mycondaenvironment
 srun python do_something.py
 ```
 
-The `#SBATCH --export=NONE` line stops slurm propagating _any_ environment variables from the submitting shell. Slurm does not start a login shell, so you have to explicitly source any shell configuration files that you need to set up your environment. For example, I define custom MODULEPATHs in my `~/.bash_profile`, so I need to `source ~/.bash_profile` in the slurm job script.
+The `#SBATCH --export=NONE` line stops Slurm propagating _any_ environment variables from the submitting shell. Slurm does not start a login shell, so you have to explicitly source any shell configuration files that you need to set up your environment. For example, I define custom MODULEPATHs in my `~/.bash_profile`, so I need to `source ~/.bash_profile` in the Slurm job script.
 
