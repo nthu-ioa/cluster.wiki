@@ -32,3 +32,7 @@ Environment variables (e.g. `SLURM_ARRAY_JOB_ID`, `SLURM_ARRAY_TASK_ID`) provide
 --array=100-200%4
 ``` 
 allows only 4 jobs in the array to run simultaneously. 
+
+##### See also:
+
+* https://help.rc.ufl.edu/doc/SLURM_Job_Arrays#Array_ID_use_in_Scripts
