@@ -10,7 +10,7 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 
 #### Other pages with details about important topics
 
-* [[Important notes on jobs that use multiple threads|https://github.com/nthu-ioa/cluster/wiki/Slurm%3A-Programs-with-many-threads]
+* [[Important notes on jobs that use multiple threads|https://github.com/nthu-ioa/cluster/wiki/Slurm%3A-Programs-with-many-threads]]
 * [[Important notes on using Python, Conda and Jupyter with Slurm | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter]]
 * [[Job arrays | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Job-Arrays]]
 * [[Slurm and GPUS | https://github.com/nthu-ioa/cluster/wiki/Slurm:-GPUs]]
