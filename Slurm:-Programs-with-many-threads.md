@@ -2,7 +2,7 @@ Slurm jobs on the cluster only have access to the number of CPUs that they ask f
 
 Usually it is optimal to create only as many threads as you have CPUs to work on them. In some cases it might make sense to slightly oversubscribe the CPUs. However, creating many (e.g. factors of 10) more threads than you have CPUs allocated by Slurm will lead to your job running substantially slower. All the threads will be fighting for time on the same set of CPUs and switching between them wastes a lot of time.
 
-If you write your own multithreaded code, it should be straightforward to limit the number of threads it uses. If you are using cores or libraries written by other people, you should know about and use any options they provide to limit their thread count. Often this is done by setting environment variables (see section below).
+If you write your own multithreaded code, it should be straightforward to limit the number of threads it uses. If you are using cores or libraries written by others, you should use whatever options they provide to limit their thread count. Often this is done by setting environment variables (see section below).
 
 Sometimes multithreaded codes try to *guess* how many CPUs they have access to. These guesses can sometimes be wrong on many-core machines under systems like Slurm. It is always better to tell your program exactly how many threads it can use, rather than letting it guess. Remember that Slurm jobs have access to environment variables like `SLURM_CPUS_ON_NODE`, so you don't need to hard-code resource limits into your program.
 
