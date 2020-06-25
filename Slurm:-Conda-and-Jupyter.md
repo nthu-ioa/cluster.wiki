@@ -1,6 +1,6 @@
 ### Python and Slurm
 
-If you are running Python code in a Slurm job, please read [[Slurm:-Programs-with-many-threads this page about multithreading in Slurm]], and following the suggestions under the section about environment variables. Adding the suggested `export` lines in your `sbatch` script will prevent python packages like numpy, numexpr and numba from creating many more threads than the number of cores you have requested for your job.
+If you are running Python code in a Slurm job, please read [[the page about multithreading in Slurm|Slurm:-Programs-with-many-threads]], and following the suggestions under the section about environment variables. Adding the suggested `export` lines in your `sbatch` script will prevent python packages like numpy, numexpr and numba from creating many more threads than the number of cores you have requested for your job.
 
 See also:
 * https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
