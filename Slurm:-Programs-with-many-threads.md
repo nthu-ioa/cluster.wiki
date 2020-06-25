@@ -4,7 +4,7 @@ Usually it is optimal to create only as many threads as you have CPUs to work on
 
 If you have written a multithreaded program yourself, it should be straightforward to limit the number of threads it uses. If you are using cores or libraries written by other people, you should know about and use any options they provide to limit their thread count. Often this is done by setting environment variables (see section below).
 
-Sometimes multithreaded codes try to *guess* how many CPUs they have access to. These guesses can sometimes be wrong on many-core machines under systems like Slurm. It is always better to tell your program exactly how many threads it can use, rather than letting it guess. Remember that jobs have access to environment variables `SLURM_CPUS_ON_NODE`, so you don't need to hard-code resource limits into your program.
+Sometimes multithreaded codes try to *guess* how many CPUs they have access to. These guesses can sometimes be wrong on many-core machines under systems like Slurm. It is always better to tell your program exactly how many threads it can use, rather than letting it guess. Remember that Slurm jobs have access to environment variables like `SLURM_CPUS_ON_NODE`, so you don't need to hard-code resource limits into your program.
 
 You can `ssh` to the node where you job is running and use `top`, `htop` or `ps` to check how many threads it's using. It makes sense to do this, especially if you are using code written by other people, and even more so if your code involves python libraries. 
 
