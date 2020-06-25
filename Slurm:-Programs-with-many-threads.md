@@ -1,0 +1,34 @@
+Slurm jobs on the cluster only have access to the number of CPUs that they ask for. For example, if you request `--cpus-per-task=4`, your job will only be able to run 4 threads at once.
+
+Usually it is optimal to create only as many threads as you have CPUs to work on them. In some cases it might make sense to slightly oversubscribe the CPUs. However, creating many (e.g. factors of 10) more threads than you have CPUs allocated by Slurm will lead to your job running substantially slower. All the threads will be fighting for time on the same set of CPUs and switching between them wastes a lot of time.
+
+If you have written a multithreaded program yourself, it should be straightforward to limit the number of threads it uses. If you are using cores or libraries written by other people, you should know about and use any options they provide to limit their thread count. Often this is done by setting environment variables (see section below).
+
+Sometimes multithreaded codes try to *guess* how many CPUs they have access to. These guesses can sometimes wrong on many-core machines under systems like Slurm. It is always better to tell your program how many threads it can use, rather than letting it guess.
+
+You can `ssh` to the node where you job is running and use `top`, `htop` or `ps` to check how many threads it's using. It makes sense to do this, especially if you are using code written by other people, and even more so if your code involves python libraries. 
+
+Note: up to June 24th 2020 it was possible for threads created by Slurm jobs to run on CPUs that the jobs did not ask for, up to the capacity of the machine. This is no longer the case.
+
+##### Controlling thread creation with environment variables
+
+The following list should cover most common multithreading APIs. In most cases `OMP_NUM_THREADS` should be enough, but some python libraries (particularly those for machine learning) may require almost all of these to be set. These examples assume your job uses 2 cpus.
+
+```
+export OMP_NUM_THREADS=2
+export MKL_NUM_THREADS=2
+export NUMEXPR_NUM_THREADS=2
+export OPENBLAS_NUM_THREADS=2
+export VECLIB_MAXIMUM_THREADS=2
+```
+
+##### Hyperthreading and --cpus-per-task
+
+Currently, our Slurm system is set up such that it will not allocate two hyperthreads on one core to different jobs. This means that, in practice, it only makes sense to ask for even numbers of `--cpus-per-task`. If you ask for an odd number, Slurm will round up your request. For example, `--cpus-per-task=1` will give you 2 CPUs, `--cpus-per-task=3`, will give you 4 CPUs, and so on.
+
+##### Slurm enforces CPU affinity
+
+Currently our Slurm is configured to bind jobs to CPUs, and to do so in a deterministic way. For some special cases this might not be optimal. There are (probably) ways to work round this if necessary, so please let the administrators know if you think this might affect the performance of your jobs.
+
+
+
