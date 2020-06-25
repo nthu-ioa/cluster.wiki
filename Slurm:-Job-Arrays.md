@@ -35,4 +35,4 @@ allows only 4 jobs in the array to run simultaneously.
 
 ##### See also:
 
-* https://help.rc.ufl.edu/doc/SLURM_Job_Arrays#Array_ID_use_in_Scripts
+* https://help.rc.ufl.edu/doc/SLURM_Job_Arrays
