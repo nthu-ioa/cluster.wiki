@@ -12,11 +12,14 @@ If you are using cores or libraries written by others, you should use whatever o
 
 Sometimes multithreaded codes try to *guess* how many CPUs they have access to. These guesses can be wrong, especially on many-core machines using resource managers like Slurm. It is always better to tell your program exactly how many threads it can use, rather than letting it guess. Again, you can use the information Slurm provides about the resource allocation within jobs to do this.
 
-You can `ssh` to the node where you job is running and use `top`, `htop` or `ps` to check how many threads it's using. It makes sense to do this, especially if you are using code written by other people, and even more so if your code involves python libraries. 
 
 Note: up to June 24th 2020 it was possible for threads created by Slurm jobs to run on CPUs that the jobs did not ask for, up to the capacity of the machine. This is no longer the case.
 
-##### Controlling thread creation with environment variables
+##### Check how many threads are being used by a running job
+
+You can `ssh` to the node where you job is running and use `top`, `htop` or `ps` to check how many threads it's using. It makes sense to do this, especially if you are using code written by other people, and even more so if your code involves python libraries. 
+
+##### Control thread creation with environment variables
 
 The following list should cover most common multithreading APIs. In most cases `OMP_NUM_THREADS` should be enough, but some python libraries (particularly those for machine learning) may require almost all of these to be set. These examples assume your job uses 2 cpus.
 
@@ -28,7 +31,7 @@ export OPENBLAS_NUM_THREADS=2
 export VECLIB_MAXIMUM_THREADS=2
 ```
 
-##### Hyperthreading and --cpus-per-task
+##### Hyperthreads and --cpus-per-task
 
 Currently, our Slurm system is set up such that it will not allocate two hyperthreads on one core to different jobs. This means that, in practice, it only makes sense to ask for even numbers of `--cpus-per-task`. If you ask for an odd number, Slurm will round up your request. For example, `--cpus-per-task=1` will give you 2 CPUs, `--cpus-per-task=3`, will give you 4 CPUs, and so on.
 
