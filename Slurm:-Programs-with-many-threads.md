@@ -21,14 +21,14 @@ You can `ssh` to the node where you job is running and use `top`, `htop` or `ps`
 
 ##### Control thread creation with environment variables
 
-The following list should cover most common multithreading APIs. In most cases `OMP_NUM_THREADS` should be enough, but some python libraries (particularly those for machine learning) may require almost all of these to be set. These examples assume your job uses 2 cpus.
+The following list should cover most common multithreading APIs. In most cases `OMP_NUM_THREADS` should be enough, but some python libraries (particularly those for machine learning) may require almost all of these to be set. This example assumes you have a single-instance job that you want to to use all the CPUs you have allocated. 
 
 ```
-export OMP_NUM_THREADS=2
-export MKL_NUM_THREADS=2
-export NUMEXPR_MAX_THREADS =2
-export OPENBLAS_NUM_THREADS=2
-export VECLIB_MAXIMUM_THREADS=2
+export OMP_NUM_THREADS=$SLURM_CPUS_ON_NODE
+export MKL_NUM_THREADS=$SLURM_CPUS_ON_NODE
+export NUMEXPR_MAX_THREADS=$SLURM_CPUS_ON_NODE
+export OPENBLAS_NUM_THREADS=$SLURM_CPUS_ON_NODE
+export VECLIB_MAXIMUM_THREADS=$SLURM_CPUS_ON_NODE
 ```
 
 ##### Hyperthreads and --cpus-per-task
