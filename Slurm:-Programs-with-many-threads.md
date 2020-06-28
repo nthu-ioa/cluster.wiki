@@ -31,6 +31,8 @@ export OPENBLAS_NUM_THREADS=$SLURM_CPUS_ON_NODE
 export VECLIB_MAXIMUM_THREADS=$SLURM_CPUS_ON_NODE
 ```
 
+To be clear: if you have asked for `--cpus-per-task=4` and started one task with `srun`, then `$SLURM_CPUS_ON_NODE` will be equal to 4, *not* the actual number of CPUs on the node (72 or 80).
+
 ##### Hyperthreads and --cpus-per-task
 
 Currently, our Slurm system is set up such that it will not allocate two hyperthreads on one core to different jobs. This means that, in practice, it only makes sense to ask for even numbers of `--cpus-per-task`. If you ask for an odd number, Slurm will round up your request. For example, `--cpus-per-task=1` will give you 2 CPUs, `--cpus-per-task=3`, will give you 4 CPUs, and so on.
