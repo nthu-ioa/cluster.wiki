@@ -1,3 +1,7 @@
+**Quick version: please try limit the number of threads your program uses to be similar to the number or cores you request through Slurm. If you are using code you didn't write yourself, you can usually do this by setting environment variables (see below).**
+
+#### Slurm, CPUs and threads
+
 Slurm jobs on the cluster only have access to the number of CPUs that they ask for. For example, if you request `--cpus-per-task=4`, your job will only be able to run 4 threads at once.
 
 Usually it is optimal to create only as many threads as you have CPUs to work on them. In some cases it might make sense to slightly oversubscribe the CPUs. However, creating many (e.g. factors of 10) more threads than you have CPUs allocated by Slurm will lead to your job running substantially slower. All the threads will be fighting for time on the same set of CPUs and switching between them wastes a lot of time.
@@ -17,7 +21,7 @@ The following list should cover most common multithreading APIs. In most cases `
 ```
 export OMP_NUM_THREADS=2
 export MKL_NUM_THREADS=2
-export NUMEXPR_NUM_THREADS=2
+export NUMEXPR_MAX_THREADS =2
 export OPENBLAS_NUM_THREADS=2
 export VECLIB_MAXIMUM_THREADS=2
 ```
