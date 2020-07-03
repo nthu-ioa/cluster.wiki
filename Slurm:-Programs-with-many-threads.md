@@ -12,8 +12,7 @@ If you are using cores or libraries written by others, you should use whatever o
 
 Sometimes multithreaded codes try to *guess* how many CPUs they have access to. These guesses can be wrong, especially on many-core machines using resource managers like Slurm. It is always better to tell your program exactly how many threads it can use, rather than letting it guess. Again, you can use the information Slurm provides about the resource allocation within jobs to do this.
 
-
-Note: up to June 24th 2020 it was possible for threads created by Slurm jobs to run on CPUs that the jobs did not ask for, up to the capacity of the machine. This is no longer the case.
+Until recently, on our machine, it was possible for jobs to create new threads to run on CPUs that they did not reserve through Slurm. This is no longer the case.
 
 ##### Check how many threads are being used by a running job
 
@@ -30,6 +29,8 @@ export NUMEXPR_MAX_THREADS=$SLURM_CPUS_ON_NODE
 export OPENBLAS_NUM_THREADS=$SLURM_CPUS_ON_NODE
 export VECLIB_MAXIMUM_THREADS=$SLURM_CPUS_ON_NODE
 ```
+
+As a shortcut, you can `module load slurm_limit_threads`. This module just sets the environment variables as above.
 
 To be clear: if you have asked for `--cpus-per-task=4` and started one task with `srun`, then `$SLURM_CPUS_ON_NODE` will be equal to 4, *not* the actual number of CPUs on the node (72 or 80).
 
