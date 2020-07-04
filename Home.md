@@ -24,6 +24,18 @@ The following people serve as cluster administrators on behalf of the IoA facult
  * Andrew Cooper
  * Hsiang-Yi Karen Yang
 
+## Acknowledgements
+
+Please add the following to *any* papers for which any author has made use of the cluster, however minor. These acknowledgements help with future funding requests.
+
+```
+This work used high-performance computing facilities operated by the
+Center for Informatics and Computation in Astronomy (CICA) at National
+Tsing Hua University. This equipment was funded by the Ministry of
+Education of Taiwan, the Ministry of Science and Technology of Taiwan,
+and National Tsing Hua University.
+```
+
 ## Further information 
 
 These links go to the previous wiki...
