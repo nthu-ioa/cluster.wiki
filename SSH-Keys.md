@@ -1,6 +1,6 @@
-## Main instructions 
+An ssh key is much more secure than using a password alone. If you use ssh-agent, you can also avoid having to type a password at all. We strongly recommend you connect to the cluster with an ssh key.
 
-An ssh key is much more secure than using a password alone. If you use ssh-agent, you can also avoid having to type a password at all.
+## Instructions to set up your SSH key
 
 On your local machine:
 
@@ -18,7 +18,7 @@ If you have several machines that you use to access the cluster, you can follow 
 
 Note that `~/.ssh/config` must have restricted write permissions: `chmod 644`.
 
-## Other information 
+## Other useful information 
 
 ### ssh-agent
 
