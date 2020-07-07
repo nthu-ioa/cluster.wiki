@@ -36,3 +36,4 @@ allows only 4 jobs in the array to run simultaneously.
 ##### See also:
 
 * https://help.rc.ufl.edu/doc/SLURM_Job_Arrays
+* https://wiki.rc.ucl.ac.uk/wiki/Example_Submission_Scripts.html#Array_job_script_with_parameters_file_example
