@@ -15,8 +15,8 @@
 | gsl     | 2.5    |  `gsl/2.5`      | `gcc/8.3.0`  | |
 | szip    | 2.1.1  | `szip/2.1.1`    | `gcc/8.3.0`  | |
 | zlib    | 1.2.11 | `zlib/1.2.11`   | `gcc/8.3.0`  | |
-| fftw    | 2.1.5  | `fftw/2.1.5     | `gcc/8.3.0`  | No OMP or OpenMPI support, ask if needed |
-| fftw3   | 3.3.8  | `fftw/3.3.8     | `gcc/8.3.0+openmpi/3.1.4` | With OMP/OpenMPI support and AVX512 support |
+| fftw    | 2.1.5  | `fftw/2.1.5`    | `gcc/8.3.0`  | No OMP or OpenMPI support, ask if needed |
+| fftw3   | 3.3.8  | `fftw/3.3.8`    | `gcc/8.3.0+openmpi/3.1.4` | With OMP/OpenMPI support and AVX512 support |
 
 ### High-performance numerical libraries 
 
