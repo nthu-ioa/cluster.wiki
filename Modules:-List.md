@@ -6,14 +6,17 @@
 | python | 3.7 | `python/3.7_conda` | See [python notes](Python) |
 | lua | 5.3.5 | `lua/5.3.5 | (depends on `gcc/8.3.0`, probably no need)|
 
+
 ### Libraries
 | Software | Version | Module | Toolchains | Notes |
 | --- | --- | --- | --- | --- |
 | cfitsio | 3450   | `cfitsio/3450`  | `gcc/8.3.0`  | |
-| hdf5    | 1.8.21 | `hdf5/1.8.21`   | `gcc/8.3.0`  | Flavours: `serial`, `serial_api_v18` |
+| hdf5    | 1.8.21 | `hdf5/1.8.21`   | `gcc/8.3.0`  | Flavors: `serial`, `serial_api_v18` |
 | gsl     | 2.5    |  `gsl/2.5`      | `gcc/8.3.0`  | |
 | szip    | 2.1.1  | `szip/2.1.1`    | `gcc/8.3.0`  | |
 | zlib    | 1.2.11 | `zlib/1.2.11`   | `gcc/8.3.0`  | |
+| fftw    | 2.1.5  | `fftw/2.1.5 | No OMP or OpenMPI support, ask if needed |
+| fftw3   | 3.3.8  | `fftw/3.3.8 | With OMP/OpenMPI support and AVX512 support |
 
 ### High-performance numerical libraries 
 
