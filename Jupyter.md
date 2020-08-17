@@ -17,11 +17,11 @@ You will need to do the following before you can use jupyter on the cluster for 
 
 You can install jupyterlab into any of your conda environments.
 
-3. If you have never logged on to the `m01` node before: from fomalhaut, `ssh m01` and answer 'yes' to the question about trusting the host. 
+3. If you have never logged on to the `m01` node before: from fomalhaut, `ssh m01` and answer 'yes' to the question about trusting the host. If you are asked for a password, this will be your original login password that you set when you were first given access to the cluster (you may have set up a private ssh key to connect to fomalhaut with its own passphrase -- that is not what is being asked for here). 
 
 Do all the above before starting to follow the instructions below.
 
-4. A recent change to jupyterlab has introduced an extra "one-off" step. This comes *after* you have followed the steps below. The first time you successfully connect your browser to a jupyterlab session, you will be asked to enter your **token** and set a password. The token can be found in the log file of your jupyter job (look for `token=` followed by a long number). Copy and paste that number into the box that jupyter provides, then choose a password. You will be asked for this password whenever you connect in future. The point of this password is to stop other clusters users connecting to your jupyter sessions! 
+4. A recent change to jupyterlab has introduced an extra "one-off" step. This comes *after* you have followed the steps below. The first time you successfully connect your browser to a jupyterlab session, you will be asked to enter your **token** and set a password. The token can be found in the log file of your jupyter job (look for `token=` followed by a long number). Copy and paste that number into the box that jupyter presents, then choose a password. You will be asked for this jupyter password whenever you connect in future. The point of the password is to stop other clusters users connecting to your jupyter sessions! 
 
 ## Running a Jupyter Lab Server using SLURM
 
