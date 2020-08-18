@@ -2,7 +2,7 @@
 
 Load the python module: `module load python` <br>
 Make an environment: `conda create --name {env name} python={version} {packages}` <br>
-For example: `conda create --name mypy python=3.6 numpy scipy matplotlib` <br>
+For example: `conda create --name {env name} python=3.6 numpy scipy matplotlib` <br>
 Use the environment: `source activate {env name}`
 
 ## Conda
