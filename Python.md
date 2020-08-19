@@ -15,8 +15,7 @@ We recommend creating a new conda environment and installing your own packages i
 
 ```conda create --name mypy python=3.6 numpy```
 
-If you see the following, you forgot `--name` (a common mistake!):
-`CondaValueError: The target prefix is the base prefix. Aborting.`
+If you see the error `CondaValueError: The target prefix is the base prefix. Aborting`, it means you forgot `--name` in the command above (a common mistake!).
 
 Notice the packages that will get installed in your new environment (always a good idea to check this):
 
