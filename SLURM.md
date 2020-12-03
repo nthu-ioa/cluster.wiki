@@ -4,6 +4,7 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 
 * [[Basic commands | https://github.com/nthu-ioa/cluster/wiki/SLURM#basic-commands]]
 * [[Interactive jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#interactive-jobs]]
+* [[What queues are available? | https://github.com/nthu-ioa/cluster/wiki/SLURM#queues]]
 * [[Logs | https://github.com/nthu-ioa/cluster/wiki/SLURM#logs]]
 * [[Getting information about jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#information-about-jobs]]
 * [[Environment variables | https://github.com/nthu-ioa/cluster/wiki/SLURM#environment-variables]]
@@ -73,6 +74,15 @@ Specify a partition and request a specific amount of RAM:
 If you are curious about why `srun` is used for interactive jobs and what is the difference between `srun` and `sbatch`, see this [this StackOverflow post](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters).
 
 **_We prefer uses only use interactive sessions for *really* interactive work, and we strongly discourage starting long-running jobs in interactive terminals._** 
+
+### Queues
+
+* **cpu**: General-purpose queue, including all the CPU nodes (`c01` to `c13`. Use this for general MPI and OpenMP jobs, and serial jobs. Most users can use this queue without worrying about the difference  Users who need to maximize performance for vert intensive jobs should consider specializing their jobs to one of the two different types of CPU nodes. All nodes have roughly 2GB of RAM per logical core.
+* **c6140**, **c6240**: subsets of the cpu queue containing only one of the two CPU types. For maximum performance, compile for only one of these types and use the appropriate queue.
+* **mem**: Jobs using this queue should try to make use of the larger memory available on the constituent nodes (`m01`, `m02`). Jupyter notebook jobs should use `m01`.
+* **gpu**: 3 nodes equivalent to the Xeon 6140 CPU nodes, but with 2-4 GPU cards available per node (see specification).
+
+Notes: **all** nodes use hyper-threading, so the minimum number of logical cores allocated will be 2. All nodes pin jobs to cores.
 
 ### Logs
 
