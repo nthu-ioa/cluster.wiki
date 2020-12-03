@@ -14,7 +14,7 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 * [[Important notes on using Python, Conda and Jupyter with Slurm | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter]]
 * [[Job arrays | https://github.com/nthu-ioa/cluster/wiki/Slurm:-Job-Arrays]]
 * [[Slurm and GPUS | https://github.com/nthu-ioa/cluster/wiki/Slurm:-GPUs]]
-* [[Moving from Torque to Slurm |Torque to Slurm]].
+* [[Moving from Torque to Slurm |Torque to Slurm]]
 
 ### Other examples / tutorials for Slurm
 
