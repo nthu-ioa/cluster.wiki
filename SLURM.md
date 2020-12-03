@@ -75,7 +75,9 @@ If you are curious about why `srun` is used for interactive jobs and what is the
 
 **_We prefer uses only use interactive sessions for *really* interactive work, and we strongly discourage starting long-running jobs in interactive terminals._** 
 
-### Slurm Queues (partitions)
+### Queues
+
+The following Slurm partitions are available:
 
 * **cpu**: General-purpose queue, including all the CPU nodes (`c01` to `c13`). Use this for general MPI and OpenMP jobs, and serial jobs. Most users can use this queue without worrying about the difference  Users who need to maximize performance for vert intensive jobs should consider specializing their jobs to one of the two different types of CPU nodes. All nodes have roughly 2GB of RAM per logical core.
 * **c6140**, **c6240**: subsets of the cpu queue containing only one of the two CPU types. For maximum performance, compile for only one of these types and use the appropriate queue.
