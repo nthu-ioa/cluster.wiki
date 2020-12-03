@@ -18,6 +18,7 @@ Centos 7
   * 2 Xeon Gold 6240R 2.4Ghz CPUs with hyperthreading: 96 logical cores (2x24 physical cores) per node
   * 256 GB of RAM per node (2.3 GB per logical core)
   * Total 432 physical cores, 2.3TB RAM
+  * *Over all cpu nodes*, 1152 logical cores with ~2GB/core.
 * GPU nodes: 
   * `g01`, `g02` (2 GTX-2080-ti GPUs, 128GB RAM)
   * `g03` (4 GTX-2080-ti GPUs, 384 GB RAM)
