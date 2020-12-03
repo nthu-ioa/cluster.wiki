@@ -7,13 +7,17 @@ Centos 7
 * Head node: 16 cores with 48G RAM.
 * Memory Nodes: 
   * `m01` (384 GB RAM)
-  * `m02` (756 GB RAM)
+  * `m02` (1280 GB RAM)
   * 2 Xeon Gold 6248 2.5GHz CPUs with hyperthreading: 80 logical cores (2x20 physical cores) per node
 * Compute nodes: 
   * `c01` to `c04` 
   * 2 Xeon Gold 6140 2.3Ghz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
-  * 384 GB of RAM per node (5.3 GB per logical core)
-  * Total 144 physical cores, 1.5TB RAM
+  * 196 GB of RAM per node (2.5 GB per logical core)
+  * Total 144 physical cores, 784GB RAM
+  * `c05` to `c13` 
+  * 2 Xeon Gold 6240R 2.4Ghz CPUs with hyperthreading: 96 logical cores (2x24 physical cores) per node
+  * 256 GB of RAM per node (2.3 GB per logical core)
+  * Total 432 physical cores, 2.3TB RAM
 * GPU nodes: 
   * `g01`, `g02` (2 GTX-2080-ti GPUs, 128GB RAM)
   * `g03` (4 GTX-2080-ti GPUs, 384 GB RAM)
