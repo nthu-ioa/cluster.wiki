@@ -1,7 +1,3 @@
-## Operating System
-
-Centos 7
-
 ## Nodes
 
 * Head node: 16 cores with 48G RAM.
@@ -29,3 +25,7 @@ Centos 7
   * `/cluster` (including home): 96TB with RAID6.
   * `/data`: 160TB with RAID6.
 * Interconnect: Mellanox EDR Inifiniband (100 Gb/s)
+
+## Operating System
+
+Centos 7
