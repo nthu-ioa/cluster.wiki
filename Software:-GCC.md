@@ -10,7 +10,7 @@ Power users may care about small differences, which correspond to the following 
 
 * Fomalhaut: `l2-cache-size=11264, -mno-avx512vnni`	`
 * `c` nodes, 6140: `l2-cache-size=25344, -mno-avx512vnni`
-* `c` nodes, 6240R: `--param l2-cache-size=36608 -mno-avx512vnni`
+* `c` nodes, 6240R: `l2-cache-size=36608 -mno-avx512vnni`
 * `g` nodes: `l2-cache-size=25344, -mno-avx512vnni`
 * `m` nodes: `l2-cache-size=28160, -mavx512vnni`
 
