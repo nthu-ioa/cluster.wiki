@@ -4,7 +4,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Latest News
 
-* [**November 22nd 2020**] Phase 2 upgrade: 9 new CPU nodes (c05 to c13), 96 logical cores/node, each with 2.3GB RAM. See specifications for details. Storage upgrade coming soon.
+* [**November 22nd 2020**] Phase 2 upgrade: 9 new CPU nodes (c05 to c13), 96 logical cores/node, each with 2.3GB RAM. See specifications and [https://github.com/nthu-ioa/cluster/wiki/SLURM#queues](slurm queue description) for details. Storage upgrade coming soon.
 
 ## Getting started and important information
 
