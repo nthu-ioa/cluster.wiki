@@ -4,9 +4,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Latest News
 
-* [**July 6th 2020**] The changeover to Slurm is complete. Torque/PBS has been disabled.
-
-* [June 5th 2020] We are moving to the Slurm batch queue system, which is better maintained and offers more options than PBS/Torque. [[Slides here| https://github.com/nthu-ioa/cluster/blob/master/slides/CICA_Slurm_June_5_2020.pdf]], please refer to [[Slurm]] and [[Torque-to-Slurm]] pages for details. The PBS/Torque system will be disabled around 6/29. Please start learning the Slurm commands and converting your scripts as soon as possible.
+* [**November 22nd 2020**] Phase 2 upgrade: 9 new CPU nodes (c05 to c13), 96 logical cores/node, each with 2.3GB RAM. See specifications for details. Storage upgrade coming soon.
 
 ## Getting started and important information
 
