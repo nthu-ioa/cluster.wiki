@@ -74,6 +74,6 @@ Host c?? g?? m??
     ForwardX11Trusted yes
 ```
 
-Remember, `~/.ssh/config` must have restricted write permissions: `chmod 644`.
+Remember, `~/.ssh/config` must have restricted write permissions: `chmod 644 config`.
 
 Now `ssh c01` (for example) should succeed without asking for a password.
