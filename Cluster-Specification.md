@@ -24,7 +24,7 @@
 * Storage: 
   * `/cluster` (including home): 96TB with RAID6.
   * `/data`: 160TB with RAID6.
-* Interconnect: Mellanox EDR Inifiniband (100 Gb/s)
+* Interconnect: Mellanox EDR Infiniband (100 Gb/s)
 
 ## Operating System
 
