@@ -147,7 +147,7 @@ make install
 
 will give you `/cluster/software/foo/1.2.0/bin`, `/cluster/software/foo/1.2.0/lib`, `/cluster/software/foo/1.2.0/man` etc.. A different version can then be installed under `/cluster/software/foo/2.1.0`.
 
-Users can do the same thing under paths they can write to (e.g. `/home/evergiven/modules`).
+Users can do the same thing under paths they can write to (e.g. `/cluster/home/evergiven/modules`).
 
 ## Toolchains
 
