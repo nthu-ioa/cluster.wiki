@@ -1,6 +1,6 @@
 ## Nodes
 
-* Head node: 16 cores with 48G RAM.
+* Head node: 16 cores with 100G RAM.
 * Memory Nodes: 
   * `m01` (1024 GB RAM)
   * `m02` (1280 GB RAM)
