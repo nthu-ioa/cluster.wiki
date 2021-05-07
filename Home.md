@@ -4,9 +4,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Latest News
 
-* [**March 29th 2021**] The `m01` node now has 1024TB of RAM.
-
-* [**November 30th 2020**] Phase 2 upgrade: 9 new CPU nodes (`c05` to `c13`), 96 logical cores/node, each with 2.3GB RAM. `m02` now has 1.2TB of RAM. See [[specification|Cluster-Specification]] and [[slurm queue description|https://github.com/nthu-ioa/cluster/wiki/SLURM#queues]] for details. Storage upgrade coming soon.
+* [**May 7th 2011**] The cluster will be out of service on Saturday May 8th due to a planned power cut in Tsing Hua Lab. Reduced service will resume on May 9th, full service on afternoon of May 10th. See emails for announcements.
 
 ## Getting started and important information
 
