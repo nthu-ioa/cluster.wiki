@@ -4,7 +4,9 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Latest News
 
-* [**May 7th 2011**] The cluster will be out of service on Saturday May 8th due to a planned power cut in Tsing Hua Lab. Reduced service will resume on May 9th, full service on afternoon of May 10th. See emails for announcements.
+* [**May 13th 2021**] Temporary shutdown during rolling blackouts.
+ 
+* [**May 10th 2021**] Maintenance complete, normal service resumed.
 
 ## Getting started and important information
 
