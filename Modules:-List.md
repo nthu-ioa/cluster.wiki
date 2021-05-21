@@ -36,7 +36,7 @@ For more details of different linear algebra libraries, see:
 | git | 2.21.0| `git/2.21.0` | `gcc/8.3.0` | Version control software |
 | cmake | 3.14.1 |  `cmake/3.14.1`| `gcc/8.3.0` | Alternative build control tools |
 | parallel | 20200322 |  `parallel/2020322`| `gcc/8.3.0` | Parallelize execution of many small tasks |
-| gdb |       | `gdb`      | GNU debugger, multiple versions available |
+| gdb |       | `gdb`  | | GNU debugger, multiple versions available |
 
 ### To be installed
 | Software | Version | Module | Issues |
