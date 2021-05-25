@@ -4,7 +4,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Latest News
 
-* [**May 20th 2021**] `g01` node out of service due to GPU hardware issues.
+* [**May 25th 2021**] `g01` node back in service.
 
 * See here for [[Old News]].
 
