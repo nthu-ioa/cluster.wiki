@@ -1,6 +1,6 @@
 ## Nodes
 
-* Head node: 2 Intel Xeon Silver 4410, 16 cores, 100G RAM.
+* Head node: 2 Intel Xeon Silver 4410, 16 cores, 200G RAM.
 * Memory Nodes: 
   * `m01` (1024 GB RAM)
   * `m02` (1280 GB RAM)
