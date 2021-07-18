@@ -41,15 +41,15 @@ fomalhaut> squeue
                173       mem      zsh apcooper  R   15:57:57      1 m01
 ```
 
-Keywords: jobs have a JOBID and NAME. They run on PARTITIONS. Partitions are groups of NODES. Nodes have resources including cpus, memory, and GPUs (for the gpu partition only). 
+JOBID is a unique identifier for the job. NAME is a non-unique label given by the owner of the job. Jobs run on PARTITIONS, which are groups of NODES. Nodes are individual servers with resources including cpus, memory, and in some cases GPUs. 
 
-Users submit requests for these resources to Slurm using the `sbatch` and `srun` commands. 
+When you want to run a job, you have to ask Slurm to allocate the resources you need, using the `sbatch` and `srun` commands. The standard way to do this is to write a 'job script', which is just an ordinary shell script with some special lines that slurm can interpret. See below for instructions on writing a job script.
 
-Submit a job script: `sbatch my_job.sh`
+To submit a job script to slurm: `sbatch my_job.sh`
 
-See `sbatch --help` or `srun --help` for the options to request different resources.
+See `sbatch --help` or `srun --help` for the options to request different resources. Your job will go into the queue until enough resources are available, then it will run automatically.
 
-Kill a job using its job ID: `scancel 12345`
+To kill a running job or cancel a job waiting in the queue, using its job ID: `scancel 12345`
 
 ### Interactive jobs
 
