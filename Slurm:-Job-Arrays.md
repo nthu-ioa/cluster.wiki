@@ -1,4 +1,4 @@
-_(See [[SLURM]] for general information about the Slurm batch queue system)_ 
+_(See the [[SLURM]] page for general information about the Slurm batch queue system)_ 
 ***
 
 Slurm job arrays are useful for running many similar instances of a single program. Each instance has a unique 'index' that it can access through environment variables and wildcards in `sbatch` commands. 
