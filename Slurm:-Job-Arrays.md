@@ -27,7 +27,7 @@ For the definitions of other wildcards, see "filename pattern" on this page: htt
 
 Environment variables (e.g. `SLURM_ARRAY_JOB_ID`, `SLURM_ARRAY_TASK_ID`) provide these numbers outside `sbatch`, so you can pass them, for example, as arguments to your code. See https://slurm.schedmd.com/job_array.html for details, especially the section "Job ID and Environment Variables".
 
-**TIP:** You can limit your array jobs to only run a given number of elements simultaneously (if you are spawning 1000s of small, short-running jobs, other users will appreciate that). Add `%N` to the end of the array range, where `N` is the number of simultaneous jobs to allow. For example
+**TIP:** You can limit your array jobs to only run a given number of elements simultaneously (this will be much appreciated by other users if you are spawning 1000s of small, short-running jobs that would fill the queue). Add `%N` to the end of the array range, where `N` is the number of simultaneous jobs to allow. For example
 ```
 --array=100-200%4
 ``` 
