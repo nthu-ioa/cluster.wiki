@@ -4,7 +4,7 @@ Welcome to the CICA cluster, operated by NTHU IoA.
 
 ## Latest News
 
-* [**May 25th 2021**] `g01` node back in service.
+* [**June 22nd 2021**] New nodes c14-c17 added to CPU queue.
 
 * See here for [[Old News]].
 
