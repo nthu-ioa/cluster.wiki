@@ -1,6 +1,8 @@
-Each of the nodes `c05` to `c10` have 440GB of storage space under the `/scratch` directory. These are local SSD drives (Seagate Nytro) that can be used for temporary storage and speed up codes that spend a lot of time doing IO.
+Each of the nodes `c05` to `c10` have 440GB of storage space under the `/scratch` directory. These are local SSD drives (Seagate Nytro) that can be used for temporary storage.
 
-Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data doesn't have to travel over the network (this is less of a factor, because the cluster network is very fast). The speed-up can be a factor of 10 or more. 
+Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data doesn't have to travel over the network (this is less of a factor, because the cluster network is very fast). 
+
+The speed-up can be a factor of 10 or more. Obviously, this can help codes that spend a lot of time on IO. Codes that don't might still be able to use scratch to improve performance, for example by caching results or reducing the amount of RAM they use.
 
 In multi-node jobs, tasks running on a given node will only have access to `/scratch` on the same node. Some planning is required to make good use of scratch.
 
@@ -8,11 +10,11 @@ In multi-node jobs, tasks running on a given node will only have access to `/scr
 
 To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete any files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
 
-Any files on scratch that are not associated with active jobs may be deleted without warning by the administrators to free up space. Unless the disks are nearly full, files on scratch will be deleted automatically if they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will removed.
+Files on scratch that are not associated with active jobs may be deleted without warning by the administrators to free up space. Unless the disks are nearly full, files on scratch will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted.
 
 ### When to use scratch
 
-A code can benefit from using `/scratch` if it:
+A code could benefit from using `/scratch` if it:
  - Does lots of small IO operations involving temporary files (including memory mapping);
  - Writes intermediate 'restart' files that are not useful after the calculation is complete;
  - Separates IO among MPI tasks rather than reading/writing a single large file (large simulation codes often work in this way);
@@ -23,6 +25,8 @@ Our CPU nodes already have a lot of memory per core, but scratch space may still
 
 TBD
 
-- Request scratch in your slurm script;
+- Request nodes with scratch in your slurm script;
 - Set up a scratch directory for your job before it starts;
 - Clean up at the end of the job;
+
+Slurm `sbcast` command.
