@@ -2,7 +2,7 @@ Each of the nodes `c05` to `c10` have 440GB of storage space under the `/scratch
 
 Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data doesn't have to travel over the network (this is less of a factor, because the cluster network is very fast). The speed-up can be a factor of 10 or more. 
 
-Scratch is local to each node; in multi-node jobs, tasks running on a given node will only have access to `/scratch` on the same node. Using scratch effectively requires some thought and planning.
+In multi-node jobs, tasks running on a given node will only have access to `/scratch` on the same node. Using scratch effectively requires some thought and planning.
 
 ### When to use scratch
 
