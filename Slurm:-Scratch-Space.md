@@ -32,4 +32,6 @@ TBD
 - Set up a scratch directory for your job before it starts;
 - Clean up at the end of the job;
 
+You don't *have* to delete all the files associated with a job right away. For example, if you are running the same job many times with different parameters but reading the same large input file each time, it might make sense to keep that file on `\scratch` for a while. 
+
 Slurm `sbcast` command.
