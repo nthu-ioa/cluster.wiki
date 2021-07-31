@@ -26,6 +26,9 @@ Our CPU nodes already have a lot of memory per core, but scratch space may still
 TBD
 
 - Request nodes with scratch in your slurm script;
+
+`#SBATCH --constraint=scratch`
+
 - Set up a scratch directory for your job before it starts;
 - Clean up at the end of the job;
 
