@@ -8,7 +8,7 @@ Tasks running on a given node will only have access to `/scratch` on the same no
 
 ### Scratch policy (Please Read!)
 
-To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete any files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
+To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete the files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
 
 Files on scratch that are not associated with active jobs may be deleted without warning by the administrators to free up space. Unless the disks are nearly full, files on scratch will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted.
 
