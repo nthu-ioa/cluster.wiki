@@ -1,6 +1,6 @@
 Each of the nodes `c05` to `c10` has 440GB of storage space under the `/scratch` directory. These are local SSD drives (Seagate Nytro 1351) that can be used for temporary storage.
 
-Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data doesn't have to travel over the network (this is less of a factor, because the cluster network is very fast). 
+Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data don't have to travel over the network (this is less of a factor, because the cluster network is very fast). 
 
 The speed-up can be a factor of 10 or more. Obviously, this can help codes that spend a lot of time on IO. Codes that don't might still be able to use scratch to improve performance, for example by caching results or reducing the amount of RAM they use.
 
