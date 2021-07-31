@@ -2,15 +2,27 @@ Each of the nodes `c05` to `c10` have 440GB of storage space under the `/scratch
 
 Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data doesn't have to travel over the network (this is less of a factor, because the cluster network is very fast). The speed-up can be a factor of 10 or more. 
 
-In multi-node jobs, tasks running on a given node will only have access to `/scratch` on the same node. Using scratch effectively requires some thought and planning.
+In multi-node jobs, tasks running on a given node will only have access to `/scratch` on the same node. Some planning is required to make good use of scratch.
+
+### Scratch policy (Please Read!)
+
+To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete any files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
+
+Any files on scratch that are not associated with active jobs may be deleted without warning by the administrators to free up space. Unless the disks are nearly full, files on scratch will be deleted automatically if they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will removed.
 
 ### When to use scratch
 
+A code can benefit from using `/scratch` if it:
+ - Does lots of small IO operations involving temporary files (including memory mapping);
+ - Writes intermediate 'restart' files that are not useful after the calculation is complete;
+ - Separates IO among MPI tasks rather than reading/writing a single large file (large simulation codes often work in this way);
 
-
-Codes can benefit from using `/scratch` if they:
- - Do lots of small IO operations on temporary files;
- - Write many intermediate 'restart' files;
- - 
+Our CPU nodes already have a lot of memory per core, but scratch space may still help memory-limited codes to use more cores per node.
 
 ### Using Scratch
+
+TBD
+
+- Request scratch in your slurm script;
+- Set up a scratch directory for your job before it starts;
+- Clean up at the end of the job;
