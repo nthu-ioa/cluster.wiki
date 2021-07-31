@@ -1,4 +1,4 @@
-Each of the nodes `c05` to `c10` has 440GB of storage space under the `/scratch` directory. These are local SSD drives (Seagate Nytro) that can be used for temporary storage.
+Each of the nodes `c05` to `c10` has 440GB of storage space under the `/scratch` directory. These are local SSD drives (Seagate Nytro 1351) that can be used for temporary storage.
 
 Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data doesn't have to travel over the network (this is less of a factor, because the cluster network is very fast). 
 
