@@ -1,6 +1,6 @@
 # CICA Cluster
 
-Welcome to the CICA cluster, operated by NTHU IoA.
+Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by the Institute of Astronomy at National Tsing Hua University.
 
 ## Latest News
 
@@ -28,7 +28,7 @@ The following people serve as cluster administrators on behalf of the IoA facult
 
 ## Acknowledgements
 
-Please add the following to *any* papers for which any author has made use of the cluster, however minor. These acknowledgements help with future funding requests.
+Please add the following to *any* papers for which any author has made use of the cluster. These acknowledgements are very important for future proposals to fund the cluster!
 
 ```
 This work used high-performance computing facilities operated by the
