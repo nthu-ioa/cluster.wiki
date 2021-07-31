@@ -4,7 +4,7 @@ Reading and writing to `/scratch` is much faster than using the `/data` disks, b
 
 The speed-up can be a factor of 10 or more. Obviously, this can help codes that spend a lot of time on IO. Codes that don't might still be able to use scratch to improve performance, for example by caching results or reducing the amount of RAM they use.
 
-In multi-node jobs, tasks running on a given node will only have access to `/scratch` on the same node. Some planning is required to make good use of scratch.
+Tasks running on a given node will only have access to `/scratch` on the same node. Some planning is required to make good use of scratch.
 
 ### Scratch policy (Please Read!)
 
