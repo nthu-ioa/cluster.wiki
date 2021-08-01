@@ -1,4 +1,4 @@
-Each of the nodes `c05` to `c10` has 440GB of storage space under the `/scratch` directory. These are local SSD drives (Seagate Nytro 1351) that can be used for temporary storage.
+Each of the nodes `c05` to `c10` has 440GB of local storage space under the `/scratch` directory. This space is on fast SSD drives (Seagate Nytro 1351) and can be used for temporary files.
 
 Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data don't have to travel over the network (this is less of a factor, because the cluster network is very fast). 
 
@@ -8,16 +8,18 @@ Tasks running on a given node will only have access to `/scratch` on the same no
 
 ### Scratch policy (Please Read!)
 
+Please put your scratch files under your own directory: `/scratch/**username**`. You might need to create this if it doesn't exist.
+
 To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete the files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
 
 Files on scratch that are not associated with active jobs may be deleted without warning by the administrators to free up space. Unless the disks are nearly full, files on scratch will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted.
 
 ### When to use scratch
 
-A code could benefit from using `/scratch` if it:
- - Does lots of small IO operations involving temporary files (including memory mapping);
- - Writes intermediate 'restart' files that are not useful after the calculation is complete;
- - Separates IO among MPI tasks rather than reading/writing a single large file (large simulation codes often work in this way);
+A code might benefit from using `/scratch` if:
+ - It does lots of small IO operations involving temporary files (including memory mapping);
+ - It writes intermediate 'restart' files that are not useful after the calculation is complete;
+ - It separates files by MPI task, rather than having all tasks reading/writing a single large file;
 
 Our CPU nodes already have a lot of memory per core, but scratch space may still help memory-limited codes to use more cores per node.
 
