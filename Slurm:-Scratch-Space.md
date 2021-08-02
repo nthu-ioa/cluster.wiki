@@ -16,12 +16,14 @@ Files on scratch that are not associated with active jobs may be deleted without
 
 ### When to use scratch
 
-A code might benefit from using `/scratch` if:
- - It does lots of small IO operations involving temporary files (including memory mapping);
- - It writes intermediate 'restart' files that are not useful after the calculation is complete;
- - It separates files by MPI task, rather than having all tasks reading/writing a single large file;
+A code might benefit from using `/scratch` if it:
+ - does lots of small IO operations involving temporary files (including memory mapping);
+ - writes intermediate 'restart' files that are not useful after the calculation is complete;
+ - separates IO by MPI task, rather than having all tasks reading/writing a single large file;
 
-Our CPU nodes already have a lot of memory per core, but scratch space may still help memory-limited codes to use more cores per node.
+Our CPU nodes already have a lot of memory per core, but using scratch space for temporary storage may still help memory-limited codes to use more cores per node.
+
+Advanced users might also consider `\dev\shm` (a shared filesystem in memory) as an alternative to `\scratch`. If you use `\dev\shm`, please tidy up after your job immediately and carefully.
 
 ### Using Scratch
 
