@@ -23,7 +23,7 @@ A code might benefit from using `/scratch` if it:
 
 Our CPU nodes already have a lot of memory per core, but using scratch space for temporary storage may still help memory-limited codes to use more cores per node.
 
-Advanced users might also consider `\dev\shm` (a shared filesystem in memory) as an alternative to `\scratch`. If you use `\dev\shm`, please tidy up after your job immediately and carefully.
+Advanced users might also consider `\dev\shm` (a shared filesystem in memory) as an alternative to `\scratch`. `\dev\shm` is available on all nodes, up to half the memory on the node or the memory limit of your job (whichever is smaller). If you use `\dev\shm`, please tidy up after your job immediately and carefully.
 
 ### Using Scratch
 
