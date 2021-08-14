@@ -2,7 +2,7 @@
 
 `/data/username`: large amounts of data, large files, output of compute jobs, log files.
 
-Please avoid long-running/frequent writes and reads from the compute nodes to `/cluster/home/`! 
+⚠️  Please avoid long-running/frequent writes and reads from the compute nodes to `/cluster/home/`! 
 
 `/cluster/home` is served from fomalhaut, which means that heavy IO traffic to `home` slows down the network and disk access for everyone. The `/data` disks have a dedicated server that can handle heavier IO loads without disrupting the rest of the network.
 
