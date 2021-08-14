@@ -10,6 +10,10 @@ Eventually, `/cluster/home` will have a secure automatic backup and enforced quo
 
 There are no plans to provide automatic backups or enforce quota on `/data`.
 
+### Large data transfers
+
+Log on to `s01`.
+
 ### Symbolic Links
 
 For convenience, many users like to create a symbolic link of the form `/cluster/home/me/data -> /data/me`. This is mostly harmless.
