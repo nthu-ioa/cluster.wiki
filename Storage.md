@@ -8,4 +8,6 @@ Please avoid long-running/frequent writes and reads from the compute nodes to `/
 
 Please send the output of your compute jobs, *including log files*, to `/data`.
 
+Some of the compute nodes have fast [[scratch drives|https://github.com/nthu-ioa/cluster/wiki/Slurm:-Scratch-Space]] for temporary storage that could help to speed up IO-intensive jobs.
+
 [[See here for more tips and best practice|https://github.com/nthu-ioa/cluster/wiki/User-Policy-and-Best-Practice#storage-and-io]].
