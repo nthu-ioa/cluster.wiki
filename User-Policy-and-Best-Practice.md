@@ -12,7 +12,7 @@ There are no plans to provide automatic backups or enforce quota on `/data`.
 
 ### Large data transfers
 
-Log on to `s01`.
+Log on to `s01`. Do not run anything apart from data management jobs on `s01`. If you crash this node the consequences will be serious.
 
 ### Symbolic Links
 
