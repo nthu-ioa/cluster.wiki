@@ -41,8 +41,8 @@ In future, the system will be configured in such a way that `srun` will be the o
 #### `srun` options for MPI
 
 
-### FAQ
+### FAQs
 
-Q. What if I wrote my own python code using the `mpi4py` python package? Should I use `mpirun` or `srun`?
+##### Q. What if I wrote my own python code using the `mpi4py` python package? Should I use `mpirun` or `srun`?
 
-A. If you installed `mpi4py` using `conda`, probably `srun`, because the codes will still be linked to MPI `C` libraries from conda. If you installed `mpi4py` using pip (or built it yourself), it may be linked to our cluster MPI libraries, in which case you'll probably need `mpirun`. 
+If you installed `mpi4py` using `conda`, probably `srun`, because the codes will still be linked to MPI `C` libraries from conda. If you installed `mpi4py` using pip (or built it yourself), it may be linked to our cluster MPI libraries, in which case you'll probably need `mpirun`. 
