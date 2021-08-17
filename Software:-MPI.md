@@ -18,12 +18,12 @@ The following sections walk through these three topics.
 
 #### The job command line
 
-There are two ways to launch MPI jobs on the cluster:
+Inside your job script, there are two commands that can be used to launch MPI jobs on the cluster:
 
 1. Using `mpirun`
 2. Using `srun`
 
-For the time being, on our cluster, the correct choice depends on how you compiled your code. The bottom line is:
+For the time being the correct choice depends on how your code was compiled. The bottom line is:
 
 1. Use `mpirun` if you compiled your MPI code yourself using the MPI libraries on the cluster;
 2. Use `srun` if you are using a code that has already been compiled with different MPI libraries, **including python with the `mpi4py` module** or any code you have installed via the `conda` package manager. 
