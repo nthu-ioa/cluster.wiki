@@ -43,9 +43,9 @@ Essentially there isn't a big difference.
 
 `srun` is an all-purpose job controller for jobs launched under Slurm. It works for serial and parallel jobs. Setting up the 'plumbing' to connect tasks on different machines is very similar to what `mpirun` does, but `srun` also does some extra work to implement the resource management and job control in Slurm.
 
-If everything was set up on our cluster correctly, `srun` would completely replace `mpirun`. However, everything is not set up perfectly, yet. Rhe current configuration on our cluster is such that `srun` will fail to launch codes that have been compiled with the libraries provided by `module load openmpi`. Since most codes that are run on the cluster will be linked with those libraries, they have to be started with `mpirun` (that `mpirun` command itself is provided by our `openmpi` module).  There is little or no difference in terms of functionality and performance.
+If everything was set up on our cluster correctly, `srun` would completely replace `mpirun`. However, everything is not set up perfectly, yet. With our current setup, `srun` will fail to launch codes that have been compiled with the libraries provided by `module load openmpi`. Since most codes that are run on the cluster will be linked with those libraries, they have to be started with `mpirun` (the `mpirun` command itself is provided by our `openmpi` module). There is little or no difference in terms of functionality and performance.
 
-However, we have found that at least some MPI-capable codes built by the `conda` package manager (specifically those that use Python's `mpi4py` library) will not run if they're launched by our cluster `mpirun`, but run fine when launched by `srun`. We're still investigating exactly why this is the case.
+However, we have found that at least some MPI-capable codes built by the `conda` package manager (specifically those that use Python's `mpi4py` library) will fail if they're launched by our cluster `mpirun`, but run fine when launched by `srun`. We're still investigating exactly why this is the case.
 
 In future, the system will be configured in such a way that `srun` will be the only option.
 
