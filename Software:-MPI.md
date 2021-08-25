@@ -45,7 +45,7 @@ For the time being the correct choice depends on how your code was compiled. The
 
 ##### Q. For serial jobs we always use `srun`. What is the difference between `srun` and `mpirun`?
 
-Essentially there isn't a big difference. 
+There is not a big difference.
 
 `mpirun` is a job-launching code that creates an environment for processes running on a cluster of machines to talk to each other using the MPI protocol. It is independent of batch job systems Slurm. 
 
