@@ -2,7 +2,7 @@ This page gives a basic introduction to the keywords and concepts involved in us
 
 #### Nodes, CPUs, cores and hyperthreads
 
-A node is a computer (metal box with flashing lights on the front and cables coming out of the back) connected to a network. Our cluster has 22 nodes available to run programs.
+A node is a computer (metal box with flashing lights on the front and cables coming out of the back) connected to a network. Our cluster has 22 nodes.
 
 A CPU is a small expensive square block of silicon wrapped in plastic with lots of metal legs sticking out. Our cluster nodes have 2 CPUs each.
 
