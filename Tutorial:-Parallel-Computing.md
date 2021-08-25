@@ -1,3 +1,5 @@
+:warning: This page is still being written. Please get in touch with the admins if you have any questions about the topics on this page.
+
 This page gives a basic introduction to the keywords and concepts involved in using an HPC cluster.
 
 #### Nodes, CPUs, cores and hyperthreads
