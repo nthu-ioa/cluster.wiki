@@ -1,4 +1,4 @@
-:warning: This page is still being written. Please get in touch with the admins if you have any questions about the topics on this page.
+:warning: *This page is still being written. Please get in touch with the admins if you have any questions or suggestions.*
 
 ### About MPI
 
