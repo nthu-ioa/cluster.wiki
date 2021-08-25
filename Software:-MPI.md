@@ -6,9 +6,7 @@ MPI (Message Passing Interface) is a standard for parallel communication between
 
 https://mpitutorial.com/tutorials/
 
-Using MPI requires a basic understanding of the hardware in our machines, and how programs are executed on that hardware.
-
-See [[Tutorial: Parallel Computing]]
+Using MPI requires a basic understanding of the hardware in our machines, and how programs are executed on that hardware. See [[Tutorial: Parallel Computing]].
 
 ### Launching MPI Jobs
 
