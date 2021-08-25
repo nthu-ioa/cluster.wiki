@@ -2,11 +2,11 @@
 
 ### About MPI
 
-MPI (Message Passing Interface) is a standard for parallel communication between independent processes, usually over a network. A program can use MPI if it is linked with a software library that provides the standard MPI functions. Our cluster provides one such library, called OpenMPI.
+MPI (Message Passing Interface) is a standard for communication between independent processes, usually over a network. MPI can be used to write programs that solve problems by working on many CPU cores in parallel, even if those CPU cores are spread across many different machines. To use MPI, programs have to be linked with a software library that provides the standard MPI functions. The MPI library we use on our cluster is called OpenMPI.
 
 https://mpitutorial.com/tutorials/
 
-Using MPI requires a basic understanding of the hardware in our machines, and how programs are executed on that hardware. See [[Tutorial: Parallel Computing]].
+Using MPI effectively requires a basic understanding of the hardware in our machines, and how programs are executed on that hardware. See [[Tutorial: Parallel Computing]].
 
 ### Launching MPI Jobs
 
