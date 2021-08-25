@@ -6,7 +6,7 @@ A node is a computer (metal box with flashing lights on the front and cables com
 
 A CPU is a small expensive square block of silicon wrapped in plastic with lots of metal legs sticking out. Our cluster nodes have 2 CPUs each.
 
-Inside the plastic, each CPU consists of many discrete sub-units etched onto the same block of silicon. Most of the space is taken up with *cores*. Cores are collections of paths and gates that move electrons around in different sequences, which correspond to a set of logical instructions (add, multiply, reverse etc.). Passing numbers (electrons) from the computer's memory through these instructions turn them into other numbers. Programs tell the cores what numbers to pass to which instruction in which order.
+Inside the plastic, each CPU consists of many discrete sub-units etched onto the same block of silicon. Most of the space is taken up with *cores*. Cores are collections of paths and gates that move electrons around in different sequences, which correspond to a set of logical instructions (add, multiply, reverse etc.). Passing numbers (electrons) from the computer's memory through these instructions turns them into other numbers. Programs tell the cores what numbers to pass to which instruction in which order.
 
 A core can do only one job (related set of instructions) at one time. Since our CPUs have 18 (`c01-04`) or 24 (`c05-c17`) cores each, they can do 18 or 24 things at the same time.
 
