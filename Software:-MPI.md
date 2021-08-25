@@ -6,7 +6,12 @@ MPI (Message Passing Interface) is a standard for communication between independ
 
 https://mpitutorial.com/tutorials/
 
-Using MPI effectively requires a basic understanding of the hardware in our machines, and how programs are executed on that hardware. See [[Tutorial: Parallel Computing]].
+Using MPI effectively requires a basic understanding of the hardware in our machines, and how programs are executed on that hardware. See [[Tutorial: Parallel Computing]]. That page also explains the difference between MPI and multithreading/multiprocessing, which are types of *shared memory* parallelism. 
+
+In a nutshell, the point of MPI is to allow programs to communicate between physically separate machines, over a network. MPI programs usually start one process *per machine*. Those processes are identical and do exactly the same job. Each process can only see its own 'local' memory.
+
+However, because the processes can send messages to each other over the network using MPI, they can still work together to solve a bigger problem. For example, they can each read in part of a big file, use that data to compute something, and then share the result with each other.
+ 
 
 ### Launching MPI Jobs
 
