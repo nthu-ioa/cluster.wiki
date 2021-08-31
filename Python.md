@@ -53,7 +53,7 @@ Two things to notice:
 
 Once the packages are installed, you can activate the environment with `source activate mypy` and start work. 
 
-You can create as many environments with different configurations as you like. For more details, see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
+You can create as many environments with different configurations as you like. Full instructions are given in the [conda documentation](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
 ## Q&A
 
