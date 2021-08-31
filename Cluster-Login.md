@@ -4,7 +4,7 @@ To connect to the cluster:
 
 _Please tell us what username you prefer. You are free to choose. 3-8 characters is standard. If you have no preference, we suggest your initials followed by your surname (e.g. `apcooper`, `kcpan`). We suggest something fast to type (you will have to type it a lot) and sensible (it will be visible to everyone)._
 
-1. In a terminal, run `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
+2. In a terminal, run `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
 
 You should see this screen:
 ```
