@@ -54,3 +54,9 @@ Two things to notice:
 Once the packages are installed, you can activate the environment with `source activate mypy` and start work. 
 
 You can create as many environments with different configurations as you like.
+
+## Q&A
+
+#### Conda keeps telling me to use `conda activate` rather than `source activate`. Why?
+
+See [here](https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter#whats-the-difference-between-source-activate-and-conda-activate)
