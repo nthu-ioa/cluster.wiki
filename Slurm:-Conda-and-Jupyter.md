@@ -49,3 +49,8 @@ srun python do_something.py
 
 The `#SBATCH --export=NONE` line stops Slurm propagating _any_ environment variables from the submitting shell. Slurm does not start a login shell, so you have to explicitly source any shell configuration files that you need to set up your environment. For example, I define custom MODULEPATHs in my `~/.bash_profile`, so I need to `source ~/.bash_profile` in the Slurm job script.
 
+## What's the difference between `source activate` and `conda activate`?
+
+In a normal login session, not much. However, `conda activate` won't work properly in shell scripts, including slurm job submission scripts. In that case, the easy solution is to use `source activate` instead.
+
+For the explanation and workaround to make `conda activate` work in shell scripts, see this github issue: https://github.com/conda/conda/issues/7980
