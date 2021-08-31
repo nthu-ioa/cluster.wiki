@@ -49,7 +49,7 @@ Notice the packages that will get installed in your new environment (always a go
 Two things to notice:
 * `numpy` uses `mkl` -- conda provides its own copy of `mkl`, so you don't need to worry about using the system version (no need for `module load mkl`).
 
-* In this example I asked for Python 3.6, even though the version in the base environment of our default python module is 3.7. You could also create an environment for python 2.x.
+* In this example I asked for Python 3.6, even though the version in the base environment of our default python module is 3.7. You could also create an environment for python 2.x, or 3.8. You can fix the version of packages in this way too (for example, you can force `astropy=4.2.1` if you need that older version).
 
 Once the packages are installed, you can activate the environment with `source activate mypy` and start work. 
 
