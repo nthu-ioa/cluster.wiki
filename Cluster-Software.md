@@ -11,7 +11,7 @@ Using modules is straightforward. Modules is also very useful for managing softw
 * [[Quick reference|Modules:-Quickref]]
 * [[Quick tutorial for users|Modules:-Tutorial]]
 * [[Extra commands and other details|Modules:-Details]]
-* [[`MODULEPATH` and making your own modulefiles|Modules:-Advanced]]
+* [[MODULEPATH and making your own modulefiles|Modules:-Advanced]]
 
 Official documentation for Modules:
  * https://modules.readthedocs.io/en/latest
