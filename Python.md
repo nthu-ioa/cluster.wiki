@@ -59,4 +59,4 @@ You can create as many environments with different configurations as you like.
 
 #### Q. Conda keeps telling me to use `conda activate` rather than `source activate`. Why?
 
-A. See [here](https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter#whats-the-difference-between-source-activate-and-conda-activate)
+A. Currently `conda activate` doesn't work in non-interactive sessions like shell scripts. See also [here](https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter#whats-the-difference-between-source-activate-and-conda-activate). We recommend sticking with source activate unless you have a good reason to change.
