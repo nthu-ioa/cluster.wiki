@@ -1,4 +1,4 @@
-Each of the nodes `c05` to `c10` has 440GB of local storage space under the `/scratch` directory. This space is on fast SSD drives (Seagate Nytro 1351).
+Each of the nodes `c05` to `c13` has 440GB of local storage space under the `/scratch` directory. This space is on fast SSD drives (Seagate Nytro 1351).
 
 Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data don't have to travel over the network (this is less of a factor, because the cluster network is very fast). 
 
