@@ -1,8 +1,24 @@
-Each of the nodes `c05` to `c13` has 440GB of local storage space under the `/scratch` directory. This space is on fast SSD drives (Seagate Nytro 1351).
 
-Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives themselves are faster and because the data don't have to travel over the network (this is less of a factor, because the cluster network is very fast). 
+## Basic idea
 
-The speed-up can be a factor of 10 or more. Obviously, this can help codes that spend a lot of time on IO. Codes that don't might still be able to use scratch to improve performance, for example by caching results or reducing the amount of RAM they use.
+The speedup can be 10x or more. Obviously, this can help codes that spend a lot of time on IO. Codes that don't might still be able to use scratch to improve performance, for example by caching results or reducing the amount of RAM they use.
+
+## Memory Node Scratch
+
+The nodes `m01` and `m02` have ~10TB of scratch space each, on 2 Seagate Nytro 3532 SSDs combined into a single volume.
+
+* `/scratch/u`
+* `/scratch/db`
+
+### Memory Node scratch policy.
+
+Free for all. 
+
+## CPU Node Scratch
+
+Each of the nodes `c05` to `c13` has 440GB of local storage space under the `/scratch` directory. This is provided by one SSD drive in each node (Seagate Nytro 1351).
+
+Reading and writing to `/scratch` is much faster than using the `/data` disks. The drives themselves are faster (this is the most important factor), and the data don't have to travel over the network.
 
 Tasks running on a given node will only have access to `/scratch` on the same node. Some planning is required to make good use of scratch.
 
