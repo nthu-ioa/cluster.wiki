@@ -1,10 +1,22 @@
-Scratch space (on our cluster) means local SSD disks attached to individual nodes. This is visible under the `/scratch` directory on each node. Local means nodes cannot see the `/scratch` directories on other nodes. The `cpu` and `mem` nodes have slightly different types of scratch, as described below.
+Scratch space (on our cluster) means local SSD drives attached to individual nodes.
 
-Reading and writing to `/scratch` is much faster than using the `/data` disks. The drives themselves are ~10x faster (this is the most important factor), and the data don't have to travel over the network.
+These local drives are visible under the `/scratch` directory on each node. Local means nodes cannot see the `/scratch` directories on other nodes. The type of scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
 
-Using scratch can help certain codes that spend a lot of time on IO. There are other ways to use scratch to improve performance, for example by caching results or reducing memory usage. This obviously depends a lot on the code.
+Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network.
 
-Since scratch is local to each node, and a finite resource that you share with other users, good use of scratch requires some thought and planning. It also helps to understand how to optimize your code's IO without using scratch. 
+Using scratch can speed up your code if it spends a lot of time on IO. There are other ways to use scratch, for example by caching results or reducing memory usage. 
+
+Good use of scratch requires some thought and planning. It also helps to understand how to optimize your code's IO without using scratch. Finally, remember that scratch is a finite resource you share with other users. Please tidy up after your jobs. 
+
+## How to use scratch in a nutshell
+
+1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the cpu node scratch policy regarding automatically deleting old files.
+
+2. Create a directory for your username under `/scratch` (cpu nodes) or `/scratch/u` (mem nodes), if it doesn't already exist. Remember, the disks are local to each node, so you will have to create this directory on every node you use. You probably want to do this automatically in your slurm job script (see below).
+
+3. Run your job in the queue as usual, reading and writing to `/scratch`. To make sure your job only starts on a cpu node with scratch (`c05-c13`), you can add the line `#SBATCH constraint=scratch` to your job script.
+
+4. When your job has finished, try to delete any files in `/scratch` that you don't need to keep, and move anything you want to keep to the `/data` disks. You don't have to delete your `/scratch` directories, only files. This policy is flexible -- you can keep files on `/scratch` for several days or weeks if that will help you, as long as you are doing something with them. You can read more on this below.
 
 ## Memory Node Scratch
 
@@ -13,9 +25,17 @@ The nodes `m01` and `m02` have ~10TB of scratch space each (2 Seagate Nytro 3532
 * `/scratch/u`
 * `/scratch/db`
 
-### Memory Node scratch policy.
+Unless you are running a relational database, use `/scratch/u`. 
 
-Free for all. 
+If your jobs will communicate with a local database (for example, MySQL or postgreSQL) then you can store the database under `/scratch/db`. That path has various filesystem parameters set to optimize database access (including small record size and no filesystem sync).
+
+`/scratch/u` and `/scratch/db` share the same 10TB of available space.
+
+### Memory Node scratch policy
+
+We currently don't have an automatic cleanup policy. Please try hard to keep your usage to only what is required for jobs you are busy with. If there is not enough space, please negotiate directly with other users, or contact the admins.
+
+We will occasionally check for files that have not been accessed in a long time. We will not delete anything without asking. 
 
 ## CPU Node Scratch
 
@@ -23,15 +43,17 @@ Each of the nodes `c05` to `c13` has 440GB of local storage. This is provided by
 
 Tasks running on a given node will only have access to `/scratch` on the same node. 
 
-### Scratch policy (Please Read!)
+### CPU Node scratch policy
 
 Please put your scratch files under your own directory: `/scratch/**username**`. You might need to create this if it doesn't exist.
 
 To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete the files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
 
-Files on scratch that are not associated with active jobs may be deleted without warning by the administrators to free up space. Unless the disks are nearly full, files on scratch will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted.
+If you use `/scratch` often, you might want to add code to your slurm job scripts to make sure that enough space is available on your nodes before the job starts, and handle the tidying up after the job has finished (perhaps doing different things depending on whether it succeeded or not). 
 
-### When to use scratch
+Files on the cpu node `/scratch` that are not associated with active jobs may be deleted without warning by the administrators. Unless the disks are nearly full, files on `/scratch` will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted. This policy 
+
+## When to use scratch
 
 A code might benefit from using `/scratch` if it:
  - does lots of small IO operations involving temporary files (including memory mapping);
@@ -40,19 +62,11 @@ A code might benefit from using `/scratch` if it:
 
 Our CPU nodes already have a lot of memory per core, but using scratch space for temporary storage may still help memory-limited codes to use more cores per node.
 
-Advanced users might also consider `\dev\shm` (a shared filesystem in memory) as an alternative to `\scratch`. `\dev\shm` is available on all nodes, up to half the memory on the node or the memory limit of your job (whichever is smaller). If you use `\dev\shm`, please tidy up after your job immediately and carefully.
+On the memory nodes, `/scratch` might also be useful for interactive work with very large files. If you have a 100GB (or 1TB) dataset that you will need to read many times over a short period (1 week or 1 month, for example), you can copy it to `/scratch`. 
 
-### Using Scratch
+Please  void 
+## Advanced usage
 
-TBD
+* Consider `\dev\shm` (a shared filesystem in memory) as an alternative to `\scratch`. `\dev\shm` is available on all nodes, up to half the memory on the node or the memory limit of your job (whichever is smaller). If you use `\dev\shm`, please tidy up after your job immediately and carefully.
 
-- Request nodes with scratch in your slurm script;
-
-`#SBATCH --constraint=scratch`
-
-- Set up a scratch directory for your job before it starts;
-- Clean up at the end of the job;
-
-You don't *have* to delete all the files associated with a job right away. For example, if you are running the same job many times with different parameters but reading the same large input file each time, it might make sense to keep that file on `\scratch` for a while. 
-
-Slurm `sbcast` command.
+* Read about the slurm `sbcast` command.
