@@ -10,7 +10,7 @@ The scratch space on the `cpu` nodes is slightly different from that on the `mem
 
 ## How to use scratch in a nutshell
 
-1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the[scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#scratch-policy) regarding automatically deleting old files. Think about [how to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
+1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the [scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#scratch-policy) including the automatic removal of old files on the `cpu` nodes. Think about [how to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
 
 2. Create a directory for your username under `/scratch` (cpu nodes) or `/scratch/u` (mem nodes), if it doesn't already exist. 
 
@@ -24,9 +24,9 @@ Please put your scratch files under your own directory: `/scratch/**username**` 
 
 To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete the files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
 
-This policy only enforced very loosely. It is mostly up to you to decide how long to keep your files. You can store them on `/scratch` for several days or weeks if that will help you, as long as you are doing something with them. Scratch is not for long term storage, and please keep in mind that other users might need the space.
+This policy only enforced very loosely. It is mostly up to you to decide how long to keep your files. You can store them on `/scratch` for several days or weeks if that will help you, as long as you are doing something with them. Scratch is not for long term storage, please keep in mind that other users might need the space.
 
-On the cpu node `/scratch` we will automatically delete files that haven't been accessed for a very long time.
+On the cpu node `/scratch` we will automatically delete files that haven't been accessed for a long time. Please don't rely on this to tidy up after your jobs, do that yourself.
 
 You don't have to delete your `/scratch` directories, only files.
 
