@@ -43,11 +43,11 @@ Unless you are running a relational database, use `/scratch/u`.
 
 If your jobs will communicate with a local database (for example, MySQL or postgreSQL) then you can store the database under `/scratch/db`. That path has various filesystem parameters set to optimize database access (including small record size and no filesystem sync).
 
-`/scratch/u` and `/scratch/db` share the same 10TB of available space.
+`/scratch/u` and `/scratch/db` share the same 10TB of available space. This space uses zfs compression, so files on `/scratch` will be smaller than they are on `/data`.
 
 ### Memory Node scratch policy
 
-We currently don't have an automatic cleanup policy. Please try hard to keep your usage to only what is required for jobs you are busy with. If there is not enough space, please negotiate directly with other users, or contact the admins.
+Unlike the cpu nodes, we currently don't have an automatic cleanup policy for the memory nodes. Please try hard to keep your usage to only what is required for jobs you are busy with. If there is not enough space, please negotiate directly with other users, or contact the admins.
 
 We will occasionally check for files that have not been accessed in a long time. We will not delete anything without asking. 
 
@@ -59,7 +59,9 @@ Tasks running on a given node will only have access to `/scratch` on the same no
 
 ### CPU Node scratch policy
 
-Files on the cpu node `/scratch` that are not associated with active jobs may be deleted without warning by the administrators. Unless the disks are nearly full, files on `/scratch` will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted. This policy 
+Files on the cpu node `/scratch` that are not associated with active jobs may be deleted without warning by the administrators. Unless the disks are nearly full, files on `/scratch` will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted.
+
+:warning: Basically, no data on the cpu node scratch is 'safe' unless it is associated with a *running* job. If you really want to keep it, move it to `/data` as soon as you can. Otherwise assume it can disappear any time.
 
 ## When to use scratch
 
