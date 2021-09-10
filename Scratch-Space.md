@@ -12,7 +12,7 @@ The scratch space on the `cpu` nodes is slightly different from that on the `mem
 
 1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the[scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#scratch-policy) regarding automatically deleting old files. Think about [how to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
 
-2. Create a directory for your username under `/scratch` (cpu nodes) or `/scratch/u` (mem nodes), if it doesn't already exist. Remember, the disks are local to each node, so you will have to create this directory on every node you use. You probably want to do this automatically in your slurm job script (see below).
+2. Create a directory for your username under `/scratch` (cpu nodes) or `/scratch/u` (mem nodes), if it doesn't already exist. 
 
 3. Run your job in the queue as usual, reading and writing to `/scratch`. To make sure your job only starts on a cpu node with scratch (`c05-c13`), you can add the line `#SBATCH constraint=scratch` to your job script.
 
@@ -20,7 +20,7 @@ The scratch space on the `cpu` nodes is slightly different from that on the `mem
 
 ## Scratch policy 
 
-Please put your scratch files under your own directory: `/scratch/**username**`. You might need to create this if it doesn't exist.
+Please put your scratch files under your own directory: `/scratch/**username**` (for example `/scratch/apcooper`). You might need to create this directory if it doesn't exist. Remember, the disks are local to each node, so you will have to create this directory on every node you use. You probably want to do this automatically in your slurm job script.
 
 To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete the files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
 
