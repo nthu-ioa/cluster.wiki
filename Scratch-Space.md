@@ -64,7 +64,8 @@ Our CPU nodes already have a lot of memory per core, but using scratch space for
 
 On the memory nodes, `/scratch` might also be useful for interactive work with very large files. If you have a 100GB (or 1TB) dataset that you will need to read many times over a short period (1 week or 1 month, for example), you can copy it to `/scratch`. 
 
-Please  void 
+:warning: Please think very carefully about the time it takes to copy a huge file from `/data` to `/scratch` over the network. If you only need to read that file once, there is no point to copy it to `/scratch` first -- this won't save any time, you might as well have just read it directly from your job!
+
 ## Advanced usage
 
 * Consider `\dev\shm` (a shared filesystem in memory) as an alternative to `\scratch`. `\dev\shm` is available on all nodes, up to half the memory on the node or the memory limit of your job (whichever is smaller). If you use `\dev\shm`, please tidy up after your job immediately and carefully.
