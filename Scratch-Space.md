@@ -10,13 +10,27 @@ The scratch space on the `cpu` nodes is slightly different from that on the `mem
 
 ## How to use scratch in a nutshell
 
-1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the cpu node [scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#cpu-node-scratch-policty) regarding automatically deleting old files. Think about [how to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
+1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the[scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#scratch-policy) regarding automatically deleting old files. Think about [how to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
 
 2. Create a directory for your username under `/scratch` (cpu nodes) or `/scratch/u` (mem nodes), if it doesn't already exist. Remember, the disks are local to each node, so you will have to create this directory on every node you use. You probably want to do this automatically in your slurm job script (see below).
 
 3. Run your job in the queue as usual, reading and writing to `/scratch`. To make sure your job only starts on a cpu node with scratch (`c05-c13`), you can add the line `#SBATCH constraint=scratch` to your job script.
 
-4. When your job has finished, try to delete any files in `/scratch` that you don't need to keep, and move anything you want to keep to the `/data` disks. You don't have to delete your `/scratch` directories, only files. This policy is flexible -- you can keep files on `/scratch` for several days or weeks if that will help you, as long as you are doing something with them. You can read more on this below.
+4. When your job has finished, try to delete any files in `/scratch` that you don't need to keep, and move anything you want to keep to the `/data` disks. 
+
+## Scratch policy 
+
+Please put your scratch files under your own directory: `/scratch/**username**`. You might need to create this if it doesn't exist.
+
+To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete the files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
+
+This policy only enforced very loosely. It is mostly up to you to decide how long to keep your files. You can store them on `/scratch` for several days or weeks if that will help you, as long as you are doing something with them. Scratch is not for long term storage, and please keep in mind that other users might need the space.
+
+On the cpu node `/scratch` we will automatically delete files that haven't been accessed for a very long time.
+
+You don't have to delete your `/scratch` directories, only files.
+
+If you use `/scratch` often, you might want to add code to your slurm job scripts to make sure that enough space is available on your nodes before the job starts, and handle the tidying up after the job has finished (perhaps doing different things depending on whether it succeeded or not). 
 
 ## Memory Node Scratch
 
@@ -44,12 +58,6 @@ Each of the nodes `c05` to `c13` has 440GB of local storage. This is provided by
 Tasks running on a given node will only have access to `/scratch` on the same node. 
 
 ### CPU Node scratch policy
-
-Please put your scratch files under your own directory: `/scratch/**username**`. You might need to create this if it doesn't exist.
-
-To help other users, please delete any files you write to scratch as soon as possible (ideally, your script should delete the files it creates as soon as your job completes successfully). If the files you create on scratch have long-term value, you can move them to your `/data` space.
-
-If you use `/scratch` often, you might want to add code to your slurm job scripts to make sure that enough space is available on your nodes before the job starts, and handle the tidying up after the job has finished (perhaps doing different things depending on whether it succeeded or not). 
 
 Files on the cpu node `/scratch` that are not associated with active jobs may be deleted without warning by the administrators. Unless the disks are nearly full, files on `/scratch` will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted. This policy 
 
