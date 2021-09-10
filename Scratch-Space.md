@@ -10,7 +10,7 @@ The scratch space on the `cpu` nodes is slightly different from that on the `mem
 
 ## How to use scratch in a nutshell
 
-1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the cpu node scratch policy regarding automatically deleting old files. Think about [why you need scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space).
+1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the cpu node [scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#cpu-node-scratch-policty) regarding automatically deleting old files. Think about [how to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
 
 2. Create a directory for your username under `/scratch` (cpu nodes) or `/scratch/u` (mem nodes), if it doesn't already exist. Remember, the disks are local to each node, so you will have to create this directory on every node you use. You probably want to do this automatically in your slurm job script (see below).
 
