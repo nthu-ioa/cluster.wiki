@@ -1,11 +1,14 @@
+Scratch space (on our cluster) means local SSD disks attached to individual nodes. This is visible under the `/scratch` directory on each node. Local means nodes cannot see the `/scratch` directories on other nodes. The `cpu` and `mem` nodes have slightly different types of scratch, as described below.
 
-## Basic idea
+Reading and writing to `/scratch` is much faster than using the `/data` disks. The drives themselves are ~10x faster (this is the most important factor), and the data don't have to travel over the network.
 
-The speedup can be 10x or more. Obviously, this can help codes that spend a lot of time on IO. Codes that don't might still be able to use scratch to improve performance, for example by caching results or reducing the amount of RAM they use.
+Using scratch can help certain codes that spend a lot of time on IO. There are other ways to use scratch to improve performance, for example by caching results or reducing memory usage. This obviously depends a lot on the code.
+
+Since scratch is local to each node, and a finite resource that you share with other users, good use of scratch requires some thought and planning. It also helps to understand how to optimize your code's IO without using scratch. 
 
 ## Memory Node Scratch
 
-The nodes `m01` and `m02` have ~10TB of scratch space each, on 2 Seagate Nytro 3532 SSDs combined into a single volume.
+The nodes `m01` and `m02` have ~10TB of scratch space each (2 Seagate Nytro 3532 SSDs, combined).
 
 * `/scratch/u`
 * `/scratch/db`
@@ -16,11 +19,9 @@ Free for all.
 
 ## CPU Node Scratch
 
-Each of the nodes `c05` to `c13` has 440GB of local storage space under the `/scratch` directory. This is provided by one SSD drive in each node (Seagate Nytro 1351).
+Each of the nodes `c05` to `c13` has 440GB of local storage. This is provided by one SSD drive in each node (Seagate Nytro 1351).
 
-Reading and writing to `/scratch` is much faster than using the `/data` disks. The drives themselves are faster (this is the most important factor), and the data don't have to travel over the network.
-
-Tasks running on a given node will only have access to `/scratch` on the same node. Some planning is required to make good use of scratch.
+Tasks running on a given node will only have access to `/scratch` on the same node. 
 
 ### Scratch policy (Please Read!)
 
