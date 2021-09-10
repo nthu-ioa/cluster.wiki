@@ -1,16 +1,16 @@
 Scratch space (on our cluster) means local SSD drives attached to individual nodes.
 
-These local drives are visible under the `/scratch` directory on each node. Local means nodes cannot see the `/scratch` directories on other nodes. The type of scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
+These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes. 
 
-Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network.
+Using scratch can speed up your code if it spends a lot of time on IO. Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network. There are other ways to use scratch, for example by caching results or reducing memory usage. 
 
-Using scratch can speed up your code if it spends a lot of time on IO. There are other ways to use scratch, for example by caching results or reducing memory usage. 
+Good use of scratch requires some thought and planning. It helps to understand your code's IO and how it can be optimized without using scratch. Finally, remember that scratch is a finite resource shared by all the users. Please remember to tidy up after your jobs. 
 
-Good use of scratch requires some thought and planning. It also helps to understand how to optimize your code's IO without using scratch. Finally, remember that scratch is a finite resource you share with other users. Please tidy up after your jobs. 
+The scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
 
 ## How to use scratch in a nutshell
 
-1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the cpu node scratch policy regarding automatically deleting old files.
+1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the cpu node scratch policy regarding automatically deleting old files. Think about [why you need scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space).
 
 2. Create a directory for your username under `/scratch` (cpu nodes) or `/scratch/u` (mem nodes), if it doesn't already exist. Remember, the disks are local to each node, so you will have to create this directory on every node you use. You probably want to do this automatically in your slurm job script (see below).
 
