@@ -4,7 +4,7 @@ These local drives are available under the `/scratch` directory on each node. _L
 
 Using scratch can speed up your code if it spends a lot of time on IO. Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network. There are other ways to use scratch, for example by caching results or reducing memory usage. 
 
-Good use of scratch requires some thought and planning. It helps to understand your code's IO and how it can be optimized without using scratch. Finally, remember that scratch is a finite resource shared by all the users. Please remember to tidy up after your jobs. 
+Good use of scratch requires some thought and planning. It helps to understand your code's IO and how it can be optimized without using scratch. Finally, remember that scratch is a finite resource shared by all the users. Please tidy up after your jobs. 
 
 The scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
 
