@@ -33,7 +33,7 @@ Note that `rysnc` has an option `--bwlimit` to set a maximum bandwidth. Sometime
 
 The maximum bandwidth of our connection to the outside world is 1 GB/s, but it is highly unlikely a single off-site transfer will be able to use all of that.
 
-It is an extremely bad idea to use the `mv` command to move large amounts of data within the cluster. The chances of losing all your data by doing that are very high. 
+It is an extremely bad idea to use the `mv` command to move large amounts of data within the cluster. That is an easy way to lose all your data.
 
 If you want to move massive amounts of data (>10TB) please let the admins know. Please try to run large transfers at times when the network is quiet (nights and weekends).
 
