@@ -20,9 +20,9 @@ If you are moving more than 100GB of data:
 
 Then do the following:
 * Log on to `s01` and issue all data-moving commands from that node;
-* Use `rsync` whenever possible (not `scp`, `sftp` or `cp`, even for internal data movements)
+* Use `rsync` whenever possible (not `scp`, `sftp` or `cp`, even within the cluster)
 
-The reason for using `s01` is that it is connected directly to the disks. Using any other node will result in your data doing an extra round-trip across the network for no good reason!
+The reason for using `s01` is that it is connected directly to the disks. Using any other node will result in your data doing an extra round-trip across the network for no good reason. 
 
 Since large transfers may take a long time, you might want to run them under a `screen` session on `s01`.
 
@@ -31,11 +31,25 @@ Since large transfers may take a long time, you might want to run them under a `
 
 Note that `rysnc` has an option `--bwlimit` to set a maximum bandwidth. Sometimes this will help you as well as other users.
 
+The maximum bandwidth of our connection to the outside world is 1 GB/s, but it is highly unlikely a single off-site transfer will be able to use all of that.
+
 It is an extremely bad idea to use the `mv` command to move large amounts of data within the cluster. The chances of losing all your data by doing that are very high. 
 
 If you want to move massive amounts of data (>10TB) please let the admins know. Please try to run large transfers at times when the network is quiet (nights and weekends).
 
 :warning: Do not run anything apart from data management jobs on `s01`. If you crash this node the consequences will be serious.
+
+### IO best practice
+
+Please keep in mind that job IO happens over the network. The following will slow down your jobs, and might slow down other people's jobs as well. Try not to do these things.
+
+* Writing thousands of tiny files. It is more efficient (both in time and storage space) to collect data into larger files.
+
+* Using text format to store large amounts of data. This is also slow If your data is >10MB, consider using a binary format like HDF5 or FITS. Binary formats can often be compressed on the fly to save space and reduce network traffic.
+
+* Opening, closing and reopening files repeatedly. These operations take a relatively large amount of time. When you close the file, data in the cache is flushed, reducing the benefit of caching. If you will read or write to the same file again, try to keep it open.
+
+* Having multiple processes all trying to write to the same file. This can lead to deadlocks and lots of wasted network bandwidth.
 
 ### Symbolic Links
 
