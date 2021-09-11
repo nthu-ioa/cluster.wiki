@@ -34,7 +34,7 @@ If you use `/scratch` often, you might want to add code to your slurm job script
 
 ## Memory Node Scratch
 
-The nodes `m01` and `m02` have ~10TB of scratch space each (2 Seagate Nytro 3532 SSDs, combined).
+The nodes `m01` and `m02` have ~10TB of scratch space each (2 Seagate Nytro 3532 SSDs, combined into one logical volume).
 
 * `/scratch/u`
 * `/scratch/db`
