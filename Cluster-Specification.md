@@ -32,4 +32,4 @@
 
 ## Operating System
 
-Centos 7
+Centos 7.3
