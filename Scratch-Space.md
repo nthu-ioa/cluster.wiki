@@ -1,4 +1,4 @@
-Scratch space (on our cluster) means local SSD drives attached to individual nodes.
+Scratch space (on our cluster) means local solid state drives attached to individual nodes.
 
 These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes. 
 
