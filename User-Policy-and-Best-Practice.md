@@ -61,6 +61,8 @@ Instead:
 
 * :green_circle: Think carefully about IO in parallel/multithread jobs. Consider writing one file per process or having one process designated to handle IO.
 
+**Best practice**: for your own benefit and that of other users, please try to have your compute jobs write directly to (and read directly from) `/data` *only*. The `/home` system is mounted on our login node and is not designed to handle heavy I/O and the associated network traffic. Be aware of 'hidden' writes to (and reads from) `/home` in batch jobs (for example, error logs, core dumps, or temporary cache files). Please direct all such writes/reads to `/data` instead.
+
 ### Symbolic Links
 
 For convenience, many users like to create a symbolic link of the form `/cluster/home/me/data -> /data/me`. This is mostly harmless.
@@ -73,7 +75,5 @@ However, please avoid the following:
 
 * Creating hidden *loops* of symbolic links, especially between `/home` and `/data`; for example linking `/home/me/myproject/data -> /data/me/myproject` and then `/data/me/myproject/scripts -> /home/me/myproject`. The worst loops, of course, *directly* connect symbolic links to each other (do not do that).
 
-
-**Best practice**: for your own benefit and that of other users, please try to have your compute jobs write directly to (and read directly from) `/data` *only*. The `/home` system is mounted on our login node and is not designed to handle heavy I/O and the associated network traffic. Be aware of 'hidden' writes to (and reads from) `/home` in batch jobs (for example, error logs, core dumps, or temporary cache files). Please direct all such writes/reads to `/data` instead.
 
 **Suggestion**: rather than a symlink under `/home`, consider a shell alias to quickly `cd` to your data space, e.g. `alias cdd='cd /data/me'` and/or an environment variable such as `$DATA = /data/me`.
