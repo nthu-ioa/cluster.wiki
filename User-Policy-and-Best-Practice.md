@@ -43,17 +43,23 @@ If you want to move massive amounts of data (>10TB) please let the admins know. 
 
 Please keep in mind that job IO happens over the network. The following will waste time, storage space and network bandwidth. Try not to do them.
 
+* :stop_sign: Using text formats (ASCII files) to store large amounts of data (>10MB).
+
 * :stop_sign: Writing thousands of tiny files.
 
-* :stop_sign: Using text format to store large amounts of data. If your data is >10MB, consider using a binary format like HDF5 or FITS. Binary formats can often be compressed on the fly to save space and reduce network traffic.
-
-* :stop_sign: Opening, closing and reopening files repeatedly. These operations take a relatively large amount of time. When you close the file, data in the cache is flushed, reducing the benefit of caching. If you will read or write to the same file again, try to keep it open.
+* :stop_sign: Opening, closing and reopening files repeatedly. These operations take a relatively large amount of time. When you close the file, data in the cache is flushed, reducing the benefit of caching. 
 
 * :stop_sign: Having multiple processes all trying to write to the same file. This can lead to deadlocks and lots of wasted network bandwidth.
 
 Instead:
 
-* :tick:
+* :green_circle: Use a binary file format (e.g. numpy npz, FITS, HDF5)
+
+* :green_circle: Group similar data into a single large file (HDF5, FITS etc. can help with this too)
+
+* :green_circle: Keep file handles open, and avoid forcing sync operations unless you really need them.
+
+* :green_circle: Think carefully about IO in parallel/multithread jobs. Consider writing one file per process or having one process designated to handle IO.
 
 ### Symbolic Links
 
