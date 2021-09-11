@@ -10,6 +10,8 @@ Eventually, `/cluster/home` will have a secure automatic backup and enforced quo
 
 There are no plans to provide automatic backups or enforce quota on `/data`.
 
+:warning: **There is no backup of any data on the cluster. If you want a backup, you need to make it yourself! :warning:
+
 ### Large data transfers
 
 If you are moving more than 100GB of data:
