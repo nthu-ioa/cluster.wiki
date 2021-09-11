@@ -20,7 +20,7 @@ If you are moving more than 100GB of data:
 
 Then do the following:
 * Log on to `s01` and issue all data-moving commands from that node;
-* Use `rsync` whenever possible (not `scp`, `sftp` or `cp`, even within the cluster)
+* Use `rsync` whenever possible (not `scp`, `sftp` or `cp`, even within the cluster; never use `mv`)
 
 The reason for using `s01` is that it is connected directly to the disks. Using any other node will result in your data doing an extra round-trip across the network for no good reason. 
 
