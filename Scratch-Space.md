@@ -1,12 +1,12 @@
 Scratch space (on our cluster) means local solid state drives attached to individual nodes. CPU nodes `c05` to `c13` have 440GB of scratch each. The `m01` and `m02` nodes have 10TB of scratch each.
 
-These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes.
+These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes. The scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
 
 Using scratch can speed up your code if it spends a lot of time on IO. Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network. 
 
-Good use of scratch requires some thought and planning. It helps to understand your code's IO and how it can be optimized without using scratch. Finally, remember that scratch is a finite resource shared by all the users. Please tidy up after your jobs. 
+Good use of scratch requires some thought and planning. It helps to understand your code's IO pattern and think about how it can be optimized without using scratch first. 
 
-The scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
+Finally, remember that scratch is a finite resource shared by all the users. Please tidy up after your jobs. 
 
 ## Summary of how to use scratch
 
