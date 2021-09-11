@@ -57,7 +57,7 @@ Each of the nodes `c05` to `c13` has 440GB of local storage. This is provided by
 
 Tasks running on a given node will only have access to `/scratch` on the same node. 
 
-Since scratch space is shared by all users, you might want to use the `--exclusive` sbatch option to reserve whole nodes for your scratch jobs. In that case you only need to check there is enough space when your job starts, because no other user will have access to the node until your job is complete. This will be more important if your job uses a large fraction of the total scratch space.
+You might want to use the `--exclusive` sbatch option to reserve whole nodes for your scratch jobs, so that other users' jobs don't compete for scratch space at the same time. This will be more important if your job uses a large fraction of the total scratch space on a node.
 
 ### CPU Node scratch policy
 
