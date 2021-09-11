@@ -10,7 +10,7 @@ Finally, remember that scratch is a finite resource shared by all the users. Ple
 
 ## Summary of how to use scratch
 
-1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the [scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#scratch-policy) including the automatic removal of old files on the `cpu` nodes. Think about [how to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
+1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the [scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#scratch-policy) including the automatic removal of old files on the `cpu` nodes. Think carefully about [how and when to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
 
 2. Create a directory for your username under `/scratch` (cpu nodes) or `/scratch/u` (mem nodes), if it doesn't already exist. 
 
