@@ -26,8 +26,9 @@ The reason for using `s01` is that it is connected directly to the disks. Using 
 
 Since large transfers may take a long time, you might want to run them under a `screen` session on `s01`.
 
-`rysnc` is the right tool in almost every case. Read about how to use it. A typical useful set of `rsync` options is
-`rsync -avz --partial --progress source dest`, but you should know what these options do and whether they are appropriate for you. For internal transfers, `-z` may not be necessary.
+`rysnc` is the right tool in almost every case. It only copies what it needs to copy, it can be stopped and restarted part-way through a transfer, and it checks that the transfer succeeded. It can compress data and report on its progress. Read about how to use it. 
+
+A typical useful set of `rsync` options is `rsync -avz --partial --progress source dest`. You should know what these options do and whether they are appropriate for you. For internal transfers, `-z` (compression) may not be necessary.
 
 Note that `rysnc` has an option `--bwlimit` to set a maximum bandwidth. Sometimes this will help you as well as other users.
 
