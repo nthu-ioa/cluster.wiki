@@ -67,6 +67,8 @@ Files on the cpu node `/scratch` that are not associated with active jobs may be
 
 ## When to use scratch
 
+To benefit from using scratch, you need to have some idea of why it will help, and a plan for using it.
+
 A code might benefit from using `/scratch` if it:
  - does lots of small IO operations involving temporary files (including memory mapping);
  - writes intermediate 'restart' files that are not useful after the calculation is complete;
