@@ -43,13 +43,13 @@ If you want to move massive amounts of data (>10TB) please let the admins know. 
 
 Please keep in mind that job IO happens over the network. The following will slow down your jobs, and might slow down other people's jobs as well. Try not to do these things.
 
-* Writing thousands of tiny files. It is more efficient (both in time and storage space) to collect data into larger files.
+* 🛑 Writing thousands of tiny files. This is usually a waste of time and storage space. 
 
-* Using text format to store large amounts of data. This is also slow If your data is >10MB, consider using a binary format like HDF5 or FITS. Binary formats can often be compressed on the fly to save space and reduce network traffic.
+* 🛑 Using text format to store large amounts of data. This is also slow If your data is >10MB, consider using a binary format like HDF5 or FITS. Binary formats can often be compressed on the fly to save space and reduce network traffic.
 
-* Opening, closing and reopening files repeatedly. These operations take a relatively large amount of time. When you close the file, data in the cache is flushed, reducing the benefit of caching. If you will read or write to the same file again, try to keep it open.
+* :stop_sign: Opening, closing and reopening files repeatedly. These operations take a relatively large amount of time. When you close the file, data in the cache is flushed, reducing the benefit of caching. If you will read or write to the same file again, try to keep it open.
 
-* Having multiple processes all trying to write to the same file. This can lead to deadlocks and lots of wasted network bandwidth.
+* :stop_sign: Having multiple processes all trying to write to the same file. This can lead to deadlocks and lots of wasted network bandwidth.
 
 ### Symbolic Links
 
