@@ -53,9 +53,9 @@ The nodes `m01` and `m02` have ~10TB of scratch space each (2 Seagate Nytro 3532
 * `/scratch/u`
 * `/scratch/db`
 
-Unless you are running a relational database, use `/scratch/u`. 
+Unless you are running a database, use `/scratch/u`. 
 
-If your jobs will communicate with a local database (for example, MySQL or postgreSQL) then you can store the database under `/scratch/db`. That path has various filesystem parameters set to optimize database access (including small record size and no filesystem sync).
+If your jobs are accessing a local database (for example, MySQL or postgreSQL) then you can store the database under `/scratch/db`. That path has some filesystem parameters set to optimize database access (including small record size and no filesystem-level sync).
 
 `/scratch/u` and `/scratch/db` share the same 10TB of available space. This space uses zfs compression, so files on `/scratch` will be smaller than they are on `/data`.
 
