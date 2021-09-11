@@ -2,7 +2,7 @@ Scratch space (on our cluster) means local solid state drives attached to indivi
 
 These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes.
 
-Using scratch can speed up your code if it spends a lot of time on IO. Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network. There are other ways to use scratch, for example by caching results or reducing memory usage. 
+Using scratch can speed up your code if it spends a lot of time on IO. Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network. 
 
 Good use of scratch requires some thought and planning. It helps to understand your code's IO and how it can be optimized without using scratch. Finally, remember that scratch is a finite resource shared by all the users. Please tidy up after your jobs. 
 
