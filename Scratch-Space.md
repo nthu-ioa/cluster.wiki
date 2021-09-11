@@ -61,7 +61,7 @@ If your jobs are accessing a local database (for example, MySQL or postgreSQL) t
 
 ### Memory Node scratch policy
 
-Unlike the cpu nodes, we currently don't have an automatic cleanup policy for the memory nodes. Please try hard to keep your usage to only what is required for jobs you are busy with. If there is not enough space, please negotiate directly with other users, or contact the admins.
+Unlike the cpu nodes, we currently don't have an automatic cleanup policy for the memory nodes. Please try hard to keep your usage to only what you need for active projects. If there is not enough space, please negotiate directly with other users, or contact the admins.
 
 We will occasionally check for files that have not been accessed in a long time. We will not delete anything without asking. 
 
