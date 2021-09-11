@@ -1,6 +1,6 @@
-Scratch space (on our cluster) means local solid state drives attached to individual nodes.
+Scratch space (on our cluster) means local solid state drives attached to individual nodes. CPU nodes `c05` to `c13` have 440GB of scratch each. The `m01` and `m02` nodes have 10TB of scratch each.
 
-These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes. 
+These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes.
 
 Using scratch can speed up your code if it spends a lot of time on IO. Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network. There are other ways to use scratch, for example by caching results or reducing memory usage. 
 
@@ -32,6 +32,20 @@ You don't have to delete your `/scratch` directories, only files.
 
 If you use `/scratch` often, you might want to add code to your slurm job scripts to make sure that enough space is available on your nodes before the job starts, and handle the tidying up after the job has finished (perhaps doing different things depending on whether it succeeded or not). 
 
+## CPU Node Scratch
+
+Each of the nodes `c05` to `c13` has 440GB of local storage. This is provided by one SSD drive in each node (Seagate Nytro 1351).
+
+Tasks running on a given node will only have access to `/scratch` on the same node. 
+
+You might want to use the `--exclusive` sbatch option to reserve whole nodes for your scratch jobs, so that other users' jobs don't compete for scratch space at the same time. This will be more important if your job uses a large fraction of the total scratch space on a node.
+
+### CPU Node scratch policy
+
+Files on the cpu node `/scratch` that are not associated with active jobs may be deleted without warning by the administrators. Unless the disks are nearly full, files on `/scratch` will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted.
+
+:warning: Basically, no data on the cpu node scratch is 'safe' unless it is associated with a *running* job. If you really want to keep it, move it to `/data` as soon as you can. Otherwise assume it can disappear any time.
+
 ## Memory Node Scratch
 
 The nodes `m01` and `m02` have ~10TB of scratch space each (2 Seagate Nytro 3532 SSDs, combined into one logical volume).
@@ -50,20 +64,6 @@ If your jobs will communicate with a local database (for example, MySQL or postg
 Unlike the cpu nodes, we currently don't have an automatic cleanup policy for the memory nodes. Please try hard to keep your usage to only what is required for jobs you are busy with. If there is not enough space, please negotiate directly with other users, or contact the admins.
 
 We will occasionally check for files that have not been accessed in a long time. We will not delete anything without asking. 
-
-## CPU Node Scratch
-
-Each of the nodes `c05` to `c13` has 440GB of local storage. This is provided by one SSD drive in each node (Seagate Nytro 1351).
-
-Tasks running on a given node will only have access to `/scratch` on the same node. 
-
-You might want to use the `--exclusive` sbatch option to reserve whole nodes for your scratch jobs, so that other users' jobs don't compete for scratch space at the same time. This will be more important if your job uses a large fraction of the total scratch space on a node.
-
-### CPU Node scratch policy
-
-Files on the cpu node `/scratch` that are not associated with active jobs may be deleted without warning by the administrators. Unless the disks are nearly full, files on `/scratch` will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted.
-
-:warning: Basically, no data on the cpu node scratch is 'safe' unless it is associated with a *running* job. If you really want to keep it, move it to `/data` as soon as you can. Otherwise assume it can disappear any time.
 
 ## When to use scratch
 
