@@ -52,4 +52,8 @@ With the agreement of their supervisor, IoA students are welcome to do their NTH
 
 Users are advised to discuss urgent, time-sensitive jobs with the administrators. The uptime of the cluster and the availability of the queues can never be guaranteed. Problematic jobs can be killed without notice. 
 
+#### Backup
+
+:warning: There is no automatic backup system on the cluster, for either `/home` or `/data`. Users are responsible for making their own copies of sensitive data.
+
 
