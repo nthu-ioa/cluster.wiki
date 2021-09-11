@@ -8,7 +8,7 @@ Good use of scratch requires some thought and planning. It helps to understand y
 
 The scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
 
-## How to use scratch in a nutshell
+## Summary of how to use scratch
 
 1. Read the notes below to understand the differences between the `cpu` and `mem` node `/scratch`. Make sure you understand the [scratch policy](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#scratch-policy) including the automatic removal of old files on the `cpu` nodes. Think about [how to use scratch](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space#when-to-use-scratch).
 
@@ -56,6 +56,8 @@ We will occasionally check for files that have not been accessed in a long time.
 Each of the nodes `c05` to `c13` has 440GB of local storage. This is provided by one SSD drive in each node (Seagate Nytro 1351).
 
 Tasks running on a given node will only have access to `/scratch` on the same node. 
+
+Since scratch space is shared by all users, you might want to use the `--exclusive` sbatch option to reserve whole nodes for your scratch jobs. In that case you only need to check there is enough space when your job starts, because no other user will have access to the node until your job is complete. This will be more important if your job uses a large fraction of the total scratch space.
 
 ### CPU Node scratch policy
 
