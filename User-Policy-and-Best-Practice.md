@@ -41,7 +41,7 @@ If you want to move massive amounts of data (>10TB) please let the admins know. 
 
 ### IO best practice
 
-Please keep in mind that job IO happens over the network. The following will waste time, storage space and network bandwidth. Try not to do them.
+Please keep in mind that job IO happens over the network. The following will waste time, storage space and network bandwidth. Try not to do these things.
 
 * :stop_sign: Using text formats (ASCII files) to store large amounts of data (>10MB).
 
