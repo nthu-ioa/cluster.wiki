@@ -44,7 +44,7 @@ You might want to use the `--exclusive` sbatch option to reserve whole nodes for
 
 Files on the cpu node `/scratch` that are not associated with active jobs may be deleted without warning by the administrators. Unless the disks are nearly full, files on `/scratch` will be deleted automatically when they haven't been accessed for 7 days. If a disk is filling up, files older than 1 day will be deleted.
 
-:warning: Basically, no data on the cpu node scratch is 'safe' unless it is associated with a *running* job. If you really want to keep it, move it to `/data` as soon as you can. Otherwise assume it can disappear any time.
+:warning: The bottom line is that no data on the cpu node scratch is 'safe' unless it is associated with a *running* job. If you really want to keep it, move it to `/data` as soon as you can. Otherwise assume it can disappear any time.
 
 ## Memory Node Scratch
 
