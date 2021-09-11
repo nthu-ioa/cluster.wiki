@@ -69,11 +69,11 @@ For convenience, many users like to create a symbolic link of the form `/cluster
 
 However, please avoid the following:
 
-* Writing to your `/data` space *through* a symlink under `/home`, particularly from I/O-intensive batch jobs. This creates needless network traffic.
+* :stop_sign: Writing to your `/data` space *through* a symlink under `/home`, particularly from I/O-intensive batch jobs. This creates needless network traffic.
 
-* Making symbolic links to *files*, especially files that you access with frequent heavy I/O through the symbolic link.
+* :stop_sign: Making symbolic links to *files*, especially files that you access with frequent heavy I/O through the symbolic link.
 
-* Creating hidden *loops* of symbolic links, especially between `/home` and `/data`; for example linking `/home/me/myproject/data -> /data/me/myproject` and then `/data/me/myproject/scripts -> /home/me/myproject`. The worst loops, of course, *directly* connect symbolic links to each other (do not do that).
+* :stop_sign: Creating hidden *loops* of symbolic links, especially between `/home` and `/data`; for example linking `/home/me/myproject/data -> /data/me/myproject` and then `/data/me/myproject/scripts -> /home/me/myproject`. The worst loops, of course, *directly* connect symbolic links to each other (do not do that).
 
 
 **Suggestion**: rather than a symlink under `/home`, consider a shell alias to quickly `cd` to your data space, e.g. `alias cdd='cd /data/me'` and/or an environment variable such as `$DATA = /data/me`.
