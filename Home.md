@@ -6,6 +6,9 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 * [**September 10th 2021**] Scratch space added to `c05`-`c13`, `m01`, `m02`
 
+* [**September 7th 2021**] `c08` out of cpu queue due to hardware issue
+
+
 * See here for [[Old News]].
 
 ## Getting started and important information
