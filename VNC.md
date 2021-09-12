@@ -31,14 +31,15 @@ Then, use a VNC viewer on your local machine to connect to `localhost:$TUNNELPOR
 
 ### VNC Viewers For Linux
 
-Install a VNC viewer client on your local machine (for example, TightVNC or TigerVNC). The command to connect to the VNC server will probably be called `vncviewer`, but how exactly to use it will depend on which client you installed.
+Install a VNC viewer client on your local machine (for example, [TightVNC](https://www.tightvnc.com/download.php) or [TigerVNC](https://tigervnc.org/)). The command to connect to the VNC server will probably be called `vncviewer`, but how exactly to use it will depend on which client you installed.
 
 ### VNC Viewers For Mac
 
 Use the built-in OSX app "Screen Sharing". The usual Linux clients can be installed through Homebrew, but they will have problems with scaling on retina displays (e.g. VNC screen will occupy 1/4 of the real screen).
 
-## For Windows
+### VNC Viewers For Windows
 
-You are on your own. Hopefully the information above is sufficient. If you have to do anything else, please add some comments here to help others.
+You are on your own. Try the TightVNC link above. Hopefully the information above is sufficient. If you have to do anything else, please add some comments here to help others.
+
 
 
