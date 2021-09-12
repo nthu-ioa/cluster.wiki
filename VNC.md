@@ -1,5 +1,8 @@
 :warning: Under construction :warning:
 
+
+## For Mac
+
 ```
 #!/bin/zsh
 (( vncport = $1 + 5900 ))
