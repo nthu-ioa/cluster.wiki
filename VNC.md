@@ -2,7 +2,7 @@
 
 ### Starting the server on fomalhaut
 
-Example: `vncserver -geometry 1680x900 :106`
+Example: `vncserver --geometry 1680x900 :106`
 
 `--geometry` sets the size of the vnc window on the client. The dimensions should be no larger than the those of your client's screen (1680x900 works OK for my macbook).
 
