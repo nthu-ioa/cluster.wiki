@@ -1,7 +1,26 @@
 :warning: Under construction :warning:
 
+### Starting the server on fomalhaut
 
-## For Mac
+Example: `vncserver -geometry 1680x900 :106`
+
+`--geometry` sets the size of the vnc window on the client. The dimensions should be no larger than the those of your client's screen (1680x900 works OK for my macbook).
+
+The port (`:106` in this example) will be used to identify your VNC session. The actual port number is this number + 5900, so 6006 in this example (see below). For the rest of these instructions we refer to this as `$VNCPORT`.
+
+If your chosen port number is occupied by another program (e.g. someone else's vnc session) it will automatically choose an empty port stating from `:1` (i.e. `:5901`).
+
+### Connecting to the server
+
+### For Linux
+
+Install a VNC client on your local machine (for example, TightVNC or TigerVNC).
+
+### For Mac
+
+Use the built-in OSX app "Screen Sharing". The usual Linux clients can be installed through Homebrew, but they will have problems with scaling on retina displays (e.g. VNC screen will occupy 1/4 of the real screen).
+
+First ssh-tunnel the port `TUNNELPORT = 5900 + $VNCPORT` on fomalhaut. In this example, `$VNCPORT = 106`, so `TUNNELPORT = 6006`. You can write a shell script like the following that takes the vnc port as an input and opens the tunnel.
 
 ```
 #!/bin/zsh
@@ -9,3 +28,10 @@
 echo Tunnel to VNC port $vncport "(:$1)" on fomalhaut
 ssh -L $vncport":localhost:"$vncport fomalhaut
 ```
+
+## For Windows
+
+You are on your own. Hopefully the information above is sufficient. If you have to do anything special, please add some comments here to help others.
+
+Then, use Screen Sharing to connect to `localhost:$TUNNELPORT`. You will be prompted for your vnc password.
+
