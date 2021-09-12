@@ -6,6 +6,12 @@ Example: `vncserver --geometry 1680x900 :106`
 
 `--geometry` sets the size of the vnc window on the client. The dimensions should be no larger than the those of your client's screen, and maybe a bit smaller (e.g. 1680x900 works OK for a 15" macbook).
 
+You can find the exact dimensions of your display with:
+```
+xdpyinfo |grep dim
+  dimensions:    1680x1028 pixels (445x272 millimeters)
+```
+
 The port (`:106` in this example) will be used to identify your VNC session. The actual port number is this number + 5900, so 6006 in this example (see below). For the rest of these instructions we refer to this as `$VNCPORT`.
 
 If your chosen port number is occupied by another program (e.g. someone else's vnc session) it will automatically choose an empty port stating from `:1` (i.e. `:5901`).
