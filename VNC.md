@@ -18,15 +18,7 @@ If your chosen port number is occupied by another program (e.g. someone else's V
 
 ### Connecting to the server
 
-### For Linux
-
-Install a VNC client on your local machine (for example, TightVNC or TigerVNC).
-
-### For Mac
-
-Use the built-in OSX app "Screen Sharing". The usual Linux clients can be installed through Homebrew, but they will have problems with scaling on retina displays (e.g. VNC screen will occupy 1/4 of the real screen).
-
-First ssh-tunnel to the port `TUNNELPORT = 5900 + $VNCPORT` on fomalhaut. In this example, `VNCPORT = 106`, so `TUNNELPORT = 6006`. You can write a shell script like the following that takes the vnc port as an input and opens the tunnel.
+First create a ssh-tunnel from your local machine to the port `TUNNELPORT = 5900 + $VNCPORT` on fomalhaut. In this example, `VNCPORT = 106`, so `TUNNELPORT = 6006`. You can write a shell script like the following that takes the vnc port as an input and opens the tunnel.
 
 ```
 #!/bin/zsh
@@ -35,10 +27,18 @@ echo Tunnel to VNC port $vncport "(:$1)" on fomalhaut
 ssh -L $vncport":localhost:"$vncport fomalhaut
 ```
 
-Then, use Screen Sharing to connect to `localhost:$TUNNELPORT`. You will be prompted for your vnc password.
+Then, use a VNC viewer on your local machine to connect to `localhost:$TUNNELPORT`.
+
+### VNC Viewers For Linux
+
+Install a VNC viewer client on your local machine (for example, TightVNC or TigerVNC). The command to connect to the VNC server will probably be called `vncviewer`, but how exactly to use it will depend on which client you installed.
+
+### VNC Viewers For Mac
+
+Use the built-in OSX app "Screen Sharing". The usual Linux clients can be installed through Homebrew, but they will have problems with scaling on retina displays (e.g. VNC screen will occupy 1/4 of the real screen).
 
 ## For Windows
 
-You are on your own. Hopefully the information above is sufficient. If you have to do anything special, please add some comments here to help others.
+You are on your own. Hopefully the information above is sufficient. If you have to do anything else, please add some comments here to help others.
 
 
