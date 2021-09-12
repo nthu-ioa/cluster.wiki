@@ -1,6 +1,6 @@
 :warning: Under construction :warning:
 
-### First-time setup
+### One-time setup
 
 * Set a password
 * Set up your `.vncconfig`
