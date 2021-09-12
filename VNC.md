@@ -1,5 +1,11 @@
 :warning: Under construction :warning:
 
+### First-time setup
+
+* Set a password
+* Set up your `.vncconfig`
+* Set up your `.Xstartup`
+
 ### Starting the server on fomalhaut
 
 Example: `vncserver --geometry 1680x900 :106`
