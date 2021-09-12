@@ -4,7 +4,7 @@
 
 Example: `vncserver --geometry 1680x900 :106`
 
-`--geometry` sets the size of the vnc window on the client. The dimensions should be no larger than the those of your client's screen (e.g. 1680x900 works OK for a 15" macbook).
+`--geometry` sets the size of the vnc window on the client. The dimensions should be no larger than the those of your client's screen, and maybe a bit smaller (e.g. 1680x900 works OK for a 15" macbook).
 
 The port (`:106` in this example) will be used to identify your VNC session. The actual port number is this number + 5900, so 6006 in this example (see below). For the rest of these instructions we refer to this as `$VNCPORT`.
 
