@@ -6,9 +6,9 @@ Example: `vncserver --geometry 1680x900 :106`
 
 `--geometry` sets the size of the vnc window on the client. The dimensions should be no larger than the those of your client's screen, and maybe a bit smaller (e.g. 1680x900 works OK for a 15" macbook).
 
-You can find the exact dimensions of your display with:
+You can find the exact dimensions of your display with `xdpyinfo`:
 ```
-xdpyinfo |grep dim
+> xdpyinfo | grep dim
   dimensions:    1680x1028 pixels (445x272 millimeters)
 ```
 
