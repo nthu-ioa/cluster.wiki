@@ -12,9 +12,9 @@ You can find the exact dimensions of your display with `xdpyinfo`:
   dimensions:    1680x1028 pixels (445x272 millimeters)
 ```
 
-The VNC port number (`:106` in this example) will be used to identify your VNC session. The actual network port number to communicate with VNC is this number + 5900, so 6006 in this example (see below). For the rest of these instructions we refer to this as `$VNCPORT`.
+The VNC port number (`:106` in this example) will be used to identify your VNC session. For the rest of these instructions we refer to this as `$VNCPORT`. The actual network port number to communicate with VNC is this number + 5900, so 6006 in this example (see below). 
 
-If your chosen port number is occupied by another program (e.g. someone else's vnc session) it will automatically choose an empty port stating from `:1` (i.e. `:5901`).
+If your chosen port number is occupied by another program (e.g. someone else's VNC session), it will automatically choose the first empty port stating from `:1` (i.e. `:5901`).
 
 ### Connecting to the server
 
