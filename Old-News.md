@@ -1,4 +1,4 @@
-* [**September 7th 2021**] `c08` out of cpu queue due to hardware issue
+* [**September 7th 2021**] `c08` out of cpu queue due to hardware issue.
 
 * [**June 22nd 2021**] New nodes c14-c17 added to CPU queue.
 
