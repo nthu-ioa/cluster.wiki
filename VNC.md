@@ -2,9 +2,37 @@
 
 ### One-time setup
 
-* Set a password
-* Set up your `.vncconfig`
-* Set up your `.Xstartup`
+If you haven't used VNC before, follow these steps in order on fomalhaut. You only need to do this part once.
+
+#### Set a VNC password
+
+Run `vncpasswd`. You will be guided through the steps to set your VNC password.
+
+#### Start VNC server to create the default configuration files
+
+Run `vncserver` with no options. You will see something like the following, with your username instead of `sika`. You may see extra output about `.Xauthority` or needing to use a different port. That's fine, just ignore it.
+
+```
+[sika@fomalhaut ~]$ vncserver
+
+New 'fomalhaut:1 (sika)' desktop is fomalhaut:1
+
+Creating default startup script /cluster/home/sika/.vnc/xstartup
+Creating default config /cluster/home/sika/.vnc/config
+Starting applications specified in /cluster/home/sika/.vnc/xstartup
+Log file is /cluster/home/sika/.vnc/fomalhaut:1.log
+```
+
+A directory `$HOME/.vnc` holds all the configuration and log files related to VNC. Have a look at that directory now:
+
+```
+[sika@fomalhaut ~]$ ls ~/.vnc
+config  fomalhaut:1.log  fomalhaut:1.pid  passwd  xstartup
+```
+
+* `passwd`
+* `config` and `xstartup` are configuration files. We will edit them in the next step.
+
 
 ### Starting the server on fomalhaut
 
