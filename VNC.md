@@ -1,16 +1,21 @@
 :warning: Under construction :warning:
 
-### One-time setup
+This page explains:
 
-If you haven't used VNC before, follow these steps in order on fomalhaut. You only need to do this part once.
+1. How to set up VNC, and how to start and stop VNC sessions
+2. How to connect from another computer to a VNC session on fomalhaut
 
-#### Set a VNC password
+## 1. Setting up VNC (one-time only)
+
+If you haven't used VNC before, follow these steps on fomalhaut. You only need to do this once. This also serves as a tutorial for starting and stopping VNC sessions.
+
+#### 1. Set a VNC password
 
 Run `vncpasswd`. You will be guided through the steps to set your VNC password.
 
-#### Start VNC server to create the default configuration files
+#### 2. Start VNC server to create the default configuration files
 
-Run `vncserver` with no options. You will see something like the following, with your username instead of `sika`. You may see extra output about `.Xauthority` or needing to use a different port. That's fine, just ignore it.
+Run the `vncserver` command, which starts a new VNC session with default options. You will see output like the following, with your username instead of `sika`. You may see extra output about `.Xauthority` or needing to use a different port. Just ignore that.
 
 ```
 [sika@fomalhaut ~]$ vncserver
@@ -30,9 +35,54 @@ A directory `$HOME/.vnc` holds all the configuration and log files related to VN
 config  fomalhaut:1.log  fomalhaut:1.pid  passwd  xstartup
 ```
 
-* `passwd`
-* `config` and `xstartup` are configuration files. We will edit them in the next step.
+The files are:
 
+* `passwd`: your encrypted VNC password, created by `vncpasswd`
+* `config` and `xstartup`: VNC configuration files. We will edit `xstartup` in the next step.
+* `fomalhaut:1.log` and `fomalhaut:1.pid`: log files associated with a running VNC session.
+
+Because you ran `vncserver`, you have an active VNC session running. This will stay running even if you log out of your shell on fomalhaut. To see a list of running sessions, use `vncserver -list`.
+
+```
+[sika@fomalhaut .vnc]$ vncserver -list
+
+TigerVNC server sessions:
+
+X DISPLAY #     PROCESS ID
+:1              28438
+````
+
+VNC sessions are identified by their display port number. In the example above, the display port number is 1. To stop a running VNC session, use `vncserver -kill` with the display port number, like this:
+
+```
+[sika@fomalhaut .vnc]$ vncserver -kill :1
+Killing Xvnc process ID 28438
+```
+
+Do that now to stop your running VNC session, and move on to the next step.
+
+#### 3. Configuring VNC
+
+Edit the file `$HOME/.vnc/xstartup`. The automatically created version looks like this:
+
+```
+#!/bin/sh
+
+unset SESSION_MANAGER
+unset DBUS_SESSION_BUS_ADDRESS
+/etc/X11/xinit/xinitrc
+# Assume either Gnome or KDE will be started by default when installed
+# We want to kill the session automatically in this case when user logs out. In case you modify
+# /etc/X11/xinit/Xclients or ~/.Xclients yourself to achieve a different result, then you should
+# be responsible to modify below code to avoid that your session will be automatically killed
+if [ -e /usr/bin/gnome-session -o -e /usr/bin/startkde ]; then
+    vncserver -kill $DISPLAY
+fi
+```
+
+The `config` file does not need to be edited. It can be used to set default values for the command line options to `vncserver`, if needed.
+
+## 2. Using VNC
 
 ### Starting the server on fomalhaut
 
@@ -50,7 +100,7 @@ The VNC port number (`:106` in this example) will be used to identify your VNC s
 
 If your chosen port number is occupied by another program (e.g. someone else's VNC session), it will automatically choose the first empty port stating from `:1` (i.e. `:5901`).
 
-### Connecting to the server
+### Connecting to a VNC session
 
 First create a ssh-tunnel from your local machine to the port `TUNNELPORT = 5900 + $VNCPORT` on fomalhaut. In this example, `VNCPORT = 106`, so `TUNNELPORT = 6006`. You can write a shell script like the following that takes the vnc port as an input and opens the tunnel.
 
@@ -61,7 +111,9 @@ echo Tunnel to VNC port $vncport "(:$1)" on fomalhaut
 ssh -L $vncport":localhost:"$vncport fomalhaut
 ```
 
-Then, use a VNC viewer on your local machine to connect to `localhost:$TUNNELPORT`.
+Then, use a VNC viewer on your local machine to connect to `localhost:$TUNNELPORT`. 
+
+## More VNC advice 
 
 ### VNC Viewers For Linux
 
