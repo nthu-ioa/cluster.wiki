@@ -131,7 +131,7 @@ Use the built-in OSX app "Screen Sharing". The usual Linux clients can be instal
 
 ### VNC Viewers For Windows
 
-You are on your own. Try the TightVNC link above. Hopefully the information above is sufficient. If you have to do anything else, please add some comments here to help others.
+You are on your own. Try the TightVNC link above. If you have to do anything complicated, please add some notes here to help others.
 
 ### Can I use GNOME as the window manager?
 
