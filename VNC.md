@@ -98,18 +98,18 @@ Finally, you can use a VNC viewer on your local machine to connect to `localhost
 
 After entering your password, a window will appear with a basic desktop and terminal. This desktop is running on fomalhaut. You should be able to interact with it using your mouse. You can right-click to open a menu from which you can create new terminals and start applications.
 
-If you run commands that create graphical windows, they should work as normal (for example, you can start `firefox` and browse the web from fomalhaut).
+If you run commands that create graphical windows, they should work as normal (for example, you can start `firefox` and browse the web directly from fomalhaut).
 
 ### Fluxbox
 
-The default window manager ("desktop") you will see is called Fluxbox. This is much simpler than the standard linux window managers like GNOME or KDE. This is important, because GNOME and KDE consume a lot of resources on fomalhaut. Most of those resources are spent on multimedia applications and fancy visual effects that you only need on your local machine, not on the cluster.
+The default window manager ("desktop") you will see is called Fluxbox. This is much simpler than the standard linux window managers (GNOME and KDE). This is important, because GNOME and KDE consume a lot of resources on fomalhaut. Most of those resources are spent on multimedia applications and fancy visual effects that you only need on your local machine, not on the cluster.
 
 * http://fluxbox.org/
 * https://wiki.debian.org/FluxBox
 
 The default Fluxbox is very basic, on purpose. It is highly customizable if you want to spend time making it look nicer or adding features.
 
-If you don't like fluxbox, you can install your own window manager in your homespace and use that instead. The commands VNC runs to start the window manager are in your `~/.vnc/xstartup` file.
+If you don't like fluxbox, you can install your own window manager in your homespace. The commands that VNC runs to start the window manager when you make a new session can be changed in the `~/.vnc/xstartup` file. If you want to get the default file back, just delete or rename `xstartup` and run `vncserver`.
 
 ## More VNC advice 
 
@@ -123,11 +123,11 @@ Log files associated with a running VNC session are stored under `~/.vnc` on fom
 
 ### VNC Viewers For Linux
 
-Install a VNC viewer client on your local machine (for example, [TightVNC](https://www.tightvnc.com/download.php) or [TigerVNC](https://tigervnc.org/)). The command to connect to the VNC server will probably be called `vncviewer`, but how exactly to use it will depend on which client you installed.
+Install a VNC viewer client on your local machine (for example, [TightVNC](https://www.tightvnc.com/download.php) or [TigerVNC](https://tigervnc.org/)). Whichever client you install, the command to start it will probably be called `vncviewer`. Different clients have slightly different options.
 
 ### VNC Viewers For Mac
 
-Use the built-in OSX app "Screen Sharing". The usual Linux clients can be installed through Homebrew, but they will have problems with scaling on retina displays (e.g. VNC screen will occupy 1/4 of the real screen).
+The best solution is to use the built-in OSX app called "Screen Sharing". TigerVNC can be installed through Homebrew, but it will have problems with scaling on retina displays (e.g. the VNC desktop will only occupy 1/4 of the VNC window!).
 
 ### VNC Viewers For Windows
 
