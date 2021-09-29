@@ -1,4 +1,4 @@
-VNC is a way of using a graphical desktop running on another machine over the internet. It is a cheaper and more efficient version of remote desktop / screen sharing software.
+VNC is a tool to access graphical desktop running on another machine over the internet. It is a cheaper and more efficient version of remote desktop / screen sharing software.
 
 The main point of VNC on our cluster is to interact with software that has to create graphical windows, for example to do interactive visualisation. 
 
