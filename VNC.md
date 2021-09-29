@@ -1,5 +1,3 @@
-:warning: Under construction :warning:
-
 VNC is a way of using a graphical desktop running on another machine over the internet. It is a cheaper and more efficient version of remote desktop / screen sharing software.
 
 The main point of VNC on our cluster is to interact with software that has to create graphical windows, for example to do interactive visualisation. 
@@ -96,15 +94,15 @@ ssh -L $vncport":localhost:"$vncport fomalhaut
 
 This is the same tunnel procedure used to connect to a jupyter notebook on the cluster. 
 
-Finally, you can use a VNC viewer on your local machine to connect to `localhost:$VNCPORT`. How exactly you do this will depend on your VNC viewer. If the connection is successful, you will be prompted for your VNC password. 
+Finally, you can use a VNC viewer on your local machine to connect to `localhost:$VNCPORT`. How exactly will depend on your VNC viewer. You will be prompted for your VNC password. 
 
-After entering your password, a window will appear with a basic desktop and terminal window. This desktop is running on fomalhaut. You should be able to interact with the desktop using your mouse. You can right-click to open a menu from which you can create new terminals and start applications.
+After entering your password, a window will appear with a basic desktop and terminal. This desktop is running on fomalhaut. You should be able to interact with it using your mouse. You can right-click to open a menu from which you can create new terminals and start applications.
 
 If you run commands that create graphical windows, they should work as normal (for example, you can start `firefox` and browse the web from fomalhaut).
 
 ### Fluxbox
 
-The default window manager ("desktop") you will see is called Fluxbox. This is a much simpler window manage than Gnome or KDE. This is important, because Gnome and KDE consume a lot of resources on fomalhaut. Most of those resources are spent on multimedia applications and fancy visual effects that you only need on your local machine, not on the cluster.
+The default window manager ("desktop") you will see is called Fluxbox. This is much simpler than the standard linux window managers like GNOME or KDE. This is important, because GNOME and KDE consume a lot of resources on fomalhaut. Most of those resources are spent on multimedia applications and fancy visual effects that you only need on your local machine, not on the cluster.
 
 * http://fluxbox.org/
 * https://wiki.debian.org/FluxBox
@@ -114,6 +112,10 @@ The default Fluxbox is very basic, on purpose. It is highly customizable if you 
 If you don't like fluxbox, you can install your own window manager in your homespace and use that instead. The commands VNC runs to start the window manager are in your `~/.vnc/xstartup` file.
 
 ## More VNC advice 
+
+### Copy-and-paste between the VNC window and your local machine
+
+This is usually difficult and requires some experiments with the settings of your VNC viewer.
 
 ### Log files
 
@@ -131,10 +133,10 @@ Use the built-in OSX app "Screen Sharing". The usual Linux clients can be instal
 
 You are on your own. Try the TightVNC link above. Hopefully the information above is sufficient. If you have to do anything else, please add some comments here to help others.
 
-The files are:
+### Can I use GNOME as the window manager?
 
-* `passwd`: your encrypted VNC password, created by `vncpasswd`
-* `config` and `xstartup`: VNC configuration files. We will edit `xstartup` in the next step.
+Yes, in principle, but we prefer you don't. Note that GNOME and KDE need a more complicated set of commands in your `xstartup`.
+
 
 
 
