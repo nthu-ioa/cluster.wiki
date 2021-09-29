@@ -1,5 +1,9 @@
 :warning: Under construction :warning:
 
+VNC is a way of using a graphical desktop running on another machine over the internet. It is a cheaper and more efficient version of remote desktop / screen sharing software.
+
+The main point of VNC on our cluster is to interact with software that has to create graphical windows, for example to do interactive visualisation. 
+
 This page explains:
 
 1. How to set up VNC, and how to start and stop VNC sessions
@@ -28,20 +32,9 @@ Starting applications specified in /cluster/home/sika/.vnc/xstartup
 Log file is /cluster/home/sika/.vnc/fomalhaut:1.log
 ```
 
-A directory `$HOME/.vnc` holds all the configuration and log files related to VNC. Have a look at that directory now:
+This creates a directory `$HOME/.vnc` which holds all the configuration and log files related to VNC. 
 
-```
-[sika@fomalhaut ~]$ ls ~/.vnc
-config  fomalhaut:1.log  fomalhaut:1.pid  passwd  xstartup
-```
-
-The files are:
-
-* `passwd`: your encrypted VNC password, created by `vncpasswd`
-* `config` and `xstartup`: VNC configuration files. We will edit `xstartup` in the next step.
-* `fomalhaut:1.log` and `fomalhaut:1.pid`: log files associated with a running VNC session.
-
-Because you ran `vncserver`, you have an active VNC session running. This will stay running even if you log out of your shell on fomalhaut. To see a list of running sessions, use `vncserver -list`.
+Because you ran `vncserver`, you have an active VNC session running. This will keep running even if you log out of your shell on fomalhaut. To see a list of your active VNC sessions, use `vncserver -list`.
 
 ```
 [sika@fomalhaut .vnc]$ vncserver -list
@@ -59,61 +52,72 @@ VNC sessions are identified by their display port number. In the example above, 
 Killing Xvnc process ID 28438
 ```
 
-Do that now to stop your running VNC session, and move on to the next step.
+Use that command now to stop your running VNC session.
 
-#### 3. Configuring VNC
+#### 3. Install a VNC viewer on your machine
 
-Edit the file `$HOME/.vnc/xstartup`. The automatically created version looks like this:
-
-```
-#!/bin/sh
-
-unset SESSION_MANAGER
-unset DBUS_SESSION_BUS_ADDRESS
-/etc/X11/xinit/xinitrc
-# Assume either Gnome or KDE will be started by default when installed
-# We want to kill the session automatically in this case when user logs out. In case you modify
-# /etc/X11/xinit/Xclients or ~/.Xclients yourself to achieve a different result, then you should
-# be responsible to modify below code to avoid that your session will be automatically killed
-if [ -e /usr/bin/gnome-session -o -e /usr/bin/startkde ]; then
-    vncserver -kill $DISPLAY
-fi
-```
-
-The `config` file does not need to be edited. It can be used to set default values for the command line options to `vncserver`, if needed.
+This is up to you. Some suggestions for different operating systems are given below.
 
 ## 2. Using VNC
 
 ### Starting the server on fomalhaut
 
-Example: `vncserver --geometry 1680x900 :106`
+A typical command to start a new VNC session looks like this
+```
+vncserver --geometry 1680x900 :106
+```
 
-`--geometry` sets the size of the vnc window on the client. The dimensions should be no larger than the those of your client's screen, and maybe a bit smaller (e.g. 1680x900 works OK for a 15" macbook).
+There are two options, which specify a screen size ('geometry') and a display port number.
 
-You can find the exact dimensions of your display with `xdpyinfo`:
+`--geometry` sets the size of the VNC window on the *client* (width x height in pixels). Whichever machine you connect from, the "desktop" you will see on the cluster will have these dimensions. The dimensions should be no larger than the those of your client's screen, maybe a bit smaller. This needs some trial and error when you first start using VNC. 1680x900 works OK for a 15" Macbook laptop.
+
+Tip: on a mac or linux machine, you can find the exact dimensions of your display with `xdpyinfo`:
 ```
 > xdpyinfo | grep dim
   dimensions:    1680x1028 pixels (445x272 millimeters)
 ```
 
-The VNC port number (`:106` in this example) will be used to identify your VNC session. For the rest of these instructions we refer to this as `$VNCPORT`. The actual network port number to communicate with VNC is this number + 5900, so 6006 in this example (see below). 
+The VNC display port number (`:106` in this example) will be used to identify your VNC session. For the rest of these instructions we refer to this as `$VNCDISPLAY`. 
 
-If your chosen port number is occupied by another program (e.g. someone else's VNC session), it will automatically choose the first empty port stating from `:1` (i.e. `:5901`).
+This is a display port number, not a network port. The network port number you use to communicate with VNC is `VNCPORT = $VNCDISPLAY + 5900`. In this example, `VNCPORT` is `106 + 5900 = 6006`.
+
+If the VNC display port number is already occupied by another program (most likely another VNC session owned by you or someone else), then VNC will automatically choose the first empty port stating from `:1` (i.e. `:5901`).
 
 ### Connecting to a VNC session
 
-First create a ssh-tunnel from your local machine to the port `TUNNELPORT = 5900 + $VNCPORT` on fomalhaut. In this example, `VNCPORT = 106`, so `TUNNELPORT = 6006`. You can write a shell script like the following that takes the vnc port as an input and opens the tunnel.
+First create a ssh-tunnel from your local machine to the network port `$VNCPORT` on fomalhaut. In the example above, `VNCPORT = 6006`. You can write a shell script like the following to do this automatically, which takes `$VNCDISPLAY` as an input.
 
 ```
 #!/bin/zsh
 (( vncport = $1 + 5900 ))
-echo Tunnel to VNC port $vncport "(:$1)" on fomalhaut
+echo Tunnelling to VNC port $vncport "(:$1)" on fomalhaut
 ssh -L $vncport":localhost:"$vncport fomalhaut
 ```
 
-Then, use a VNC viewer on your local machine to connect to `localhost:$TUNNELPORT`. 
+This is the same tunnel procedure used to connect to a jupyter notebook on the cluster. 
+
+Finally, you can use a VNC viewer on your local machine to connect to `localhost:$VNCPORT`. How exactly you do this will depend on your VNC viewer. If the connection is successful, you will be prompted for your VNC password. 
+
+After entering your password, a window will appear with a basic desktop and terminal window. This desktop is running on fomalhaut. You should be able to interact with the desktop using your mouse. You can right-click to open a menu from which you can create new terminals and start applications.
+
+If you run commands that create graphical windows, they should work as normal (for example, you can start `firefox` and browse the web from fomalhaut).
+
+### Fluxbox
+
+The default window manager ("desktop") you will see is called Fluxbox. This is a much simpler window manage than Gnome or KDE. This is important, because Gnome and KDE consume a lot of resources on fomalhaut. Most of those resources are spent on multimedia applications and fancy visual effects that you only need on your local machine, not on the cluster.
+
+* http://fluxbox.org/
+* https://wiki.debian.org/FluxBox
+
+The default Fluxbox is very basic, on purpose. It is highly customizable if you want to spend time making it look nicer or adding features.
+
+If you don't like fluxbox, you can install your own window manager in your homespace and use that instead. The commands VNC runs to start the window manager are in your `~/.vnc/xstartup` file.
 
 ## More VNC advice 
+
+### Log files
+
+Log files associated with a running VNC session are stored under `~/.vnc` on fomalhaut. They look like `fomalhaut:1.log`, where the number is the VNC display port.
 
 ### VNC Viewers For Linux
 
@@ -126,6 +130,11 @@ Use the built-in OSX app "Screen Sharing". The usual Linux clients can be instal
 ### VNC Viewers For Windows
 
 You are on your own. Try the TightVNC link above. Hopefully the information above is sufficient. If you have to do anything else, please add some comments here to help others.
+
+The files are:
+
+* `passwd`: your encrypted VNC password, created by `vncpasswd`
+* `config` and `xstartup`: VNC configuration files. We will edit `xstartup` in the next step.
 
 
 
