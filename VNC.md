@@ -127,15 +127,19 @@ Install a VNC viewer client on your local machine (for example, [TightVNC](https
 
 ### VNC Viewers For Mac
 
-The best solution is to use the built-in OSX app called "Screen Sharing". TigerVNC can be installed through Homebrew, but it will have problems with scaling on retina displays (e.g. the VNC desktop will only occupy 1/4 of the VNC window!).
+Download a recent pre-compiled binary (dmg file) for TigerVNC, for example version 1.10.1 from here : https://sourceforge.net/projects/tigervnc/files/stable/1.10.1/)
+
+TigerVNC installed via homebrew currently doesn't work well.
+
+You could also use the "Screen Sharing" app built in to macOS. However, this seems to have some issues as well.
 
 ### VNC Viewers For Windows
 
-You are on your own. Try the TightVNC link above. If you have to do anything complicated, please add some notes here to help others.
+[TigerVNC](https://sourceforge.net/projects/tigervnc/files/stable/1.10.1/) claims to work on Windows. If you can confirm this works, please let us know.
 
 ### Can I use GNOME as the window manager?
 
-Yes, in principle, but we prefer you don't. Note that GNOME and KDE need a more complicated set of commands in your `xstartup`.
+Yes, in principle, but we prefer you don't. Note that GNOME and KDE need a more complicated set of commands in your `xstartup` file.
 
 
 
