@@ -127,7 +127,7 @@ Install a VNC viewer client on your local machine (for example, [TightVNC](https
 
 ### VNC Viewers For Mac
 
-Download a recent pre-compiled binary (dmg file) for TigerVNC, for example version 1.10.1 from here : https://sourceforge.net/projects/tigervnc/files/stable/1.10.1/)
+Download a recent pre-compiled binary (dmg file) for TigerVNC, for example version 1.10.1 from here: https://sourceforge.net/projects/tigervnc/files/stable/1.10.1/
 
 TigerVNC installed via homebrew currently doesn't work well.
 
