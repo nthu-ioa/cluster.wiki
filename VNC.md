@@ -94,7 +94,7 @@ ssh -L $vncport":localhost:"$vncport fomalhaut
 
 This is the same tunnel procedure used to connect to a jupyter notebook on the cluster. 
 
-Finally, you can use a VNC viewer on your local machine to connect to `localhost:$VNCPORT`. How exactly will depend on your VNC viewer. You will be prompted for your VNC password. 
+Finally, you need to use a VNC viewer on your local machine to connect to `localhost:$VNCPORT`. How exactly will depend on your VNC viewer. You will be prompted for your VNC password. 
 
 After entering your password, a window will appear with a basic desktop and terminal. This desktop is running on fomalhaut. You should be able to interact with it using your mouse. You can right-click to open a menu from which you can create new terminals and start applications.
 
@@ -139,7 +139,15 @@ You could also use the "Screen Sharing" app built in to macOS. However, this see
 
 ### Can I use GNOME as the window manager?
 
-Yes, in principle, but we prefer you don't. Note that GNOME and KDE need a more complicated set of commands in your `xstartup` file.
+Yes, in principle, but we prefer you don't. GNOME takes a lot more resources than fluxbox, and starts a lot of things that you don't need to run on the cluster (email client, calendar, music player) Note that GNOME needs a more complicated set of commands in your `xstartup` file.
+
+### Can I use VNC with other machines in the cluster?
+
+Yes, you can run VNC servers on m01 and m02. After you have started the server on one of those machines, you can connect to it by changing the command to create the ssh tunnel as follows (for m01):
+```
+ssh -L $vncport":m01:"$vncport fomalhaut
+```
+You still point your VNC viewer at `localhost:$vncport`.
 
 
 
