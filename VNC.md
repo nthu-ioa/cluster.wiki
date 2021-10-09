@@ -139,7 +139,7 @@ You could also use the "Screen Sharing" app built in to macOS. However, this see
 
 ### Can I use GNOME as the window manager?
 
-Yes, in principle, but we prefer you don't. GNOME takes a lot more resources than fluxbox, and starts a lot of things that you don't need to run on the cluster (email client, calendar, music player) Note that GNOME needs a more complicated set of commands in your `xstartup` file.
+We prefer you don't, because GNOME takes a lot more resources than fluxbox, and starts a lot of things that you don't need to run on the cluster (email client, calendar, music player). However, it is possible. Note that GNOME needs a more complicated set of commands in your `xstartup` file.
 
 ### Can I use VNC with other machines in the cluster?
 
