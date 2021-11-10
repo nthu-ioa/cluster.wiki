@@ -11,6 +11,13 @@ Education of Taiwan, the Ministry of Science and Technology of Taiwan,
 and National Tsing Hua University.
 ```
 
+Where authors have used the cluster and other CICA funding, they can
+add
+
+```
+XX is supported by CICA through a grant from the Ministry of Education of Taiwan.
+```
+
 ## Code of Conduct [DRAFT]
 *Last updated: 1st June 2020*
 
