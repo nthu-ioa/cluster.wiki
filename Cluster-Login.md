@@ -1,4 +1,4 @@
-To connect to the cluster for the first time, see here[here](Cluster Login (First Time))
+To connect to the cluster for the first time, see here[here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login--(First-Time))
 
 Once your account is set up: `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
 
