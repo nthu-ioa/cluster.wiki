@@ -1,11 +1,32 @@
-`/cluster/home/username`: small amounts of valuable data, e.g. code.
+Users have access storage space under the following paths:
+* `/cluster/home` (for code and other important small files with light, infrequent I/O);
+* `/data` (for large files and heavy I/O, like job output and log files). 
 
-`/data/username`: large amounts of data, large files, output of compute jobs, log files.
+These directories are hosted on separate volumes:
+* `/cluster/home` is directly attached to our login node;
+* `/data` is provided by a separate storage server.
 
-:warning: Please avoid long-running/frequent writes and reads from the compute nodes to `/cluster/home/`! 
+#### :warning: Never write job output to `/cluster/home`
+
+Please avoid long-running/frequent writes and reads from the compute nodes to `/cluster/home/`! 
 
 Heavy IO traffic to `home` slows down the network and disk access for everyone because it is directly connected to our login node, `fomalhaut`. The `/data` disks have a dedicated server that can handle heavier IO loads without disrupting the rest of the network. Please send the output of your compute jobs, *including logs and other temporary files*, to `/data`.
 
+#### :warning: Backups
+
+**THERE ARE NO BACKUPS!**
+
+Make your own backups (i.e. not on the cluster) of any data you cannot afford to lose.
+
+*Eventually*, `/cluster/home` will have a secure automatic backup and enforced quota. There are no plans to provide automatic backups or enforce quota on `/data`.
+
+#### Scratch space
+
 Some of the compute nodes have fast local [[scratch drives|https://github.com/nthu-ioa/cluster/wiki/Slurm:-Scratch-Space]] for temporary storage that could help to speed up IO-intensive jobs. These are not visible on the network, only on the nodes.
 
-[[See here for more tips and best practice|https://github.com/nthu-ioa/cluster/wiki/User-Policy-and-Best-Practice#storage-and-io]], including what to do when you want to transfer more than 100GB between `/data` disks or into/out of our cluster.
+
+***
+
+See also:
+* [[Storage tips and best practice|https://github.com/nthu-ioa/cluster/wiki/User-Policy-and-Best-Practice#storage-and-io]]
+* (Large (>100GB) data transfers)[Large-File-Transfers] between discs and to/from the cluster
