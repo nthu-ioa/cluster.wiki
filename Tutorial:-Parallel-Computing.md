@@ -12,11 +12,11 @@ Inside the plastic, each CPU consists of many discrete sub-units etched onto the
 
 A core can do only one job (related set of instructions) at one time. Since our CPUs have 18 (`c01-04`) or 24 (`c05-c17`) cores each, they can do 18 or 24 things at the same time.
 
-Intel invented a technical trick called hyperthreading that turns one real-life, physical core into two `logical' cores. This is not a free lunch, because each logical core is slightly slower than the physical core would be on its own. We use hyperthreading on our cluster, so each of our CPUs has 48 (or 36) cores. You, the user, almost never need to care that these are logical rather than physical cores.
+A technical trick called hyperthreading can turn one real-life, physical core into two `logical' cores. This is not a free lunch, because each logical core is slightly slower than the real, physical core would be on its own. We use hyperthreading on our cluster, so each of our CPUs has 48 (or 36) logical cores. You, the user, almost never need to care that these are logical rather than physical cores.
 
-Each of our nodes has 2 CPUs, so the total number of (logical) cores per node is 2x48 = 96 (or 2x36 = 72). 
+Each of our nodes has 2 CPUs, so the total number of logical cores per node is 2x48 = 96 (or 2x36 = 72). 
 
-Hyperthreading should not be confused with the 'threads' and 'multithreading' described below. They are not the same. You need to understand threads, but you don't need to understand hyperthreading except to know that it is used on our cluster.
+The point of telling you about hyperthreading is that should not be confused with the 'threads' and 'multithreading' described below. They are not the same at all. You need to understand threads, but you don't need to understand hyperthreading except possibly to know that it is used on our cluster.
 
 #### Processes and threads
 
