@@ -14,7 +14,9 @@ Heavy IO traffic to `home` slows down the network and disk access for everyone b
 
 #### :warning: **THERE IS NO BACKUP!**
 
-Make your own backups (i.e. not on the cluster) of any data you cannot afford to lose. Although our storage is somewhat robust to the random failure of a few individual drives, it will not survive a catastrophe (e.g. a meltdown of one of our drive arrays or fire in the machine room).
+Make your own backups (i.e. not on the cluster) of any data you cannot afford to lose. 
+
+Although our storage is somewhat robust to the random failure of a few individual drives, it will not survive a catastrophe (e.g. a meltdown of one of our drive arrays or fire in the machine room).
 
 *Eventually*, `/cluster/home` will have a secure automatic backup and enforced quota. There are no plans to provide automatic backups or enforce quota on `/data`.
 
