@@ -2,6 +2,8 @@
 
 ### Storage space
 
+See [here](Storage).
+
 Users are allocated space under `/cluster/home` (for code and other important small files with light, infrequent I/O) and `/data` (for large files and heavy I/O). 
 
 These directories are hosted on separate volumes. `/cluster/home` is directly attached to our login node. `/data` is provided by a separate storage server.
