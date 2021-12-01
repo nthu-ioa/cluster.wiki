@@ -2,23 +2,11 @@
 
 ### Storage space
 
-See [here](Storage).
+:warning: This is important: **There is no backup of any data on the cluster. If you want a backup, you need to make it yourself!**
 
-Users are allocated space under `/cluster/home` (for code and other important small files with light, infrequent I/O) and `/data` (for large files and heavy I/O). 
-
-These directories are hosted on separate volumes. `/cluster/home` is directly attached to our login node. `/data` is provided by a separate storage server.
-
-Eventually, `/cluster/home` will have a secure automatic backup and enforced quota. Neither of these are in place yet.
-
-There are no plans to provide automatic backups or enforce quota on `/data`.
-
-:warning: **There is no backup of any data on the cluster. If you want a backup, you need to make it yourself!** :warning:
-
-### Large data transfers
-
-See [here](Large-File-Transfers).
-
-### IO best practice
+See also:
+* [Description of our storage](Storage).
+* [How to do transfer large amounts of data](Large-File-Transfers) between `/home` and `/data` and to/from the cluster.
 
 Please keep in mind that job IO happens over the network. The following will waste time, storage space and network bandwidth. Try not to do these things.
 
@@ -53,6 +41,5 @@ However, please avoid the following:
 * :stop_sign: Making symbolic links to *files*, especially files that you access with frequent heavy I/O through the symbolic link.
 
 * :stop_sign: Creating hidden *loops* of symbolic links, especially between `/home` and `/data`; for example linking `/home/me/myproject/data -> /data/me/myproject` and then `/data/me/myproject/scripts -> /home/me/myproject`. The worst loops, of course, *directly* connect symbolic links to each other (do not do that).
-
 
 **Suggestion**: rather than a symlink under `/home`, consider a shell alias to quickly `cd` to your data space, e.g. `alias cdd='cd /data/me'` and/or an environment variable such as `$DATA = /data/me`.
