@@ -6,4 +6,6 @@
 
 ## Things that will make working with the cluster easier 
 
-* [Set up SSH key access](https://github.com/nthu-ioa/cluster/wiki/SSH-Keys)
+* [Set up external SSH key access and internal (passwordless) SSH between nodes](https://github.com/nthu-ioa/cluster/wiki/SSH-Keys)
+* [Create a conda python environment]()
+* [Set up jupyter lab](https://github.com/nthu-ioa/cluster/wiki/Jupyter)
