@@ -23,6 +23,17 @@ Do all the above before starting to follow the instructions below.
 
 4. A recent change to jupyterlab has introduced an extra "one-off" step. This comes *after* you have followed the steps below. The first time you successfully connect your browser to a jupyterlab session, you will be asked to enter your **token** and set a password. The token can be found in the log file of your jupyter job (look for `token=` followed by a long number). Copy and paste that number into the box that jupyter presents, then choose a password. You will be asked for this jupyter password whenever you connect in future. The point of the password is to stop other clusters users connecting to your jupyter sessions! 
 
+5. Add Jupyter kernels for your own conda environments
+
+Jupyter doesn't automatically know about your different conda environments. If you have a conda environment called 'myenv' you let Jupyter know about it with the following two steps (in a terminal, substituting the actual name of your environment for `myenv`):
+```
+> source activate myenv`
+> python -m ipykernel install --user --name myenv --display-name "Python (myenv)"`
+```
+You only need to do this once for each environment. When you have done this, you will be able to select "Python (myenv)" from the kernels menu in your notebook. The code in the notebook will then execute using the version of python in that environment, and have access to the packages you have installed.
+
+When you have followed the steps above, you're ready to start using Jupyter over SLURM, as explained in the next section. 
+
 ## Running a Jupyter Lab Server using SLURM
 
 This is the best-practice way to use jupyter lab on the cluster. 
@@ -89,15 +100,4 @@ Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port
 
 If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
 
-⚠️ **The first time you connect, you will need to follow point 4 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** ⚠️ 
-
-## Jupyter kernels for your conda environments
-
-At the top right of a jupyter notebook there is a drop-down menu that lets you choose different *kernels*. You can think of a kernel as being the same thing as a conda environment.
-
-Jupyter doesn't automatically know about your conda environments, so you have to tell it about them if you want them to show up in this menu. If you have a conda environment called 'myenv' you can make it appear in the menu with the following two steps (in a terminal):
-
-1. `source activate myenv`
-2. `python -m ipykernel install --user --name myenv --display-name "Python (myenv)"`
-
-You only need to do this once. When you select "Python (myenv)" from the kernels menu in your notebook, the code in the notebook will execute in that conda environment (i.e. using the interpreter associated with that environment, and when you import a package, you will get the package from that environment).
+:warning: **The first time you connect, you will need to follow point 4 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
