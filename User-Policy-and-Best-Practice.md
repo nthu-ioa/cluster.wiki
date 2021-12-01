@@ -14,7 +14,7 @@ There are no plans to provide automatic backups or enforce quota on `/data`.
 
 ### Large data transfers
 
-See [Large File Transfers][Large-File-Transfers]
+See [here](Large-File-Transfers).
 
 ### IO best practice
 
