@@ -1,3 +1,4 @@
+This page is for new users of the cluster.
 
 ## Things you have to do
 
