@@ -14,6 +14,8 @@ There are no plans to provide automatic backups or enforce quota on `/data`.
 
 ### Large data transfers
 
+See [Large File Transfers][Large-File-Transfers]
+
 ### IO best practice
 
 Please keep in mind that job IO happens over the network. The following will waste time, storage space and network bandwidth. Try not to do these things.
