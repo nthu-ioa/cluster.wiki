@@ -29,4 +29,4 @@ Some of the compute nodes have fast local [[scratch drives|https://github.com/nt
 
 See also:
 * [[Storage tips and best practice|https://github.com/nthu-ioa/cluster/wiki/User-Policy-and-Best-Practice#storage-and-io]]
-* (Large (>100GB) data transfers)[Large-File-Transfers] between discs and to/from the cluster
+* [Large (>100GB) data transfers](Large-File-Transfers) between discs and to/from the cluster
