@@ -1,6 +1,6 @@
 ## Storage and I/O
 
-### Storage space
+### Writing and Reading
 
 :warning: This is important: **There is no backup of any data on the cluster. If you want a backup, you need to make it yourself!**
 
