@@ -2,7 +2,7 @@
 ## Things you have to do
 
 * [Log in for the first time and set your password](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login--(First-Time))
-* Read about [the code of conduct and how to acknowledge the cluster]()
+* Read about [the code of conduct and how to acknowledge the cluster](https://github.com/nthu-ioa/cluster/wiki/Acknowledgements-and-Code-of-Conduct)
 
 ## Things that will make working with the cluster easier 
 
