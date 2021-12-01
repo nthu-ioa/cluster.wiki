@@ -12,18 +12,15 @@ Please avoid long-running/frequent writes and reads from the compute nodes to `/
 
 Heavy IO traffic to `home` slows down the network and disk access for everyone because it is directly connected to our login node, `fomalhaut`. The `/data` disks have a dedicated server that can handle heavier IO loads without disrupting the rest of the network. Please send the output of your compute jobs, *including logs and other temporary files*, to `/data`.
 
-#### :warning: Backups
+#### :warning: **THERE IS NO BACKUP!**
 
-**THERE ARE NO BACKUPS!**
-
-Make your own backups (i.e. not on the cluster) of any data you cannot afford to lose.
+Make your own backups (i.e. not on the cluster) of any data you cannot afford to lose. Although our storage is somewhat robust to the random failure of a few individual drives, it will not survive a catastrophe (e.g. a meltdown of one of our drive arrays or fire in the machine room).
 
 *Eventually*, `/cluster/home` will have a secure automatic backup and enforced quota. There are no plans to provide automatic backups or enforce quota on `/data`.
 
 #### Scratch space
 
 Some of the compute nodes have fast local [[scratch drives|https://github.com/nthu-ioa/cluster/wiki/Slurm:-Scratch-Space]] for temporary storage that could help to speed up IO-intensive jobs. These are not visible on the network, only on the nodes.
-
 
 ***
 
