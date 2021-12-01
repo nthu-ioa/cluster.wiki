@@ -1,11 +1,13 @@
-This page is for new users of the cluster.
+This page collects links to instructions for new users.
 
-## Things you have to do
+## Steps to follow
+
+### Things you have to do
 
 * [Log in for the first time and set your password](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login--(First-Time))
 * Read about [the code of conduct and how to acknowledge the cluster](https://github.com/nthu-ioa/cluster/wiki/Acknowledgements-and-Code-of-Conduct)
 
-## Things that will make working with the cluster easier 
+### Things that will make working with the cluster easier 
 
 * [Set up external SSH key access and internal (passwordless) SSH between nodes](https://github.com/nthu-ioa/cluster/wiki/SSH-Keys)
 * [Create a conda python environment]()
