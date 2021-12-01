@@ -28,7 +28,7 @@ Instead:
 
 * :green_circle: Think carefully about IO in parallel/multithread jobs. Consider writing one file per process or having one process designated to handle IO.
 
-**Best practice**: for your own benefit and that of other users, please try to have your compute jobs write directly to (and read directly from) `/data` *only*. The `/home` system is mounted on our login node and is not designed to handle heavy I/O and the associated network traffic. Be aware of 'hidden' writes to (and reads from) `/home` in batch jobs (for example, error logs, core dumps, or temporary cache files). Please direct all such writes/reads to `/data` instead.
+**Best practice**: for your own benefit and that of other users, please try to have your compute jobs write directly to (and read directly from) `/data` *only*. The `/home` system is mounted on our login node and is not designed to handle heavy I/O and the associated network traffic. Be aware of 'hidden' writes to (and reads from) `/home` in batch jobs (for example, error logs, core dumps, or temporary cache files). Please direct all such writes/reads to `/data` (or local scratch discs) instead.
 
 ### Symbolic Links
 
