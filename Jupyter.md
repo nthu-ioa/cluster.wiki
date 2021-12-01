@@ -13,7 +13,7 @@ You will need to do the following before you can use jupyter on the cluster for 
 
 1. Install and activate your python conda environment: see [[Python]].
 
-2. Install Jupyterlab: `conda install -c conda-forge jupyterlab`
+2. Install Jupyterlab: `conda install -c conda-forge jupyter jupyterlab`
 
 You can install jupyterlab into any of your conda environments.
 
