@@ -18,8 +18,6 @@ Make your own backups (i.e. not on the cluster) of any data you cannot afford to
 
 Although our storage is somewhat robust to the random failure of a few individual drives, it will not survive a catastrophe (e.g. a meltdown of one of our drive arrays or fire in the machine room).
 
-*Eventually*, `/cluster/home` will have a secure automatic backup and enforced quota. There are no plans to provide automatic backups or enforce quota on `/data`.
-
 #### Scratch space
 
 Some of the compute nodes have fast local [[scratch drives|https://github.com/nthu-ioa/cluster/wiki/Slurm:-Scratch-Space]] for temporary storage that could help to speed up IO-intensive jobs. These are not visible on the network, only on the nodes.
