@@ -37,7 +37,7 @@ On cXX nodes: `skylake-avx512` <br>
 On mXX nodes: `skylake-avx512` 
 
 Likewise for `-mtune`: <br>
-`gcc -march=native -Q --help=target | grep -- '-tune=' |cut -f3`
+`gcc -march=native -Q --help=target | grep -- '-mtune=' |cut -f3`
 
 On login node: `skylake-avx512` <br>
 On gXX nodes: `skylake-avx512` <br>
