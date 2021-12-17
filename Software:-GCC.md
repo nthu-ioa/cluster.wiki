@@ -14,6 +14,8 @@ Power users may care about small differences, which correspond to the following 
 * `g` nodes: `l2-cache-size=25344, -mno-avx512vnni`
 * `m` nodes: `l2-cache-size=28160, -mavx512vnni`
 
+The `vnni` refers to Intel's vector neural network extensions for AVX 512.
+
 ## What do command line flags to gcc expand into?
 
 Use a combination of `-Q` and `--help={topic}`. See the manpage for values of `{topic}`
