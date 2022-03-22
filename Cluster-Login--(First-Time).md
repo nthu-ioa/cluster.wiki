@@ -33,6 +33,6 @@ _Please use a memorable password of at least 7 characters, including upper and l
 
 5. Enjoy coding!
 
-:warning: Our system is under constant attack from hacking bots trying to guess passwords. To protect against those attacks, your IP address will be banned if you fail to log on 5 times in a short period. If this happens, contact an administrator.
+:warning: To protect against brute-force password attacks, your IP address will be banned if you fail to log on 5 times in a short period. If this happens, contact an administrator.
 
 You can also log in using [[ssh keys|SSH Keys]].
