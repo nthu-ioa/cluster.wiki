@@ -4,7 +4,9 @@ Once your account is set up, connect to the cluster using: `ssh your_account_nam
 
 :warning: Our system is under constant attack from hacking bots trying to guess passwords. To protect against those attacks, your IP address will be banned if you fail to log on 5 times in a short period. If this happens, contact an administrator.
 
-You can also log in using [[ssh keys|SSH Keys]].
+### SSH keys
+
+Using SSH keys to log in (rather than just typing your password) makes your connection more secure.  We prefer everyone to use SSH keys if possible. See [[our guide to setting up ssh keys|SSH Keys]].
 
 ### SSH configuration
 
