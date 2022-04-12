@@ -6,7 +6,7 @@ Once your account is set up, connect to the cluster using: `ssh your_account_nam
 
 ### SSH keys
 
-Using SSH keys to log in (rather than just typing your password) makes your connection more secure.  We prefer everyone to use SSH keys if possible. See [[our guide to setting up ssh keys|SSH Keys]].
+Using SSH keys (rather than just typing your password) makes your connection more secure.  We prefer everyone to use SSH keys if possible. See [[our guide to setting up ssh keys|SSH Keys]].
 
 ### SSH configuration
 
