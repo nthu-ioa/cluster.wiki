@@ -35,4 +35,4 @@ _Please use a memorable password of at least 7 characters, including upper and l
 
 :warning: To protect against brute-force password attacks, your IP address will be banned if you fail to log on 5 times in a short period. If this happens, contact an administrator.
 
-You can also log in using [[ssh keys|SSH Keys]].
+You can follow [[this guide|Cluster-Login]] for more tips on logging in to the cluster quickly and securely. 
