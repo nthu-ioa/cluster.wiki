@@ -1,6 +1,6 @@
-To set up your account and connect to the cluster for the first time, see [this page](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login--(First-Time))
+To set up your account and connect to the cluster for the first time, see [this page](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login--(First-Time)).
 
-Once your account is set up: `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
+Once your account is set up, connect to the cluster using: `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
 
 :warning: Our system is under constant attack from hacking bots trying to guess passwords. To protect against those attacks, your IP address will be banned if you fail to log on 5 times in a short period. If this happens, contact an administrator.
 
