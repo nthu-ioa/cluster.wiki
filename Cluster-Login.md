@@ -10,7 +10,13 @@ Using SSH keys (rather than just typing your password) makes your connection mor
 
 ### SSH configuration
 
-You can customize ssh connections to individual hosts by adding entries in `~/.ssh/config` file. For example, to define a shortcut to connect to fomalhaut, define a Host called fomalhaut by adding the following lines:
+You can customize ssh connections to individual `ssh` hosts by adding entries in your `~/.ssh/config` file. The following are some useful things you can do with that.
+
+Note that `~/.ssh/config` must have restricted write permissions: `chmod 644 ~/.ssh/config`. If it has other permissions, nothing will work.
+
+#### Shortcut 
+
+Typing the full address of the cluster each time you want to connect is not necessary. You can define a shortcut to connect to fomalhaut by adding the following lines to `~/.ssh/config`:
 ```
 Host fomalhaut
 HostName fomalhaut.astr.nthu.edu.tw
@@ -18,17 +24,15 @@ User your_username_here
 ```
 After adding these lines, you can connect by typing `ssh fomalhaut`, which is much shorter than `ssh user@fomalhaut.astr.nthu.edu.tw`.
 
-Note that `~/.ssh/config` must have restricted write permissions: `chmod 644 ~/.ssh/config`.
+#### Timeouts
 
-### Timeouts
-
-If you experience frequent timeouts, define a Host in `~/.ssh/config` as above and add the following two lines:
+If you experience frequent timeouts, define a Host in `~/.ssh/config` as above and add the following two lines underneath `Host fomalhaut`:
 ```
 ServerAliveInterval 10
 ServerAliveCountMax 120
 ```
 
-If you prefer, you can extend the timeouts for *all* hosts in your `~/.ssh/config` by adding these lines to a generic host, as follows:
+If you prefer, you can extend the timeouts for *all* hosts in your `~/.ssh/config` by adding these lines to a generic host at the top of the file, as follows:
 ```
 Host *
 ServerAliveInterval 10
