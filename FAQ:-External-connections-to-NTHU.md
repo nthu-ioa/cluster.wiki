@@ -1,4 +1,4 @@
-# VPN with NTHU WLAN account
+### VPN with NTHU WLAN account
 
 Since `fomalhaut` is accessible from the internet, you can use it as a gateway to `ssh` into your IoA desktop machine from off-campus. This is fine in general. We would prefer you didn't use it for heavy traffic. Also it won't work when the cluster is offline.
 
