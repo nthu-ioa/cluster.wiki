@@ -4,6 +4,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
+* [**May 6th 2022**] Cluster offline for power supply work in Tsing Hua Lab
 * [**April 5th 2022**] `c05` temporarily unavailable.
 
 * See here for [[Old News]].
