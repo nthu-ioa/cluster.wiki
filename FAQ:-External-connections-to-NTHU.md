@@ -14,8 +14,8 @@ Short version:
 
 Once connected, you should be able to `ssh` to local machines as if you were on campus. 
 
-:warning: When you're connected to the VPN, **all** your network traffic is routed through the campus, and therefore is subject to the rules that apply on campus.
+:warning: When you're connected to the VPN, **all** your network traffic is routed through the campus, and has to obey the rules that apply on campus. Make sure to only use the VPN for work and study.
 
-Pulse Secure is the default software and the only one that works with the website above, but you can probably make any general VPN software work with a bit more effort.
+Pulse Secure is the default software and the only one that works with the webpage above, but you can probably make any general VPN software work with a bit more effort.
 
 
