@@ -1,3 +1,5 @@
+* [**May 6th 2022**] Cluster offline for power supply work in Tsing Hua Lab
+
 * [**October 16th 2021**] `c05` temporarily unavailable. 
 
 * [**September 14th 2021**] `c08` back in the queue.
