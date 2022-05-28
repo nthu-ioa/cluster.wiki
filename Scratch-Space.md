@@ -1,4 +1,4 @@
-Scratch space (on our cluster) means local solid state drives attached to individual nodes. CPU nodes `c05` to `c13` have 440GB of scratch each. The `m01` and `m02` nodes have 10TB of scratch each.
+Scratch space (on our cluster) means local solid state drives attached to individual nodes. CPU nodes `c01` to `c04` have 900GB of scratch each, `c05` to `c13` have 440GB of scratch each, `m01` and `m02` nodes have 10TB of scratch each.
 
 These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes. The scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
 
