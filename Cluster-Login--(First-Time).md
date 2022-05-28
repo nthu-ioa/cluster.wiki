@@ -27,7 +27,7 @@ You should see this screen:
     -------------------------------------------------
 ```
 3. Type your temporary password now
-4. (only the first time) Change your password by typing the command `passwd` and follow the instructions.
+4. (only the first time) Change your password by typing the command `yppasswd` and follow the instructions.
 
 _Please use a memorable password of at least 7 characters, including upper and lowercase letters and numbers (and symbols like !#$%^&* too, if you can). Avoid dictionary words and obvious number sequences like 12341234._
 
