@@ -34,7 +34,7 @@ If you use `/scratch` often, you might want to add code to your slurm job script
 
 ## CPU Node Scratch
 
-Each of the nodes `c05` to `c13` has 440GB of local storage. This is provided by one SSD drive in each node (Seagate Nytro 1351).
+Each of the nodes `c01` to `c04` has 900GB of local storage. Nodes `c05` to `c13` have 440GB of local storage. This is provided by one SSD drive in each node (Seagate IronWolf Pro in `c01`-`c04`, Seagate Nytro 1351 in `c05`-`c13`; the Nytro disks are faster but have lower capacity).
 
 Tasks running on a given node will only have access to `/scratch` on the same node. 
 
