@@ -4,6 +4,8 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
+* [**May 28th 2022**] Upgrades: new GPU node g04, Lustre filesystem, scratch space on c01-c04.
+
 * See here for [[Old News]].
 
 ## Getting started and important information
