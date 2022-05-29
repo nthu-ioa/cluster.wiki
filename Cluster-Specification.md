@@ -18,7 +18,7 @@
     * 256 GB of RAM per node (2.3 GB per logical core)
     * Total 624 physical cores, 3.3TB RAM
     * Nodes c05-c13 each have 440GB SSD [scratch space](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space) per node
-  * Over all cpu nodes*, 1536 logical cores with ~2GB/core.
+  * *Over all cpu nodes*, 1536 logical cores with ~2GB/core.
 * GPU nodes: 
   * `g01`, `g02` (2 GTX-2080-ti GPUs, 128GB RAM)
   * `g03` (4 GTX-2080-ti GPUs, 384 GB RAM)
