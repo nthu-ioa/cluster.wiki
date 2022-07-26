@@ -21,9 +21,9 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Contacts
 
-**For technical problems or questions about the cluster (including requests for new users and new software) please email `cica-admin@phys.nthu.edu.tw`**
+**To report technical problems or ask questions about the cluster (including requests for new users and new software) please email `cica-admin@phys.nthu.edu.tw`**
 
-The following people serve as cluster administrators on behalf of the IoA faculty. Please get in touch with any of them if you want to discuss issues related to the cluster. For day-to-day technical problems please use the `cica_admin` address above.
+The following people serve as cluster administrators on behalf of the IoA faculty. Please get in touch with any of them if you want to discuss issues related to the cluster. For day-to-day technical problems please use the `cica_admin` address above, which is read by all the administrators.
  * Kuo-Chuan Pan
  * Andrew Cooper
  * Hsiang-Yi Karen Yang
