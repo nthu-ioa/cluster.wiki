@@ -1,4 +1,4 @@
-##### Error when submitting jobs: "Invalid account or account/partition combination specified". 
+#### Error when submitting jobs: "Invalid account or account/partition combination specified". 
 
 * Check that you are not using any "--account" option in your job script or srun line.
 * Check that the partition you are asking for actually exists (use `sinfo` to see a list of valid partitions.
