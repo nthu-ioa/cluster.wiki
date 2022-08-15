@@ -36,8 +36,8 @@ Please add the following to *any* papers for which any author has made use of th
 This work used high-performance computing facilities operated by the
 Center for Informatics and Computation in Astronomy (CICA) at National
 Tsing Hua University. This equipment was funded by the Ministry of
-Education of Taiwan, the Ministry of Science and Technology of Taiwan,
-and National Tsing Hua University.
+Education of Taiwan, the National Science and Technology Council of 
+Taiwan, and National Tsing Hua University.
 ```
 
 ## Further information 
