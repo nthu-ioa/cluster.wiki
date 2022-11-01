@@ -36,4 +36,4 @@
 
 ## Operating System
 
-Centos 7.3
+Centos 7.6
