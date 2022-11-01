@@ -1,3 +1,9 @@
+## Summary
+
+The CICA cluster is a memory-intensive system optimized for mid-scale research computing, data analysis and the development of astronomical HPC codes in preparation for production runs on larger supercomputers. It comprises 1536 logical cores over 17 parallel computing nodes with 2GB RAM/core, a further 160 logical cores in 2 dedicated shared-memory nodes with 2.3TB RAM, and a further 312 cores in 4 specialized nodes with access to 16 GPUs and 0.9TB of RAM. All nodes are connected with a 100Gb/s Infiniband interconnect and have access to 1.3PB of storage, include a 0.8PB Lustre parallel filesystem.
+
+In December 2022, the cluster will be upgraded with an extra 480 logical cores, a third shared-memory node with 2TB of RAM, and 0.2TB of additional Lustre storage.
+
 ## Nodes
 
 * Head node: 2 Intel Xeon Silver 4110, 16 cores, 200G RAM.
