@@ -14,7 +14,7 @@ In December 2022, the cluster will be upgraded with an extra 480 logical cores, 
   * `m03` (2015 GB RAM)
     * 2 Xeon Gold 6354 3.0GHz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
 * Compute nodes: 
-  * 17 nodes in total, 2 groups.
+  * 22 nodes in total, 3 groups.
   * `c01` to `c04` 
     * 2 Xeon Gold 6140 2.3GHz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
     * 196 GB of RAM per node (2.5 GB per logical core)
@@ -31,11 +31,13 @@ In December 2022, the cluster will be upgraded with an extra 480 logical cores, 
     * Total 240 physical cores, 1.3TB RAM
   * *Over all cpu nodes*, 2016 logical cores with ~2GB/core (5.3TB total).
 * GPU nodes: 
-  * `g01`, `g02` (2 GTX-2080-ti GPUs, 128GB RAM)
-  * `g03` (4 GTX-2080-ti GPUs, 384 GB RAM)
-  * `g04` (8 GTX-3080 GPUs, 256 GB RAM)
-  * `g01`-`g03`: 2 Xeon Gold 6140 2.3GHz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
-  * `g04`: 2 Xeon Gold 6248R 3.0GHz CPUs with hyperthreading: 96 logical cores (2x24 physical cores) per node
+  * `g01`-`g03`
+     *  2 Xeon Gold 6140 2.3GHz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
+     * `g01`, `g02`: 2 GTX-2080-ti GPUs, 128GB RAM per node
+     * `g03`: 4 GTX-2080-ti GPUs, 384 GB RAM
+  * `g04`
+    * 2 Xeon Gold 6248R 3.0GHz CPUs with hyperthreading: 96 logical cores (2x24 physical cores) per node
+    * 8 GTX-3080 GPUs, 256 GB RAM
   * Total 156 physical cores, 896GB RAM
 * Storage: 
   * `/cluster` (including home): 96TB RAID6 (6Gb/s Seagate IronWolf)
