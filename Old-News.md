@@ -1,3 +1,5 @@
+* [**May 28th 2022**] Upgrades: new GPU node g04, Lustre filesystem, scratch space on c01-c04.
+
 * [**April 5th 2022**] `c05` temporarily unavailable.
 
 * [**May 6th 2022**] Cluster offline for power supply work in Tsing Hua Lab
