@@ -8,12 +8,11 @@ In December 2022, the cluster will be upgraded with an extra 480 logical cores, 
 
 * Head node: 2 Intel Xeon Silver 4110, 16 cores, 200G RAM.
 * Memory Nodes: 
-  * `m01` (1024 GB RAM)
-  * `m02` (1280 GB RAM)
-  * 2 Xeon Gold 6248 2.5GHz CPUs with hyperthreading: 80 logical cores (2x20 physical cores) per node
-  * 10TB of SSD [scratch space](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space) per node
+  * `m01` (1024 GB RAM), `m02` (1280 GB RAM)
+    * 2 Xeon Gold 6248 2.5GHz CPUs with hyperthreading: 80 logical cores (2x20 physical cores) per node
+    * 10TB of SSD [scratch space](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space) per node
   * `m03` (2015 GB RAM)
-  * 2 Xeon Gold 6354 3.0GHz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
+    * 2 Xeon Gold 6354 3.0GHz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
 * Compute nodes: 
   * 17 nodes in total, 2 groups.
   * `c01` to `c04` 
