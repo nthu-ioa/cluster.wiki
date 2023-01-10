@@ -17,7 +17,7 @@ You will need to do the following before you can use jupyter on the cluster for 
 
 You can install jupyterlab into any of your conda environments.
 
-3. If you have never logged on to the `m01` node before: from fomalhaut, `ssh m01` and answer 'yes' to the question about trusting the host. If you are asked for a password, this will be your original login password: the one you chose after you were first given access to the cluster (you may have set up a private ssh key to connect to fomalhaut, with its own passphrase -- that passphrase is *not* what is being asked for here). 
+3. If you have never logged on to the `m01` node before: from fomalhaut, `ssh m01` and answer 'yes' to the question about trusting the host. If you are asked for a password, this will be your original login password: the one you chose after you were first given access to the cluster (you may have set up a private ssh key to connect to fomalhaut, with its own passphrase -- that passphrase is *not* what is being asked for here). [ 🦖 This step may no longer be necessary! ]
 
 Do all the above before starting to follow the instructions below.
 
