@@ -6,7 +6,7 @@ In December 2022, the cluster will be upgraded with an extra 480 logical cores, 
 
 ## Nodes
 
-* Head node: 2 Intel Xeon Silver 4110, 16 cores, 200G RAM.
+* Head node `fomalhaut`: 2 Intel Xeon Silver 4110, 16 cores, 200G RAM.
 * Memory Nodes: 
   * `m01` (1024 GB RAM), `m02` (1280 GB RAM)
     * 2 Xeon Gold 6248 2.5GHz CPUs with hyperthreading: 80 logical cores (2x20 physical cores) per node
