@@ -48,3 +48,7 @@ The CICA cluster is a memory-intensive system optimized for mid-scale research c
 ## Operating System
 
 Centos 7.6
+
+## Batch System
+
+Slurm 20.11.9
