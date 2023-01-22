@@ -13,17 +13,15 @@ You will need to do the following before you can use jupyter on the cluster for 
 
 1. Install and activate your python conda environment: see [[Python]].
 
-2. Install Jupyterlab: `conda install -c conda-forge jupyter jupyterlab`
+2. Install Jupyterlab in the environment you activated: `conda install -c conda-forge jupyter jupyterlab`
 
 You can install jupyterlab into any of your conda environments.
 
-3. If you have never logged on to the `m01` node before: from fomalhaut, `ssh m01` and answer 'yes' to the question about trusting the host. If you are asked for a password, this will be your original login password: the one you chose after you were first given access to the cluster (you may have set up a private ssh key to connect to fomalhaut, with its own passphrase -- that passphrase is *not* what is being asked for here). [ 🦖 This step may no longer be necessary! ]
-
 Do all the above before starting to follow the instructions below.
 
-4. A recent change to jupyterlab has introduced an extra "one-off" step. This comes *after* you have followed the steps below. The first time you successfully connect your browser to a jupyterlab session, you will be asked to enter your **token** and set a password. The token can be found in the log file of your jupyter job (look for `token=` followed by a long number). Copy and paste that number into the box that jupyter presents, then choose a password. You will be asked for this jupyter password whenever you connect in future. The point of the password is to stop other clusters users connecting to your jupyter sessions! 
+3. A recent change to jupyterlab has introduced an extra "one-off" step. This comes *after* you have followed the steps below. The first time you successfully connect your browser to a jupyterlab session, you will be asked to enter your **token** and set a password. The token can be found in the log file of your jupyter job (look for `token=` followed by a long number). Copy and paste that number into the box that jupyter presents, then choose a password. You will be asked for this jupyter password whenever you connect in future. The point of the password is to stop other clusters users connecting to your jupyter sessions! 
 
-5. Add Jupyter kernels for your own conda environments
+4. Add Jupyter kernels for your own conda environments
 
 Jupyter doesn't automatically know about your different conda environments. If you have a conda environment called 'myenv' you let Jupyter know about it with the following two steps (in a terminal, substituting the actual name of your environment for `myenv`):
 ```
@@ -100,4 +98,16 @@ Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port
 
 If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
 
-:warning: **The first time you connect, you will need to follow point 4 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
+:warning: **The first time you connect, you will need to follow point 3 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
+
+### Troubleshooting
+
+#### Slurm job runs OK, but can't connect from remote machine
+
+##### `channel 3: open failed: connect failed: Connection refused`
+
+There are many possible reasons for this. One possibility is that the memory node you are using is not in the list of 'trusted hosts' for `ssh` connections from your account **on fomalhaut**.
+
+**Solution**: From fomalhaut, connect to the node your job is running on directly from the command line (e.g. `ssh m01`) and answer 'yes' to the question about trusting the host. If you are asked for a password, this will be your original login password: the one you chose after you were first given access to the cluster (you may have set up a private ssh key to connect to fomalhaut, with its own passphrase -- that passphrase is *not* what is being asked for here). 
+
+This step should not be necessary, so if it fixes your problem please let us know.
