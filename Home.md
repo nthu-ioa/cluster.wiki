@@ -4,11 +4,6 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-* **2023-01-18**: _**Cluster offline for the whole day, see email.**_ :warning:
-
-* **2023-01-03**: c07 out of service (memory fault, waiting for repair)
-* **2023-01-03**: 5 new CPU nodes and 1 new memory node available (see email)
-* **2022-12-23**: Temporary change in RAM on m01 (now 1.5TB), m02 (now 768GB)
 * **2022-08-17**: performance on c17 may be slightly reduced for intensive jobs.
 
 * See here for [[Old News]].
