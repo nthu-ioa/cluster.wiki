@@ -40,17 +40,3 @@ Tsing Hua University. This equipment was funded by the Ministry of
 Education of Taiwan, the National Science and Technology Council of 
 Taiwan, and National Tsing Hua University.
 ```
-
-## Further information 
-
-These links go to the previous wiki...
-
-* [Tutorial lectures](https://github.com/kuochuanpan/fomalhaut/wiki/Tutorial-Lectures)
-* [Use Oh-my-zsh shell](https://github.com/kuochuanpan/fomalhaut/wiki/Use-Oh-my-zsh-shell)
-* [VIM as your IDE](https://github.com/kuochuanpan/fomalhaut/wiki/Improve-your-VIM)
-* [Run FLASH jobs](https://github.com/kuochuanpan/fomalhaut/wiki/Run-FLASH)
-* Run gamer2 (w/wo GPUs)
-* [Run MESA](https://github.com/kuochuanpan/fomalhaut/wiki/Run-MESA-simulation)
-* [yt tutorial](https://github.com/kuochuanpan/yt-tutorial)
-* [Transfer data from/to fomalhaut](https://github.com/kuochuanpan/fomalhaut/wiki/Data-transfer)
-* [Make simulation movies](https://github.com/kuochuanpan/fomalhaut/wiki/Make-movie-from-frames)
