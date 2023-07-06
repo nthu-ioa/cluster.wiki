@@ -20,7 +20,7 @@ Host cica
   User <name>
 
 Host cica_jobs
-  ProxyCommand ssh cica "nc \$(squeue --me --name=vscode --states=R -h -O NodeList,    Comment)"
+  ProxyCommand ssh cica "nc \$(squeue --me --name=vscode --states=R -h -O NodeList,Comment)"
   StrictHostKeyChecking no
   User <name>
 
