@@ -4,7 +4,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-* **2022-08-17**: performance on c17 may be slightly reduced for intensive jobs.
+* **2023-08-10**: new node c23 available.
 
 * See here for [[Old News]].
 
