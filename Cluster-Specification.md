@@ -32,7 +32,7 @@ The CICA cluster is a memory-intensive system optimized for mid-scale research c
   * `g01`-`g03`
      *  2 Xeon Gold 6140 2.3GHz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
      * `g01`, `g02`: 2 GTX-2080-ti GPUs, 128GB RAM per node
-     * `g03`: 4 GTX-2080-ti GPUs, 384 GB RAM
+     * `g03`: 3 GTX-2080-ti GPUs, 384 GB RAM
   * `g04`
     * 2 Xeon Gold 6248R 3.0GHz CPUs with hyperthreading: 96 logical cores (2x24 physical cores) per node
     * 8 GTX-3080 GPUs, 256 GB RAM
