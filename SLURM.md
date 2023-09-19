@@ -136,6 +136,7 @@ For a single-node python job:
 #SBATCH --time=1:00:00 # 1 hour
 #SBATCH --mem=32G # This much memory
 #SBATCH --partition=cpu # CPU queue
+#SBATCH --job-name=my_slurm_job
 
 # Set up modules
 module purge
