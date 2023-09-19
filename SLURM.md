@@ -92,7 +92,7 @@ Specify a partition and request a specific amount of RAM:
 
 If you are curious about why `srun` is used for interactive jobs and what is the difference between `srun` and `sbatch`, see this [this StackOverflow post](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters).
 
-**_We prefer uses only use interactive sessions for *really* interactive work, and we strongly discourage starting long-running jobs in interactive terminals._** 
+**_We prefer you only use interactive sessions for *really* interactive work, and we strongly discourage starting long-running jobs in interactive terminals._** 
 
 ### Queues
 
