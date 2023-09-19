@@ -43,7 +43,7 @@ Remember that our system might not be configured in the same way as those in the
 
 * Write a script to start your program and specify the resources you need: [examples below](#job_scripts)
 * `sbatch my_slurm_script` to submit the job
-* Check job is running and see its JOBID with `squeue -u ${your_username}`
+* Check job is running and see its JOBID with `squeue -u ${USER}`
 * STDOUT output is in `slurm-${JOBID}.out`
 
 ---
