@@ -36,7 +36,7 @@ Remember that our system might not be configured in the same way as those in the
 
 #### Interactive job
 
-* `srun --nodes=1 --ntasks-per-node=1 --cpus-per-task=8 --time=1:00:00 --pty bash`
+* `srun --nodes=1 --ntasks-per-node=1 --cpus-per-task=1 --time=1:00:00 --mem=32G --pty bash`
 * More examples [below](#interactive_jobs)
 
 #### Batch script
