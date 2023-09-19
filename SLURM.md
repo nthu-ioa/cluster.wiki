@@ -29,6 +29,24 @@ There is lots of useful information about Slurm on the web. If you find helpful 
 
 Remember that our system might not be configured in the same way as those in the pages above. Our current Slurm version is 19.05.4. In particular, if your job uses MPI, you should use `mpirun` rather than `srun` in your job script (i.e. our cluster does not yet have the capability described [here](https://www.open-mpi.org/faq/?category=slurm)).
 
+---
+
+### Quick start
+
+#### Interactive job
+
+* `srun --nodes=1 --ntasks-per-node=1 --cpus-per-task=8 --time=1:00:00 --pty bash`
+* More examples (below)[interactive_jobs]
+
+#### Batch script
+
+* Write a script to start your program and specify the resources you need: [examples below](job_scripts)
+* `sbatch my_slurm_script` to submit the job
+* Check job is running and see its JOBID with `squeue -u ${your_username}`
+* STDOUT output is in `slurm-${JOBID}.out`
+
+---
+
 ### Basic commands
 
 See also the Slurm manual: https://slurm.schedmd.com/quickstart.html
@@ -51,7 +69,7 @@ See `sbatch --help` or `srun --help` for the options to request different resour
 
 To kill a running job or cancel a job waiting in the queue, using its job ID: `scancel 12345`
 
-### Interactive jobs
+<h3 id="interactive_jobs">Interactive jobs</h3>
 
 The important things are: use a single node, get a terminal with `--pty`, start a shell (bash in these examples).
 
@@ -107,17 +125,25 @@ To write STDERR to a separate file, add:
 
 `sbatch` sets lots of useful environment variables that allow your jobs to learn about the Slurm environment they're running in: https://slurm.schedmd.com/sbatch.html#lbAK
 
-### Example job scripts
+<h3 id="job_scripts">Example job scripts</h3>
+
+For a single-node python job:
 
 ```bash
 #!/bin/bash
-#SBATCH --ntasks=8 
-#SBATCH --time=01:00:00
-#SBATCH --mem=32G
+#SBATCH --ntasks=1 # 1 node
+#SBATCH --time=1:00:00 # 1 hour
+#SBATCH --mem=32G # This much memory
+#SBATCH --partition=cpu # CPU queue
 
+# Set up modules
 module purge
 module load python
 
+# Pick a conda environment
+source activate my_conda_environment
+
+# Run
 srun python do_something.py
 ```
 
