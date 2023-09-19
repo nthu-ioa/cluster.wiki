@@ -154,11 +154,11 @@ You are encouraged to write your job scripts in bash if possible (currently you 
 
 ### Information about jobs
 
-While the job is running, use squeue for an overview.
+While the job is running, use `squeue` for an overview, `squeue -u` to show only your jobs.
 
-Use sstat for details on resource usage:
+Use `sstat` for details on resource usage (the number on the end should be your job id):
 ```
-sstat -o JobID,MaxRSS,AveRSS,MaxPages,AvePages,AveCPU,MaxDiskRead,MaxDiskWrite 173
+sstat -a -o JobID,MaxRSS,AveRSS,MaxPages,AvePages,AveCPU,MaxDiskRead,MaxDiskWrite JOBID
 ```
 After the job has run, use `sacct`. This will only be available for ~5 minutes after the job has completed.
 
