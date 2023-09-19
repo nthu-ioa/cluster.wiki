@@ -3,7 +3,6 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 #### Basic information (on this page)
 
 * [[Quick Start | https://github.com/nthu-ioa/cluster/wiki/SLURM#quick-start]]
-
 * [[Basic commands | https://github.com/nthu-ioa/cluster/wiki/SLURM#basic-commands]]
 * [[Interactive jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#interactive-jobs]]
 * [[What queues are available? | https://github.com/nthu-ioa/cluster/wiki/SLURM#queues]]
