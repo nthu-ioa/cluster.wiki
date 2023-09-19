@@ -37,11 +37,11 @@ Remember that our system might not be configured in the same way as those in the
 #### Interactive job
 
 * `srun --nodes=1 --ntasks-per-node=1 --cpus-per-task=8 --time=1:00:00 --pty bash`
-* More examples (below)[interactive_jobs]
+* More examples (below)[#interactive_jobs]
 
 #### Batch script
 
-* Write a script to start your program and specify the resources you need: [examples below](job_scripts)
+* Write a script to start your program and specify the resources you need: [examples below](#job_scripts)
 * `sbatch my_slurm_script` to submit the job
 * Check job is running and see its JOBID with `squeue -u ${your_username}`
 * STDOUT output is in `slurm-${JOBID}.out`
