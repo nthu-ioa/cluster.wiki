@@ -63,4 +63,4 @@ A. Currently `conda activate` doesn't work in non-interactive sessions like shel
 
 #### Q. I want to conda-install packages that rely on MPI or CUDA (e.g. tensorflow, pytorch). Will they be optimised for the hardware on the cluster? 
 
-A. Maybe, but you need to be aware of some issues. [See the conda-forge page here](https://conda-forge.org/docs/user/tipsandtricks.html#using-multiple-channels]).
+A. Maybe, but you need to be aware of some issues. See the conda-forge page [here for MPI](https://conda-forge.org/docs/user/tipsandtricks.html#using-external-message-passing-interface-mpi-libraries]) and [here for CUDA](https://conda-forge.org/docs/user/tipsandtricks.html#installing-cuda-enabled-packages-like-tensorflow-and-pytorch).
