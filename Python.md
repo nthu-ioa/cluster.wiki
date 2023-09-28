@@ -60,3 +60,7 @@ You can create as many environments with different configurations as you like. F
 #### Q. Conda keeps telling me to use `conda activate` rather than `source activate`. Why?
 
 A. Currently `conda activate` doesn't work in non-interactive sessions like shell scripts. See also [here](https://github.com/nthu-ioa/cluster/wiki/Slurm:-Conda-and-Jupyter#whats-the-difference-between-source-activate-and-conda-activate). We recommend sticking with source activate unless you have a good reason to change.
+
+#### Q. I want to conda-install packages that rely on MPI or CUDA (e.g. tensorflow, pytorch). Will they be optimised for the hardware on the cluster? 
+
+[See here](https://conda-forge.org/docs/user/tipsandtricks.html#using-multiple-channels])
