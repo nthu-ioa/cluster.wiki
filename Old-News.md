@@ -1,4 +1,8 @@
 
+* **2023-09-04**: The configuration of GPUs and RAM on the GPU nodes has changed. See the specification page. If you notice any unexpected behaviour of GPU codes on g03 in particular, please report this to cica_admin.
+
+* **2023-08-10**: new node c23 available.
+
 * **2023-01-18**: _**Cluster offline for the whole day, see email.**_ :warning:
 
 * **2023-01-03**: c07 out of service (memory fault, waiting for repair)
