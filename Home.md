@@ -4,9 +4,9 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-* **2023-09-04**: The configuration of GPUs and RAM on the GPU nodes has changed. See the specification page. If you notice any unexpected behaviour of GPU codes on g03 in particular, please report this to cica_admin.
+* 2023-10-04: m03 will be offline for upgrades after 4pm on Friday October 6th
 
-* **2023-08-10**: new node c23 available.
+* 2023-10-04: Several nodes have intermittent issues (c20, c22); under investigation.
 
 * See here for [[Old News]].
 
