@@ -8,7 +8,7 @@ The CICA cluster is a memory-intensive system optimized for mid-scale research c
 * Memory Nodes: 
   * `m01` (1536 GB RAM), `m02` (1536 GB RAM)
     * 2 Xeon Gold 6248 2.5GHz CPUs with hyperthreading: 80 logical cores (2x20 physical cores) per node
-    * 10TB of SSD [scratch space](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space) per node
+    * 10TB of (high-performance) SSD [scratch space](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space) per node
   * `m03` (2015 GB RAM)
     * 2 Xeon Gold 6354 3.0GHz CPUs with hyperthreading: 72 logical cores (2x18 physical cores) per node
     * 40TB of SSD [scratch space](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space)
