@@ -4,7 +4,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-* 2023-10-04: m03 will be offline for upgrades after 4pm on Friday October 6th
+* 2023-10-06: m03 now has 40TB of local SSD scratch.
 
 * See here for [[Old News]].
 
