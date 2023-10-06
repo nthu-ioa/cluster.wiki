@@ -6,8 +6,6 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 * 2023-10-04: m03 will be offline for upgrades after 4pm on Friday October 6th
 
-* 2023-10-04: Several nodes have intermittent issues (c20, c22); under investigation.
-
 * See here for [[Old News]].
 
 ## Getting started and important information
