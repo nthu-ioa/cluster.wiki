@@ -88,22 +88,38 @@ Some options can be shortened, e.g. `-N1` instead of `--nodes=1` (see `srun --he
 
 Specify a partition and request a specific amount of RAM:
 
-`srun -N1 --ntasks-per-node=1 --time=1:00:00 --mem=32GB -p mem --pty zsh`
+`srun -N1 --ntasks-per-node=1 --time=1:00:00 --mem=32GB -p mem --pty bash`
+
+For the `-p` (long version: `--partition`) option, please see "queues" below.
 
 If you are curious about why `srun` is used for interactive jobs and what is the difference between `srun` and `sbatch`, see this [this StackOverflow post](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters).
 
 **_We prefer you only use interactive sessions for *really* interactive work, and we strongly discourage starting long-running jobs in interactive terminals._** 
 
-### Queues
+### Queues (partitions)
 
 The following Slurm partitions are available:
 
 * **cpu**: General-purpose queue, including all the CPU nodes (`c01` to `c13`). Use this for general MPI and OpenMP jobs, and serial jobs. Most users can use this queue without worrying about the difference  Users who need to maximize performance for vert intensive jobs should consider specializing their jobs to one of the two different types of CPU nodes. All nodes have roughly 2GB of RAM per logical core.
 * **c6140**, **c6240**: subsets of the cpu queue containing only one of the two CPU types. For maximum performance, compile for only one of these types and use the appropriate queue.
 * **mem**: Jobs using this queue should try to make use of the larger memory available on the constituent nodes (`m01`, `m02`). Jupyter notebook jobs should use `m01`.
-* **gpu**: 3 nodes (`g01` to `g03`) equivalent to the Xeon 6140 CPU nodes, but with 2-4 GPU cards available per node (see cluster specification).
+* **gpu**: 3 nodes (`g01` to `g03`) equivalent to the Xeon 6140 CPU nodes, but with 2-4 GPU cards available per node (see cluster specification). See also below.
 
 Notes: **all** nodes use hyper-threading, so the minimum number of logical cores allocated will be 2. All nodes pin jobs to cores.
+
+### GPUs
+
+When using the GPU nodes, the `--gpus-per-node` option can be used to request use of the GPUs. For example, for an interactive job, to request 2 GPUs of any type:
+
+`srun -N1 --ntasks-per-node=1 --time=1:00:00 --mem=32GB -p gpu --gres=gpu:2 --pty bash`
+
+To restrict to a specific type of GPU, either restrict to a particular node based on the specification (e.g. `--nodelist=g02`) or add to the`--gres` option as follows:
+
+* `--gres=gpu:rtx_a4000:1` for one RTX A4000 on g03 (change the final 1 if you want more...);
+* `--gres=gpu:rtx_2080_ti:1` for the GPUs on g01/g02;
+* `--gres=gpu:rtx_3080:1` for the GPUs on g04.
+
+`--gpus_per_task=2` is equivalent to `--gres=gpu:2`.
 
 ### Logs
 
