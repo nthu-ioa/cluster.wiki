@@ -6,6 +6,7 @@ The batch queue system on our cluster is called Slurm. This manages the resource
 * [[Basic commands | https://github.com/nthu-ioa/cluster/wiki/SLURM#basic-commands]]
 * [[Interactive jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#interactive-jobs]]
 * [[What queues are available? | https://github.com/nthu-ioa/cluster/wiki/SLURM#queues]]
+* [[GPUs | https://github.com/nthu-ioa/cluster/wiki/SLURM#GPUs]]
 * [[Logs | https://github.com/nthu-ioa/cluster/wiki/SLURM#logs]]
 * [[Getting information about jobs | https://github.com/nthu-ioa/cluster/wiki/SLURM#information-about-jobs]]
 * [[Environment variables | https://github.com/nthu-ioa/cluster/wiki/SLURM#environment-variables]]
