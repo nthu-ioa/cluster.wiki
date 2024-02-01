@@ -1,3 +1,5 @@
+* 2023-10-06: m03 now has 40TB of local SSD scratch.
+
 * 2023-10-04: Several nodes have intermittent issues (c20, c22); under investigation.
 
 * **2023-09-04**: The configuration of GPUs and RAM on the GPU nodes has changed. See the specification page. If you notice any unexpected behaviour of GPU codes on g03 in particular, please report this to cica_admin.
