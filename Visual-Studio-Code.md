@@ -39,7 +39,7 @@ Host cica_jobs
 #SBATCH --time=4:00:00
 
 export OMP_NUM_THREADS=4
-export XDG_RUNTIME_DIR="/cluster/home/pan/.conda/envs/<your_env_name>"
+export XDG_RUNTIME_DIR="/cluster/home/<your_user_name>/.conda/envs/<your_env_name>"
 module load python
 source activate <your_env_name>
 
