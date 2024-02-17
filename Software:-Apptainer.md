@@ -6,5 +6,5 @@ We use Apptainer version 1.2.5-1 with Linux Kernel version 3.10.0-1160.
 
 The following links may be useful:
 * https://apptainer.org/docs/user/main/mpi.html
-https://apptainer.org/docs/user/main/bind_paths_and_mounts.html
+* https://apptainer.org/docs/user/main/bind_paths_and_mounts.html
 * https://apptainer.org/docs/admin/1.0/installation.html#filesystem-support-limitations
