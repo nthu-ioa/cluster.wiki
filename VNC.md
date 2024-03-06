@@ -2,7 +2,7 @@ VNC is a tool to access graphical desktop running on another machine over the in
 
 The main point of VNC on our cluster is to interact with software that has to create graphical windows, for example to do interactive visualisation. 
 
-:warning: **These instructions are for Linux users only. They will not work directly for Windows. If you are using windows,**
+:warning: **These instructions are for Linux/Mac users only. They will not work directly for Windows. If you are using windows, see the limited notes at the end.** :warning:
 
 This page explains:
 
@@ -150,7 +150,4 @@ Yes, you can run VNC servers on m01 and m02. After you have started the server o
 ssh -L $vncport":m01:"$vncport fomalhaut
 ```
 You still point your VNC viewer at `localhost:$vncport`.
-
-
-
 
