@@ -2,6 +2,8 @@ VNC is a tool to access graphical desktop running on another machine over the in
 
 The main point of VNC on our cluster is to interact with software that has to create graphical windows, for example to do interactive visualisation. 
 
+:warning: **These instructions are for Linux users only. They will not work directly for Windows. If you are using windows,**
+
 This page explains:
 
 1. How to set up VNC, and how to start and stop VNC sessions
