@@ -1,3 +1,5 @@
+* 2024-02-04 :warning: Downtime for storage expansion starting 6pm Sunday 2024-02-04 until Monday 02/05. See email for details.
+
 * 2023-10-06: m03 now has 40TB of local SSD scratch.
 
 * 2023-10-04: Several nodes have intermittent issues (c20, c22); under investigation.
