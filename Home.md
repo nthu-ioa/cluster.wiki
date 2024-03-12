@@ -4,8 +4,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-* 2024-02-04 :warning: Downtime for storage expansion starting 6pm Sunday 2024-02-04 until Monday 02/05. See email for details.
-
+* c19 offline again for repair.
 * See here for [[Old News]].
 
 ## Getting started and important information
@@ -43,3 +42,5 @@ Tsing Hua University. This equipment was funded by the Ministry of
 Education of Taiwan, the National Science and Technology Council of 
 Taiwan, and National Tsing Hua University.
 ```
+
+[ADS list of papers that cite the CICA cluster](https://ui.adsabs.harvard.edu/search/fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3Aastronomy%20OR%20database%3Aphysics)&q=%20full%3A(%22National%20Tsing%20Hua%22%20AND%20%22CICA%22)&sort=date%20desc%2C%20bibcode%20desc&p_=0)
