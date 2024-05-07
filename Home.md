@@ -20,17 +20,6 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
  * [[User policy and best practice|User Policy and Best Practice]]
  * [[Acknowledging the cluster and user code of conduct|Acknowledgements-and-Code-of-Conduct]] (please read!)
 
-## Contacts
-
-**To report technical problems or ask questions about the cluster (including requests for new users and new software) please email `cica_admin@phys.nthu.edu.tw`** 
-
-The following people serve as cluster administrators on behalf of the IoA faculty. Please get in touch with any of them if you want to discuss issues related to the cluster. For day-to-day technical problems please use the `cica_admin` address above, which is read by all the administrators.
-
- * Andrew Cooper
- * Daniel Harsono
- * Kuo-Chuan Pan
- * Hsiang-Yi Karen Yang
-
 ## Acknowledgements
 
 Please add the following to *any* papers for which any author has made use of the cluster. These acknowledgements are very important for future proposals to fund the cluster!
@@ -44,3 +33,14 @@ Taiwan, and National Tsing Hua University.
 ```
 
 [ADS list of papers that cite the CICA cluster](https://ui.adsabs.harvard.edu/search/fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3Aastronomy%20OR%20database%3Aphysics)&q=%20full%3A(%22National%20Tsing%20Hua%22%20AND%20%22CICA%22)&sort=date%20desc%2C%20bibcode%20desc&p_=0)
+
+## Contacts
+
+**To report technical problems or ask questions about the cluster (including requests for new users and new software) please email `cica_admin@phys.nthu.edu.tw`** 
+
+The following people serve as cluster administrators on behalf of the IoA faculty. Please get in touch with any of them if you want to discuss issues related to the cluster. For day-to-day technical problems please use the `cica_admin` address above, which is read by all the administrators.
+
+ * Andrew Cooper
+ * Daniel Harsono
+ * Kuo-Chuan Pan
+ * Hsiang-Yi Karen Yang
