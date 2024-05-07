@@ -4,7 +4,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-* 2024-12-03: c19 offline again for repair.
+* 2024-06-29: :zap: Power outage for the Tsing Hua Lab substation, cluster will be offline.
 * See here for [[Old News]].
 
 ## Getting started and important information
