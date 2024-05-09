@@ -99,7 +99,7 @@ Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port
 
 :white_check_mark: Remember this command (or script with the command) should be run on your local computer, _not_ on fomalhaut or anywhere else on the CICA cluster!
 
-If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
+👉 If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
 
 :warning: **The first time you connect, you will need to follow point 3 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
 
