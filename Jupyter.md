@@ -84,7 +84,7 @@ Your job will now stay running until you kill it with `scancel {JOB ID}`.
 
 First, follow the instructions for [setting up an internal ssh key on the cluster](https://github.com/nthu-ioa/cluster/wiki/SSH-Keys#internal-ssh-keys-on-cluster).
 
-Now, on your local machine, you should be able to connect to the jupyter server with an SSH tunnel as follows
+Now, you should be able to connect to the jupyter server with an SSH tunnel, using fomalhaut as a bridge, by running the following command on your _**local machine**_ (i.e. your laptop or office desktop):
 ```
 ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L PORT:localhost:PORT ssh m01 -L PORT:localhost:PORT
 ```
@@ -97,9 +97,15 @@ ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L $1:localhost:$1 ssh m01 -L
 
 Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port 8888.
 
+:white_check_mark: Remember this command (or script with the command) should be run on your local computer, _not_ on fomalhaut or anywhere else on the CICA cluster!
+
 If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
 
 :warning: **The first time you connect, you will need to follow point 3 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
+
+After running the ssh tunnel command, you should see the fomalhaut command line in your terminal session. You do not need to use this for anything (if you want to end the tunnel, you can "exit" to log out as you usually would -- this will not affect the jupyter job running under slurm).
+
+At this point, you can open a browser on your local machine and type "localhost:PORT" (e.g. "localhost:8888") into the address bar. A jupyter lab session should then appear in the browser.
 
 ### Troubleshooting
 
