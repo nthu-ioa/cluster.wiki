@@ -26,6 +26,8 @@ Host cica_jobs
 
 ```
 
+🗒️  _Note: if you already made an entry for fomalhaut in `.ssh/config` by following the instructions in the [[cluster login wiki page | https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration]] then the `ControlMaster` and `ControlPath` lines should be added to that -- you don't need to make the new entry `Host cica` in the example above._
+
 2. Connect to the CICA cluster (fomalhaut) and create the following sbatch file into your home directory (`~/tunnel.sbatch`):
 
 ```
