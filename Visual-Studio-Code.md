@@ -3,7 +3,7 @@
 This page describes how to setup VS code for remote development or data analysis.\
 Basically, this tutorial follows the description from [here](https://crc.pitt.edu/user-support/jobs-and-slurm-workload-manager/cluster-interactiveremote-computing-vs-code). 
 
-## Prerequisits:
+## Prerequisites:
 * Latest version of VS Code on your local machine
 * Latest version of the "Remote Development" extension pack
 
