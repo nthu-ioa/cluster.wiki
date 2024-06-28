@@ -2,7 +2,7 @@ Welcome to the CICA cluster!
 
 To connect to the cluster for the first time: 
 
-1. Fill in [this google form](https://docs.google.com/forms/d/1pJC7I7sqNuaTBKzhp1i92XwMOLzIdIAPmNLpWSA9tM4/viewform?edit_requested=true) to request an account, and send and email to `cica_admin@phys.nthu.edu.tw` to let us know that you have filled it in. We will then send you a temporary password. 
+1. Fill in [this google form](https://docs.google.com/forms/d/e/1FAIpQLSftOAzYRIMTksfE6OsbPgVVi8Qklu287-pbDIjJYyVb1KEFog/viewform?usp=sf_link) to request an account, and send and email to `cica_admin@phys.nthu.edu.tw` to let us know that you have filled it in. We will then send you a temporary password. 
 
 _Please tell us what username you prefer. You are free to choose. 4-8 latin characters is standard. If you have no preference, we suggest your initials followed by your surname (e.g. `apcooper`, `kcpan`). We suggest something fast to type (you will have to type it a lot) and sensible (it will be visible to everyone). You may want to choose the same username that you use regularly on another system._
 
