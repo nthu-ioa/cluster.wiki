@@ -25,8 +25,8 @@ Do all the above before starting to follow the instructions below.
 
 Jupyter doesn't automatically know about your different conda environments. If you have a conda environment called 'myenv' you let Jupyter know about it with the following two steps (in a terminal, substituting the actual name of your environment for `myenv`):
 ```
-> source activate myenv
-> python -m ipykernel install --user --name myenv --display-name "Python (myenv)"
+source activate myenv
+python -m ipykernel install --user --name myenv --display-name "Python (myenv)"
 ```
 You only need to do this once for each environment. When you have done this, you will be able to select "Python (myenv)" from the kernels menu in your notebook. The code in the notebook will then execute using the version of python in that environment, and have access to the packages you have installed.
 
