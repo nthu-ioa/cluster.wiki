@@ -1,3 +1,5 @@
+* 2024-29-06: :zap: Power outage for the Tsing Hua Lab substation, cluster will be offline.
+
 * 2024-12-03: c19 offline again for repair.
 
 * 2024-02-04 :warning: Downtime for storage expansion starting 6pm Sunday 2024-02-04 until Monday 02/05. See email for details.
