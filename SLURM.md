@@ -29,7 +29,8 @@ There is lots of useful information about Slurm on the web. If you find helpful 
 * https://www.mpcdf.mpg.de/services/computing/software/languages-1/python
 * https://rcc.uchicago.edu/docs/tutorials/kicp-tutorials/running-jobs.html
 
-Remember that our system might not be configured in the same way as those in the pages above. Our current Slurm version is 19.05.4. In particular, if your job uses MPI, you should use `mpirun` rather than `srun` in your job script (i.e. our cluster does not yet have the capability described [here](https://www.open-mpi.org/faq/?category=slurm)).
+> [!TIP]
+> Remember that our system might not be configured in the same way as those in the pages above. Our current Slurm version is 19.05.4. In particular, if your job uses MPI, you should use `mpirun` rather than `srun` in your job script (i.e. our cluster does not yet have the capability described [here](https://www.open-mpi.org/faq/?category=slurm)).
 
 ---
 
