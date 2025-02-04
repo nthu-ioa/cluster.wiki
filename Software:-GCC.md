@@ -36,7 +36,7 @@ To check what `-march=native` actually implies: <br>
 On login node: `skylake-avx512` <br>
 On gXX nodes: `skylake-avx512`<br>
 On cXX nodes: `skylake-avx512` <br>
-On cXX nodes (6342) `icelake-server` <br>
+On cXX nodes (6342) `icelake-server` (gcc-8.3) <br>
 On mXX nodes: `skylake-avx512` 
 
 Likewise for `-mtune`: <br>
@@ -45,7 +45,7 @@ Likewise for `-mtune`: <br>
 On login node: `skylake-avx512` <br>
 On gXX nodes: `skylake-avx512` <br>
 On cXX nodes: `skylake-avx512` <br>
-On cXX nodes (6342) `generic` <br>
+On cXX nodes (6342) `generic` (gcc-8.3), `icelake-server` (gcc-9.3) <br>
 On mXX nodes: `skylake-avx512`
 
 So `--march=native` gets the right thing in `--mtune`.
