@@ -100,12 +100,12 @@ If you are curious about why `srun` is used for interactive jobs and what is the
 
 ### Queues (partitions)
 
-The following Slurm partitions are available:
+The following Slurm partitions are available. See [[Cluster Specification]] for details of the individual nodes.
 
-* **cpu**: General-purpose queue, including all the CPU nodes (`c01` to `c13`). Use this for general MPI and OpenMP jobs, and serial jobs. Most users can use this queue without worrying about the difference  Users who need to maximize performance for vert intensive jobs should consider specializing their jobs to one of the two different types of CPU nodes. All nodes have roughly 2GB of RAM per logical core.
+* **cpu**: General-purpose queue, including all the CPU nodes. Use this for general MPI and OpenMP jobs, and serial jobs. Most users can use this queue without worrying about the difference  Users who need to maximize performance for vert intensive jobs should consider specializing their jobs to one of the two different types of CPU nodes. All nodes have roughly 2GB of RAM per logical core.
 * **c6140**, **c6240**, **c6342**: subsets of the cpu queue containing only one of the two CPU types. For maximum performance, compile for only one of these types and use the appropriate queue.
-* **mem**: Jobs using this queue should try to make use of the larger memory available on the constituent nodes (`m01`, `m02`). Jupyter notebook jobs should use `m01`.
-* **gpu**: 3 nodes (`g01` to `g03`) equivalent to the Xeon 6140 CPU nodes, but with 2-4 GPU cards available per node (see cluster specification). See also below.
+* **mem**: Jobs using this queue should try to make use of the larger memory available on the constituent `m*` nodes. Jupyter notebook jobs should use `m01` if possible.
+* **gpu**: 4 nodes (`g01` to `g04`) equivalent to the Xeon 6140 CPU nodes, but with 2-4 GPU cards available per node (see cluster specification). See also below.
 
 Notes: **all** nodes use hyper-threading, so the minimum number of logical cores allocated will be 2. All nodes pin jobs to cores.
 
