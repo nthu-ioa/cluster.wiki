@@ -33,7 +33,8 @@ _Please use a memorable password of at least 7 characters, including upper and l
 
 5. Enjoy coding!
 
-:warning: To protect against brute-force password attacks, your IP address will be temporarily banned if you type the wrong password 5 times in a short period. This ban will last for about 15 minutes, so just wait, then try again. 
+> [!TIP]
+> To protect against brute-force password attacks, your IP address will be temporarily banned if you type the wrong password 5 times in a short period. This ban will last for about 15 minutes, so just wait, then try again. 
 
 If your IP address is banned *twice* on the same day, the second ban will last much longer. If this happens, contact an administrator.
 
