@@ -1,3 +1,6 @@
+_(See the [[SLURM]] page for general information about the Slurm batch queue system)_ 
+***
+
 **Quick summary:** *please try limit the number of threads your program uses to be similar to the number or cores you request through Slurm. If you are using code you didn't write yourself, you can usually do this by setting environment variables ([[see below|https://github.com/nthu-ioa/cluster/wiki/Slurm%3A-Programs-with-many-threads/#controlling-thread-creation-with-environment-variables]]).*
 
 #### Slurm, CPUs and threads
