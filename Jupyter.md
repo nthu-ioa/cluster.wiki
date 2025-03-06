@@ -96,9 +96,14 @@ ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L $1:localhost:$1 ssh m01 -L
 
 Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port 8888.
 
-:white_check_mark: Remember this command (or script with the command) should be run on your local computer, _not_ on fomalhaut or anywhere else on the CICA cluster!
+> [!IMPORANT] 
+> This command (or script with the command) should be run on your local computer, _not_ on fomalhaut or anywhere else on the CICA cluster!
 
-:bulb: If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
+> [!TIP]
+> Remember that our system might not be configured in the same way as those in the pages above. Our current Slurm version is 19.05.4. In particular, if your job uses MPI, you should use `mpirun` rather than `srun` in your job script (i.e. our cluster does not yet have the capability described [here](https://www.open-mpi.org/faq/?category=slurm)).
+
+> [!TIP]
+> If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
 
 :warning: **The first time you connect, you will need to follow point 3 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
 
