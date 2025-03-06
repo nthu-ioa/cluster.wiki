@@ -61,6 +61,8 @@ Users are advised to discuss urgent, time-sensitive jobs with the administrators
 
 #### Backup
 
-:warning: There is no automatic backup system on the cluster, for either `/home` or `/data`. Users are responsible for making their own copies of important data. Students should ask their supervisors for advice on where to store backups of data critical to their thesis projects.
+
+> [!WARNING]
+> There is no automatic backup system on the cluster, for either `/home` or `/data`. Users are responsible for making their own copies of important data. Students should ask their supervisors for advice on where to store backups of data critical to their thesis projects.
 
 
