@@ -22,4 +22,6 @@ It is an extremely bad idea to use the `mv` command to move large amounts of dat
 
 If you want to move massive amounts of data (>10TB) please let the admins know. Please try to run large transfers at times when the network is quiet (nights and weekends).
 
-:warning: Do not run anything apart from data management jobs on `s01`. If you crash this node the consequences will be serious.
+
+> [!CAUTION]
+> Do not run anything apart from data management jobs on `s01`. If you crash this node the consequences will be serious.
