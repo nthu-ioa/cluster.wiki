@@ -96,7 +96,9 @@ ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L $1:localhost:$1 ssh m01 -L
 
 Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port 8888.
 
-> [!IMPORANT] 
+> [!IMPORTANT] **The first time you connect, you will need to follow point 3 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
+
+> [!IMPORTANT] 
 > This command (or script with the command) should be run on your local computer, _not_ on fomalhaut or anywhere else on the CICA cluster!
 
 > [!TIP]
@@ -104,8 +106,6 @@ Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port
 
 > [!TIP]
 > If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
-
-:warning: **The first time you connect, you will need to follow point 3 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
 
 After running the ssh tunnel command, you should see the fomalhaut command line in your terminal session. You do not need to use this for anything (if you want to end the tunnel, you can "exit" to log out as you usually would -- this will not affect the jupyter job running under slurm).
 
