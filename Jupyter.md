@@ -103,9 +103,6 @@ Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port
 > This command (or script with the command) should be run on your local computer, _not_ on fomalhaut or anywhere else on the CICA cluster!
 
 > [!TIP]
-> Remember that our system might not be configured in the same way as those in the pages above. Our current Slurm version is 19.05.4. In particular, if your job uses MPI, you should use `mpirun` rather than `srun` in your job script (i.e. our cluster does not yet have the capability described [here](https://www.open-mpi.org/faq/?category=slurm)).
-
-> [!TIP]
 > If you have an entry for fomalhaut in your local `.ssh/config` ([instructions here](https://github.com/nthu-ioa/cluster/wiki/Cluster-Login#ssh-configuration)) you would only need `ssh fomalhaut -L ...` in the lines above.
 
 After running the ssh tunnel command, you should see the fomalhaut command line in your terminal session. You do not need to use this for anything (if you want to end the tunnel, you can "exit" to log out as you usually would -- this will not affect the jupyter job running under slurm).
