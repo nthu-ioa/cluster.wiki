@@ -96,7 +96,8 @@ ssh {your account name}@fomalhaut.astr.nthu.edu.tw -L $1:localhost:$1 ssh m01 -L
 
 Then `./clusterjpt 8888` would connect you to your `m01` jupyter session on port 8888.
 
-> [!IMPORTANT] **The first time you connect, you will need to follow point 3 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
+> [!IMPORTANT]
+> **The first time you connect, you will need to follow point 3 under the "one-time setup" heading at the top of this page to set a jupyter lab password.** 
 
 > [!IMPORTANT] 
 > This command (or script with the command) should be run on your local computer, _not_ on fomalhaut or anywhere else on the CICA cluster!
