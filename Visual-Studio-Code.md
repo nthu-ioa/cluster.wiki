@@ -7,6 +7,8 @@ Basically, this tutorial follows the description from [here](https://crc.pitt.ed
 * Latest version of VS Code on your local machine
 * Latest version of the "Remote Development" extension pack
 
+🗒️  Note: VSCode stops supporting CentsOS 7 after its version 1.99. Make sure you use version 1.98 or earlier.
+
 ## Preparation (setup only once)
 
 1. Add the following lines to the ssh config file on your local machine (~/.ssh/config) and replace <name> with your username:
