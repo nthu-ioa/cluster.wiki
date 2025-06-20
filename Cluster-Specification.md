@@ -43,7 +43,7 @@ The CICA cluster is a memory-intensive system optimized for mid-scale research c
   * Total 156 physical cores, 1.2TB RAM
 * Storage: 
   * `/cluster` (including home): 96TB RAID6 (6Gb/s Seagate IronWolf)
-  * `/data`: 160TB RAID6 (6Gb/s Seagate IronWolf)
+  * `/data`: 240TB RAID6 (6Gb/s Seagate IronWolf Pro)
   * `/data1`: 240TB RAID6 (6Gb/s Seagate IronWolf Pro)
   * `/data2`: 160TB RAID6 (6Gb/s Seagate IronWolf Pro)
   * `/lfs/data`: 1.1PB ZFS Lustre (8 OSTs, each 6 Gb/s Seagate 18TB Exos; 1 MDT Seagate Nytro SSDs)
