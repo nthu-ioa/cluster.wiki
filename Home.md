@@ -4,10 +4,6 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-* 14/5/2025: m03 is back in action after a system disk failure
-
-* Future: :zap: No connection on Sun 6th July 2025 (Physics power off) 
-* Future: :zap: No connection in Sun 27th July 2025 (Physics power off) 
 * Future: :zap: No connection on Sun 23rd August 2025 (Tsing-Hua lab power off) 
 
 * See here for [[Old News]].
