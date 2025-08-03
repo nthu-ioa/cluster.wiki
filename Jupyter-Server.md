@@ -7,7 +7,10 @@ Note: The Jupyter server is for everyday, lightweight data analysis. If you want
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/57f3ac6d-8aca-405b-ab22-666c2ba0880f" />
 
-- Choose "Start my Server"
+- If you see the "Start my Server" button, click it (the hub may send you directly to the next step)
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/cfc163e0-6475-49ec-9a0c-ac11123e6965" />
+
 - Select one of the server options and choose "Start"
 
 For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
