@@ -7,6 +7,8 @@ Note: The Jupyter server is for everyday, lightweight data analysis. If you want
 - Choose "Start my Server"
 - Select one of the server options and choose "Start"
 
+For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
+
 To change server:
 - Go to "Hub Control Panel"
 - Choose "Stop Server"
