@@ -1,6 +1,16 @@
-Work in progress!
+# Work in progress!
 
-Note: The Jupyter server is for everyday, lightweight data analysis. If you want to use JupyterLab but need more computing power, want to run intensive interactive processes by calling out from notebook cells or the terminal, or want to do non-trivial things with your python environment, you can always use the "old way" of a ssh tunnel connection to one of the memory nodes.
+:warning: This page is being written while the JupyterHub server is under testing and development. At the moment, it is *not* ready for general use. The server could stop and start any any moment, and for any period of time, without warning. If you use it during this development period, you do so at your own risk. Any important work should be done with the "old" SSH tunnel method for the time being.
+
+# The CICA JupyterHub
+
+We now offer a centralized JupyerHub server hosted on the CICA cluster. This is for everyday, fairly lightweight data analysis. 
+
+Compared to the previous recommended way of running Jupyter notebooks on the server, it is much easier to set up and access. There is no need to write and submit your own slurm script, or to create an SSH tunnel. Everything works entirely in your browser.
+
+For the time being, this service is only accessible on campus.
+
+## Getting started
 
 - Visit [https://cica.astr.nthu.edu.tw/jupyter](https://cica.astr.nthu.edu.tw/jupyter).
 - Enter your CICA username and login password.
