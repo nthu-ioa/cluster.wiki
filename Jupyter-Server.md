@@ -8,7 +8,7 @@ We now offer a centralized JupyerHub server hosted on the CICA cluster. This is 
 
 Compared to the previous recommended way of running Jupyter notebooks on the server, it is much easier to set up and access. There is no need to write and submit your own slurm script, or to create an SSH tunnel. Everything works entirely in your browser.
 
-For the time being, this service is only accessible on campus.
+For the time being, this service is only accessible on campus (or through the VPN).
 
 ## Getting started
 
