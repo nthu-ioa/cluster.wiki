@@ -5,7 +5,7 @@ Note: The Jupyter server is for everyday, lightweight data analysis. If you want
 - Visit [https://cica.astr.nthu.edu.tw/jupyter](https://cica.astr.nthu.edu.tw/jupyter).
 - Enter your CICA username and login password.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/57f3ac6d-8aca-405b-ab22-666c2ba0880f" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/8cad242d-8ea5-4a37-90a6-0b59ebb7bbf3" />
 
 - If you see the "Start my Server" button, click it (the hub may send you directly to the next step)
 
