@@ -9,7 +9,7 @@ Note: The Jupyter server is for everyday, lightweight data analysis. If you want
 
 - If you see the "Start my Server" button, click it (the hub may send you directly to the next step)
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/cfc163e0-6475-49ec-9a0c-ac11123e6965" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/a9200d50-bca7-4456-b4a6-f36d24561194" />
 
 - Select one of the server options and choose "Start":
 
