@@ -23,12 +23,12 @@ You can log out manually.
 
 For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
 
-##### To change server
+#### To change server
 
 - Go to "Hub Control Panel"
 - Choose "Stop Server"
 
-##### To add your conda environments as Jupyter kernels
+#### To add your conda environments as Jupyter kernels
 
 If you have a conda (or mamba) environment called (for example) `myenv`, you can add it as an option in the JupyterLab kernel dropdown by logging on to the cluster in a terminal as normal and executing the following commands (this *may* also work in a JupyterLab terminal).
 
@@ -39,7 +39,7 @@ pip install ipykernel
 python -m ipykernel install --user --name myenv --display-name "Python (myenv)"
 ```
 
-##### The old way still works
+#### The old way still works
 
 You can still start your own JupyterLab processes under slurm and connect to them via an ssh tunnel. Feel free to do this if
 - You need resources not offered by the server options (eg. more memory, multiple GPUs);
