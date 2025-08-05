@@ -19,7 +19,7 @@ For the time being, this service is only accessible on campus (or through the VP
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/8cad242d-8ea5-4a37-90a6-0b59ebb7bbf3" />
 
 > [!NOTE]  
-> Your login password was set when you created your CICA account. It is *not* the same as the "passphrase" you may also have created when setting up SSH key access to CICA.
+> Your login password was set when you created your CICA account. It is *not* the "SSH passphrase" you may also have created when setting up SSH key access to CICA.
 
 🟢 If you see the "Start my Server" button, click it (the hub may send you directly to the next step)
 
