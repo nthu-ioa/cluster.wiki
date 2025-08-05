@@ -37,14 +37,20 @@ You can log out manually.
 
 For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
 
+#### The old way still works!
+
+You can still start your own JupyterLab processes under slurm and connect to them via an ssh tunnel. Feel free to do this if
+- You need resources not offered by the server options (eg. more memory, multiple GPUs).
+- You need to do anything nontrivial with your python environment.
+
 # How do I....
 
-#### Change server?
+### Change server?
 
 - Go to "Hub Control Panel"
 - Choose "Stop Server"
 
-#### Add my conda environment as a Jupyter kernel?
+### Add my conda environment as a Jupyter kernel?
 
 If you have a conda (or mamba) environment called (for example) `myenv`, you can add it as an option in the JupyterLab kernel dropdown by logging on to the cluster in a terminal as normal and executing the following commands (this *may* also work in a JupyterLab terminal).
 
@@ -55,7 +61,7 @@ pip install ipykernel
 python -m ipykernel install --user --name myenv --display-name "Python (myenv)"
 ```
 
-#### Load environment modules?
+### Load environment modules?
 
 In the previous ssh-tunnel method of using Jupyter, you could include `module load` statements in the Slurm batch script that started you jupyter lab (or notebook) job. For example, you could include `module load gcc hdf5` to give access to the HDF5 libraries and command line tools.
 
@@ -65,11 +71,4 @@ For example, if your notebook uses the kernel `myenv` (see above), you need to f
 
 For details see the following instructions from NERSC:
 https://docs.nersc.gov/services/jupyter/how-to-guides/#how-to-customize-a-kernel-with-a-helper-shell-script
-
-#### The old way still works
-
-You can still start your own JupyterLab processes under slurm and connect to them via an ssh tunnel. Feel free to do this if
-- You need resources not offered by the server options (eg. more memory, multiple GPUs);
-- You need to do anything nontrivial with your python environment;
-
 
