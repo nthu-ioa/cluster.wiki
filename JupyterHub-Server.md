@@ -40,6 +40,8 @@ You can log out manually.
 
 * The bandwidth between the JupyterHub server and the `/lfs` storage is limited. In normal use you will probably not notice, but please don't start any large file transfers between the `/data*` and `/lfs` disks from this node. Log on to the cluster via `ssh` as normal to do those transfers. If your notebook jobs need to do *intensive* IO to `/lfs`, please the "mem" or "gpu" Jupyter server options.
 
+### The old way still works!
+
 You can still start your own JupyterLab processes under slurm and connect to them via an ssh tunnel as described [here](https://github.com/nthu-ioa/cluster/wiki/Jupyter). Feel free to do this if:
 - You need resources not offered by the server options (eg. more memory, multiple GPUs);
 - You need to do anything nontrivial with your python environment.
