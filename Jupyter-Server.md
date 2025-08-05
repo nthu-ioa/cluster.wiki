@@ -6,7 +6,7 @@
 
 We now offer a centralized JupyerHub server hosted on the CICA cluster. This is for everyday, fairly lightweight data analysis. 
 
-This is much easier to set up and access than [the previous recommended way ](the previous recommended way )of running Jupyter notebooks on the server. There is no need to write and submit your own slurm script, or to create an SSH tunnel. Everything works entirely in your browser.
+This is much easier to set up and access than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on the server. There is no need to write and submit your own slurm script, or to create an SSH tunnel. Everything works entirely in your browser.
 
 For the time being, this service is only accessible on campus (or through the VPN).
 
@@ -38,13 +38,19 @@ You can log out manually.
 
 ### Limitations
 
-* For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
+* For the time being, you must use the "mem" or "gpu" server options if you need access to `/lfs`.
 
 ### The old way still works!
 
-You can still start your own JupyterLab processes under slurm and connect to them via an ssh tunnel. Feel free to do this if
-- You need resources not offered by the server options (eg. more memory, multiple GPUs).
+You can still start your own JupyterLab processes under slurm and connect to them via an ssh tunnel as described [here](https://github.com/nthu-ioa/cluster/wiki/Jupyter). Feel free to do this if:
+- You need resources not offered by the server options (eg. more memory, multiple GPUs);
 - You need to do anything nontrivial with your python environment.
+
+### Why are the server options limited to those resources and times?
+
+The choices are intended to meet the needs of a large number of everyday users. If you have specific resource requirements, you can always set up and run a server yourself as before.
+
+However, the choices in the menu will be kept under review. If you would like to propose any changes to the server menu, please [raise an issue on the CICA github](https://github.com/nthu-ioa/cluster/issues). See also below under "How do I ask a question or report a problem with Jupyterhub?".
 
 # How do I....?
 
@@ -75,3 +81,6 @@ For example, if your notebook uses the kernel `myenv` (see above), you need to f
 For details see the following instructions from NERSC:
 https://docs.nersc.gov/services/jupyter/how-to-guides/#how-to-customize-a-kernel-with-a-helper-shell-script
 
+### Ask a question not on this list, or report a problem with Jupyterhub?
+
+For non urgent questions (almost all questions are non-urgent!), please use the [CICA github issue page](https://github.com/nthu-ioa/cluster/issues). This is much more efficient than email. If you want, you can tag @apcooper in your question and add the "Jupyter" tag. Please also help others with their questions if you know the answer! 
