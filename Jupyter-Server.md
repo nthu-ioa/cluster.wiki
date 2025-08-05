@@ -57,11 +57,13 @@ python -m ipykernel install --user --name myenv --display-name "Python (myenv)"
 
 #### Load environment modules?
 
-In the ssh-tunnel method of using Jupyter, you were in charge of the Slurm batch script that started you jupyter lab/notebook job. In that script, you could include `module load` statements, for example to access libraries and tools like HDF5. 
+In the previous ssh-tunnel method of using Jupyter, you could include `module load` statements in the Slurm batch script that started you jupyter lab (or notebook) job. For example, you could include `module load gcc hdf5` to give access to the HDF5 libraries and command line tools.
 
-With the new server, you can still customise the environment of your notebook, using a different approach. You need to create a startup script for a particular Jupyter kernel.
+With the new server, you can still customise the environment of your notebook, but the approach is different. You now need to create a startup script for a particular Jupyter kernel.
 
-See the following instructions from NERSC:
+For example, if your notebook uses the kernel `myenv` (see above), you need to find and modify the definition of this kernel (a `.json` file, by default under `$HOME/.local/share/jupyter/kernels/`) to set up the environment for this kernel.
+
+For details see the following instructions from NERSC:
 https://docs.nersc.gov/services/jupyter/how-to-guides/#how-to-customize-a-kernel-with-a-helper-shell-script
 
 #### The old way still works
