@@ -37,12 +37,14 @@ You can log out manually.
 
 For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
 
-#### To change server
+# How do I....
+
+#### Change server?
 
 - Go to "Hub Control Panel"
 - Choose "Stop Server"
 
-#### To add your conda environments as Jupyter kernels
+#### Add my conda environment as a Jupyter kernel?
 
 If you have a conda (or mamba) environment called (for example) `myenv`, you can add it as an option in the JupyterLab kernel dropdown by logging on to the cluster in a terminal as normal and executing the following commands (this *may* also work in a JupyterLab terminal).
 
@@ -52,6 +54,15 @@ source activate myenv
 pip install ipykernel
 python -m ipykernel install --user --name myenv --display-name "Python (myenv)"
 ```
+
+#### Load environment modules?
+
+In the ssh-tunnel method of using Jupyter, you were in charge of the Slurm batch script that started you jupyter lab/notebook job. In that script, you could include `module load` statements, for example to access libraries and tools like HDF5. 
+
+With the new server, you can still customise the environment of your notebook, using a different approach. You need to create a startup script for a particular Jupyter kernel.
+
+See the following instructions from NERSC:
+https://docs.nersc.gov/services/jupyter/how-to-guides/#how-to-customize-a-kernel-with-a-helper-shell-script
 
 #### The old way still works
 
