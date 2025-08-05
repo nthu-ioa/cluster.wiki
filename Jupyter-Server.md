@@ -31,19 +31,20 @@ For the time being, this service is only accessible on campus (or through the VP
 
 🟢 You should find yourself in the familiar JupyterLab interface.
 
-You can close your browser and reconnect later without losing your session. 
+> [!TIP]  
+> You can close your browser and reconnect later without losing your session. You may need to reload the page in the browser.
 
 You can log out manually.
 
 For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
 
-#### The old way still works!
+### The old way still works!
 
 You can still start your own JupyterLab processes under slurm and connect to them via an ssh tunnel. Feel free to do this if
 - You need resources not offered by the server options (eg. more memory, multiple GPUs).
 - You need to do anything nontrivial with your python environment.
 
-# How do I....
+# How do I....?
 
 ### Change server?
 
