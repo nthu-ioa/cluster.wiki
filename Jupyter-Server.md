@@ -36,7 +36,9 @@ For the time being, this service is only accessible on campus (or through the VP
 
 You can log out manually.
 
-For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
+### Limitations
+
+* For the time being, you must use the "Mem" or "Gpu" server options if you need access to `/lfs`.
 
 ### The old way still works!
 
