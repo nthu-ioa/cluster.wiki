@@ -19,7 +19,7 @@ For the time being, this service is only accessible on campus (or through the VP
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/8cad242d-8ea5-4a37-90a6-0b59ebb7bbf3" />
 
 > [!NOTE]  
-> The password here is your CICA login password, which you set after creating your CICA account.
+> The password is your CICA login password, which you set after creating your CICA account.
 
 🟢 If you see the "Start my Server" button, click it (the hub may send you directly to the next step)
 
