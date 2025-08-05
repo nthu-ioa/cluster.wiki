@@ -12,20 +12,24 @@ For the time being, this service is only accessible on campus (or through the VP
 
 ## Getting started
 
-- Visit [https://cica.astr.nthu.edu.tw/jupyter](https://cica.astr.nthu.edu.tw/jupyter).
-- Enter your CICA username and login password.
+🟢 Visit [https://cica.astr.nthu.edu.tw/jupyter](https://cica.astr.nthu.edu.tw/jupyter).
+
+🟢 Enter your CICA username and login password.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/8cad242d-8ea5-4a37-90a6-0b59ebb7bbf3" />
 
-- If you see the "Start my Server" button, click it (the hub may send you directly to the next step)
+> [!NOTE]  
+> The password here is your CICA login password, which you set after creating your CICA account.
+
+🟢 If you see the "Start my Server" button, click it (the hub may send you directly to the next step)
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/a9200d50-bca7-4456-b4a6-f36d24561194" />
 
-- Select one of the server resource options and choose "Start":
+🟢 Select one of the server resource options and choose "Start":
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/a74ddbaf-314b-4b1d-8258-e1bd1a68bd61" />
 
-* You should find yourself in the familiar JupyterLab interface.
+🟢 You should find yourself in the familiar JupyterLab interface.
 
 You can close your browser and reconnect later without losing your session. 
 
