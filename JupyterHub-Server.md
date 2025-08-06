@@ -81,6 +81,10 @@ For example, if your notebook uses the kernel `myenv` (see above), you need to f
 For details see the following instructions from NERSC:
 https://docs.nersc.gov/services/jupyter/how-to-guides/#how-to-customize-a-kernel-with-a-helper-shell-script
 
+### See the slurm log file?
+
+Each Jupyterhub slurm job writes a log to `${HOME}/.jupyterhub_logs`. You might want to remove old logs from this directory occasionally.
+
 ### Ask a question not on this list, or report a problem with Jupyterhub?
 
 For non urgent questions (almost all questions are non-urgent!), please use the [CICA github issue page](https://github.com/nthu-ioa/cluster/issues). This is much more efficient than email. If you want, you can tag @apcooper in your question and add the "Jupyter" tag. Please also help others with their questions if you know the answer! 
