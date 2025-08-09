@@ -8,3 +8,5 @@ The following links may be useful:
 * https://apptainer.org/docs/user/main/mpi.html
 * https://apptainer.org/docs/user/main/bind_paths_and_mounts.html
 * https://apptainer.org/docs/admin/1.0/installation.html#filesystem-support-limitations
+
+In particular, if you are using `--overlay`, this does not work on the `/lfs` space; see [[text](https://apptainer.org/docs/admin/1.0/installation.html#lustre-gpfs)](https://apptainer.org/docs/admin/1.0/installation.html#lustre-gpfs).
