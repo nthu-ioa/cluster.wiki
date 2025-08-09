@@ -10,4 +10,4 @@ The following links may be useful:
 * https://apptainer.org/docs/admin/1.0/installation.html#filesystem-support-limitations
 
 > [!WARNING]
-> `--overlay` does not work on the `/lfs` space; see https://apptainer.org/docs/admin/1.0/installation.html#lustre-gpfs.
+> `--overlay` does not work on the `/lfs` space. See https://apptainer.org/docs/admin/1.0/installation.html#lustre-gpfs.
