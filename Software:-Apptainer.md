@@ -2,7 +2,7 @@ Apptainer is the open-source successor to Singularity. It can be used to run con
 
 See https://apptainer.org/.
 
-We use Apptainer version 1.2.5-1 with Linux Kernel version 3.10.0-1160.
+We use Apptainer version 1.2.5-1.
 
 The following links may be useful:
 * https://apptainer.org/docs/user/main/mpi.html
