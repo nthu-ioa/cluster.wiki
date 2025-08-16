@@ -1,6 +1,7 @@
 # Work in progress!
 
-:warning: This page is being written while the JupyterHub server is under testing and development. At the moment, it is *not* ready for general use. The server could stop and start any any moment, and for any period of time, without warning. If you use it during this development period, you do so at your own risk. Any important work should be done with the "old" SSH tunnel method for the time being.
+> [!WARNING]  
+> :warning: This page is being written while the JupyterHub server is under testing and development. At the moment, it is *not* ready for general use. The server could stop and start any any moment, and for any period of time, without warning. If you use it during this development period, you do so at your own risk. Any important work should be done with the "old" SSH tunnel method for the time being.
 
 For announcements (e.g. server on/off) and discussion of issues during testing, please join this Slack: https://join.slack.com/t/cicausers/shared_invite/zt-3b41zlv1c-YZfNaqlmxwgD1nWgBBwF2A
 
@@ -10,7 +11,7 @@ We now offer a centralized JupyerHub server hosted on the CICA cluster. This can
 
 The new server is much easier to set up and access than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on the server. Everything works entirely through your browser, no need to open a terminal. There is no need to write and submit your own Slurm script, or to create an SSH tunnel.
 
-You need a login account on CICA to use this service. For the time being, this service is only accessible on campus (or through the VPN).
+You need a login account on CICA to use this service. For the time being, this service is only accessible on campus (or through [the VPN](https://github.com/nthu-ioa/cluster/wiki/FAQ%3A-External-connections-to-NTHU#vpn-with-nthu-wlan-account)).
 
 ## Getting started
 
