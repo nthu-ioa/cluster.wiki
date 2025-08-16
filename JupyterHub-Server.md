@@ -6,9 +6,9 @@ For announcements (e.g. server on/off) and discussion of issues during testing, 
 
 # The CICA JupyterHub
 
-We now offer a centralized JupyerHub server hosted on the CICA cluster. This is for everyday, fairly lightweight data analysis. 
+We now offer a centralized JupyerHub server hosted on the CICA cluster. This can be used for everyday, fairly lightweight data analysis. 
 
-This is much easier to set up and access than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on the server. There is no need to write and submit your own slurm script, or to create an SSH tunnel. Everything works entirely in your browser.
+The new server is much easier to set up and access than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on the server. There is no need to write and submit your own slurm script, or to create an SSH tunnel. Everything works entirely in your browser.
 
 For the time being, this service is only accessible on campus (or through the VPN).
 
