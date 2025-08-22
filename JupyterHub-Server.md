@@ -73,6 +73,9 @@ pip install ipykernel
 python -m ipykernel install --user --name myenv --display-name "Python (myenv)"
 ```
 
+Replace `myenv` with the actual name of your environment. The string after `--display-name` can be anything you want.
+
+
 ### Load environment modules?
 
 In the previous ssh-tunnel method of using Jupyter, you could include `module load` statements in the Slurm batch script that started you jupyter lab (or notebook) job. For example, you could include `module load gcc hdf5` to give access to the HDF5 libraries and command line tools.
