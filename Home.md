@@ -4,7 +4,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-* ⚠️ No access to `/lfs` for at least 1 week due to a JBOD hardware fault.
+* ⚠️ 15/9/2025: No access to `/lfs` for at least 1 week due to a JBOD hardware fault.
 
 * See here for [[Old News]].
 
