@@ -1,3 +1,5 @@
+* No connection on Sun 23rd August 2025 (Tsing-Hua lab power off) 
+
 * 2024-29-06: :zap: Power outage for the Tsing Hua Lab substation, cluster will be offline.
 
 * 2024-12-03: c19 offline again for repair.
