@@ -1,6 +1,13 @@
-Scratch space (on our cluster) means local solid state drives attached to individual nodes. CPU nodes `c01` to `c04` have 900GB of scratch each, `c05` to `c13` have 440GB of scratch each, `m01` and `m02` nodes have 10TB of scratch each.
+Scratch space (on our cluster) means local solid state drives attached to individual nodes. 
 
-These local drives are available under the `/scratch` directory on each node. _Local_ means a given node cannot see the `/scratch` directories on any other nodes. The scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
+* CPU nodes `c01` to `c04` have 900GB of scratch each;
+* CPU nodes `c05` to `c13` have 440GB of scratch each;
+* `m01` and `m02` nodes have 10TB of scratch each;
+* `m03` has 41TB of scratch
+
+These local drives are available under the `/scratch` directory on each node (on memory nodes, `/scratch/u` -- see below). _Local_ means a given node cannot see the `/scratch` directories on any other nodes. 
+
+The scratch space on the `cpu` nodes is slightly different from that on the `mem` nodes, as described below. The `gpu` nodes currently do not have `/scratch`.
 
 Using scratch can speed up your code if it spends a lot of time on IO. Reading and writing to `/scratch` is much faster than using the `/data` disks, because the drives are ~10x faster and the data don't have to travel over the network. 
 
@@ -59,6 +66,8 @@ If your jobs are accessing a local database (for example, MySQL or postgreSQL) t
 
 `/scratch/u` and `/scratch/db` share the same 10TB of available space. This space uses zfs compression, so files on `/scratch` will be smaller than they are on `/data`.
 
+The scratch drives on `m03` are larger but somewhat slower relative to those on `m01` and `m02`. They are most suitable for working with very large (TB-scale) datasets that need to be read many times.
+ 
 ### Memory Node scratch policy
 
 Unlike the cpu nodes, we currently don't have an automatic cleanup policy for the memory nodes. Please try hard to keep your usage to only what you need for active projects. If there is not enough space, please negotiate directly with other users, or contact the admins.
