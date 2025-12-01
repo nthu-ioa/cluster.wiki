@@ -1,3 +1,5 @@
+* ⚠️ 15/9/2025: No access to `/lfs` for at least 1 week due to a JBOD hardware fault.
+
 * No connection on Sun 23rd August 2025 (Tsing-Hua lab power off) 
 
 * 2024-29-06: :zap: Power outage for the Tsing Hua Lab substation, cluster will be offline.
