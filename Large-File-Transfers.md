@@ -10,7 +10,7 @@ This page describes the best practice and suggestions for when you are moving mo
 > [!IMPORTANT]
 > Always use rsync for large file transfers. Never, ever use `mv`.
 
-The principle is to *first* copy the data, using the `rsync` tool, and *then* delete it once the copy has finished.
+The principle is to *first* copy the data, using the `rsync` tool, and *then* delete the original once the copy has finished.
 
 If you are not already familiar with rsync, *please* take some time to learn about it and practice before starting a long-running copy. 
 `rsync` is much, much better than `cp` or `scp`. File transfers with rsync can be stopped and resumed without having to start again from the beginning. Each file copied will be automatically `checksummed' to make sure it is identical to the original. There are many other advantages and options. 
