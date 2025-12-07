@@ -47,7 +47,9 @@ The same principles apply:
 
 In this case a suitable `rsync` command would be:
 
-`rsync -avz --partial --progress /data/someuser/files/./source  otheruser@server.far.away:/data/otheruser/dest`. 
+```
+rsync -avz --partial --progress /data/someuser/files/./source  otheruser@server.far.away:/data/otheruser/dest 
+```
 
 The differences with internal transfers are `-z` (turn on compression) and `--partial`. You should know what these options do and whether they are appropriate for you.
 
