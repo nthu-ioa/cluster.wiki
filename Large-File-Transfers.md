@@ -24,7 +24,10 @@ You probably want to start a `screen` session if the copy is going to take a lon
 Then launch `rsync` with the `--no-compress` and `-WS` options, plus whatever other options you want. Usually you want `-a` and `--progress`.
 
 An example command:
-```rsync -a -WS --no-compress --progress -R /data/someuser/files/./source /lfs/data/someuser/newfiles```
+
+```
+rsync -a -WS --no-compress --progress -R /data/someuser/files/./source /lfs/data/someuser/newfiles
+```
 
 This will create a copy of all files and directories under`/data/someuser/files/./source` in `/lfs/data/someuser/newfiles`.
 
