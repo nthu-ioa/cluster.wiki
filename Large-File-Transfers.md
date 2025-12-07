@@ -23,9 +23,12 @@ You probably want to start a `screen` session if the copy is going to take a lon
 
 Then launch `rsync` with the `--no-compress` and `-WS` options, plus whatever other options you want. Usually you want `-a` and `--progress`.
 
-`rsync -a -WS --no-compress --progress -R /data/someuser/files/./source /lfs/data/someuser/newfiles
+An example command:
+`rsync -a -WS --no-compress --progress -R /data/someuser/files/./source /lfs/data/someuser/newfiles`
 
 This will create a copy of all files and directories under`/data/someuser/files/./source` in `/lfs/data/someuser/newfiles`.
+
+Do not just copy this command blindly without taking the time to learn what it does, and if necessary, adapt it to what you want. For example, ask yourself -- do you understand what the `-R` option does, and why there is a `/./` in the middle of the source path?
 
 > [!IMPORTANT]
 > If you are still learning `rsync`, practice with small transfers using the same paths first. It is very easy to get the `rsync` path specification wrong. In particular, a trailing slash on rsync paths is meaningful -- read the manual!
