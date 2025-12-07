@@ -38,6 +38,9 @@ Do not just copy this command blindly without taking the time to learn what it d
 
 While the files are copying, you can disconnect/close your `screen` session and reconnect to it later with `screen -dr bigcopy` (remember, it's running on `s01`).
 
+> [!INFORMATION]
+> Within the cluster you can expect transfer speeds of around 120MB/s if the system is quiet. This is limited by the disk read/write speed, not the network.
+
 ## Into/out of the CICA cluster
 
 The same principles apply:
