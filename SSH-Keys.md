@@ -55,7 +55,8 @@ Creating an internal ssh key on fomalhaut with an empty passphrase lets you move
 
 Follow the instructions below. The procedure is similar to that above, but easier, because all the nodes on the cluster see the same home directory, so there is no need for the `scp` step.
 
-:warning: **Only use this key inside the cluster**. If you want to use ssh keys to connect from fomalhaut to other machines outside, generate a new key with a passphrase. :warning:
+> [!IMPORTANT]
+> **Only use this key inside the cluster**. If you want to use ssh keys to connect from fomalhaut to other machines outside, generate a new key with a passphrase. 
 
 First generate a new key with an empty passphrase **on fomalhaut**:
 ```
@@ -64,7 +65,8 @@ ssh-keygen -t rsa -f cluster_internal_rsa -N ''
 cat cluster_internal_rsa.pub >> authorized_keys
 ```
 
-:warning: If you are setting up this internal key before following the instructions above to create your external key, you will also need to set the correct access permissions on the authorized key file now: `chmod 644 ~/.ssh/authorized_keys`.
+> [!IMPORTANT]
+> If you are setting up this internal key before following the instructions above to create your external key, you will also need to set the correct access permissions on the authorized key file now: `chmod 644 ~/.ssh/authorized_keys`.
 
 Then in `~/.ssh/config` on fomalhaut, add the following entry (substituting `your_username`):
 ```
