@@ -2,7 +2,8 @@ To set up your account and connect to the cluster for the first time, see [this 
 
 Once your account is set up, connect to the cluster using: `ssh your_account_name@fomalhaut.astr.nthu.edu.tw`
 
-:warning: Our system is under constant attack from hacking bots trying to guess passwords. To protect against those attacks, your IP address will be banned if you fail to log on 5 times in a short period. If this happens, contact an administrator.
+> [!IMPORTANT]
+> To protect against brute-force password attacks, your IP address will be temporarily banned if you type the wrong password 5 times in a short period. This ban will last for about 15 minutes, so just wait, then try again. 
 
 ### SSH keys
 
@@ -12,7 +13,8 @@ Using SSH keys (rather than just typing your password) makes your connection mor
 
 You can customize ssh connections to individual `ssh` hosts by adding entries in your `~/.ssh/config` file. The following are some useful things you can do with that.
 
-Note that `~/.ssh/config` must have restricted write permissions: `chmod 644 ~/.ssh/config`. If it has other permissions, nothing will work.
+> [!Note]
+> `~/.ssh/config` must have restricted write permissions: `chmod 644 ~/.ssh/config`. If it has other permissions, nothing will work.
 
 #### Shortcut 
 
