@@ -47,3 +47,5 @@ The following people serve as cluster administrators on behalf of the IoA facult
  * Daniel Harsono
  * Kuo-Chuan Pan
  * Hsiang-Yi Karen Yang
+
+<img width="1000" height="414" alt="image" src="https://github.com/user-attachments/assets/fce7ee6c-a45e-499a-8a7f-598bb270d890" />
