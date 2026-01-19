@@ -16,7 +16,8 @@ You will be asked for your original password (not the *passphrase* you just crea
 
 If you have several machines that you use to access the cluster, you can follow the steps above for each of them. Alternatively, you can copy the id_rsa file (not id_rsa.pub) to "~/.ssh" on all the machines you log in from (although this is not good security practice).
 
-Note that `~/.ssh/config` must have restricted write permissions: `chmod 644`.
+> [!NOTE]
+> `~/.ssh/config` must have restricted write permissions: `chmod 644`. See below.
 
 ## Other useful information 
 
