@@ -28,9 +28,10 @@ You should see this screen:
 ```
 3. Type your temporary password now
 4. Follow the instructions to set a new password, following the guidelines below. If you are not automatically asked for a new password, please use the command `yppasswd` to change it.
-5. Enjoy coding!
+5. Enjoy coding! You can follow [[this guide|Cluster-Login]] for more tips on logging in to the cluster quickly and securely. 
 
-#### Passwords
+
+#### Password Guidelines
 
 > [!IMPORTANT]
 > We now enforce a strict password complexity policy. These guidelines are not optional.
@@ -45,4 +46,3 @@ You should see this screen:
 > [!TIP]
 > To protect against brute-force password attacks, your IP address will be temporarily banned if you type the wrong password 5 times in a short period when connecting with `ssh`. This ban will last for about 15 minutes, so just wait, then try again. If your IP address is banned *twice* on the same day, the second ban will last much longer. If this happens, contact an administrator.
 
-You can follow [[this guide|Cluster-Login]] for more tips on logging in to the cluster quickly and securely. 
