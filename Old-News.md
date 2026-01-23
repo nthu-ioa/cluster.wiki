@@ -1,3 +1,8 @@
+
+* ⚠️  1/12/2025: `/data` is nearly full
+
+* 👍  `/lfs` is OK now!
+
 * ⚠️ 15/9/2025: No access to `/lfs` for at least 1 week due to a JBOD hardware fault.
 
 * No connection on Sun 23rd August 2025 (Tsing-Hua lab power off) 
