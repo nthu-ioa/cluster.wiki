@@ -29,7 +29,16 @@ You should see this screen:
 3. Type your temporary password now
 4. Follow the instructions to set a new password, following the guidelines below. If you are not automatically asked for a new password, please use the command `yppasswd` to change it.
 
-_Please use a memorable password of at least 7 characters, including upper and lowercase letters and numbers (and symbols like !#$%^&* too, if you can). Avoid dictionary words and obvious number sequences like 12341234._
+> [!IMPORTANT]
+> We now enforce a strict password complexity policy. These guidelines are not optional.
+
+* Minimum 8 characters
+* Including at least one digit, lowercase letter, uppercase letter, and symbol (!@#$ etc.)
+* Not containing your username
+* Not containing common English dictionary words
+* Not containing more than 3 of the same character in a row (111 etc.)
+
+If you are changing your password, you cannot re-use your last 3 passwords.
 
 5. Enjoy coding!
 
