@@ -34,7 +34,7 @@ You should see this screen:
 #### Password Guidelines
 
 > [!IMPORTANT]
-> We now enforce a strict password complexity policy. These guidelines are not optional.
+> We now enforce a strict password policy. The following rules are not optional.
 
 * Minimum 8 characters
 * Including at least one digit, lowercase letter, uppercase letter, and symbol (!@#$ etc.)
