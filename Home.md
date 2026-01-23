@@ -4,10 +4,6 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 ## Latest News
 
-⚠️  1/12/2025: `/data` is nearly full
-
-👍  `/lfs` is OK now!
-
 * See here for [[Old News]].
 
 ## Getting started and important information
