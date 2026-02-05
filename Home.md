@@ -13,6 +13,9 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
  * [[Technical description|Cluster-Specification]] of the cluster
  * [[Software|Cluster-Software]] installed on the cluster, and how to use it (Modules)
  * [[Where to put your files|Storage]]
+
+ * Read about [[large file transfers|Large-File-Transfers]] if you want to move gigabytes of data to/from the cluster, or between volumes (`/cluster/home`, `/data`, `/lfs`) within the cluster.
+
  * How to user [[Python and Conda|Python]] on the cluster and get started with [[Jupyter]]
  * Remote developments/data analysis with [[Visual Studio Code]]
  * [[The batch queue system|SLURM]] (SLURM)
