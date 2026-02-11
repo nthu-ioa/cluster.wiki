@@ -1,4 +1,4 @@
-# The CICA JupyterHub
+# The CICA Jupyterhub Server
 
 We now offer a centralized Jupyterhub server hosted on the CICA cluster. This can be used for everyday plotting and data analysis. It is not intended for very heavy calculations (more than a day or two of compute on more than 16 cores).
 
