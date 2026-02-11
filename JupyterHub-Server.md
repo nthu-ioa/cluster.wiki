@@ -1,6 +1,6 @@
 # Work in progress!
 
-> [!WARNING]  
+> [!INFORMATION]  
 > :warning: This page is being written while the JupyterHub server is under testing and development. At the moment, it is *not* ready for general use. The server could stop and start any any moment, and for any period of time, without warning. If you use it during this development period, you do so at your own risk. Any important work should be done with the "old" SSH tunnel method for the time being.
 
 For announcements (e.g. server on/off) and discussion of issues during testing, please join this Slack: https://join.slack.com/t/cicausers/shared_invite/zt-3b41zlv1c-YZfNaqlmxwgD1nWgBBwF2A
