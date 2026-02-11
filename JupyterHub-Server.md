@@ -39,6 +39,13 @@ You need a login account on CICA to use this service. For the time being, this s
 
 You can log out manually.
 
+### Hardware
+
+The basic server options run on a new node, `a01`, which you can also access in the usual way from fomalhaut. This node is a 128 core AMD Epyc server intended for relatively small multi-user jobs like JuptyerHub. Please avoid running other jobs on this node.
+
+> [!WARNING]  
+> Unless you have been given explicit permission (e.g. certain CASA users) please don't start jobs outside slurm on a01. If you have been given permission, please try to keep your usage low to avoid disrupting the jupyterlab users.
+
 ### Limitations
 
 * The bandwidth between the JupyterHub server and the `/lfs` storage is limited. In normal use you will probably not notice, but please don't start any large file transfers between the `/data*` and `/lfs` disks from this node. Log on to the cluster via `ssh` as normal to do those transfers. If your notebook jobs need to do *intensive* IO to `/lfs`, please the "mem" or "gpu" Jupyter server options.
@@ -75,7 +82,6 @@ python -m ipykernel install --user --name myenv --display-name "Python (myenv)"
 
 Replace `myenv` with the actual name of your environment. The string after `--display-name` can be anything you want.
 
-
 ### Load environment modules?
 
 In the previous ssh-tunnel method of using Jupyter, you could include `module load` statements in the Slurm batch script that started you jupyter lab (or notebook) job. For example, you could include `module load gcc hdf5` to give access to the HDF5 libraries and command line tools.
@@ -90,6 +96,14 @@ https://docs.nersc.gov/services/jupyter/how-to-guides/#how-to-customize-a-kernel
 ### See the slurm log file?
 
 Each Jupyterhub slurm job writes a log to `${HOME}/.jupyterhub_logs`. You might want to remove old logs from this directory occasionally.
+
+### Know that my password is secure?
+
+Using your CICA login as your jupyterhub password might be a bit scary. Our system uses HTTPS exclusively, with a self-signed certificate, so your password is as secure as any other password you send over the web. In most respects it is no worse than typing your password to log in at the terminal -- the only real difference is the involvement of your web browser, which is probably slightly more vulnerable to attack on your end.
+
+The server is only accessible by IPs within NTHU. Our server rate-limits login attempts, so you may find yourself locked out for some time if you type your password incorrectly too many times in a short period (5 minutes). If this happens, just wait a bit.
+
+If you are concerned about security (we hope you are!) then a good strategy for extra security is to use an SSH key with a passphrase for your SSH logins, and to change your login password (and SSH key) from time to time.
 
 ### Ask a question not on this list, or report a problem with Jupyterhub?
 
