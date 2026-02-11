@@ -1,19 +1,19 @@
-# Work in progress!
-
-> [!INFORMATION]  
-> :warning: This page is being written while the JupyterHub server is under testing and development. At the moment, it is *not* ready for general use. The server could stop and start any any moment, and for any period of time, without warning. If you use it during this development period, you do so at your own risk. Any important work should be done with the "old" SSH tunnel method for the time being.
-
-For announcements (e.g. server on/off) and discussion of issues during testing, please join this Slack: https://join.slack.com/t/cicausers/shared_invite/zt-3b41zlv1c-YZfNaqlmxwgD1nWgBBwF2A
-
 # The CICA JupyterHub
 
-We now offer a centralized JupyerHub server hosted on the CICA cluster. This can be used for everyday plotting and data analysis. It is not intended for very heavy calculations (more than a day or two of compute on more than 16 cores).
+We now offer a centralized Jupyterhub server hosted on the CICA cluster. This can be used for everyday plotting and data analysis. It is not intended for very heavy calculations (more than a day or two of compute on more than 16 cores).
 
 The new server is much easier to set up and access than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on the server. Everything works entirely through your browser, no need to open a terminal. There is no need to write and submit your own Slurm script, or to create an SSH tunnel.
 
-You need a login account on CICA to use this service. For the time being, this service is only accessible on campus (or through [the VPN](https://github.com/nthu-ioa/cluster/wiki/FAQ%3A-External-connections-to-NTHU#vpn-with-nthu-wlan-account)).
+
+> [!IMPORTANT]
+> The Jupyterhub server is still under testing. Although it is ready to use, you may encounter occasional problems. The best place to report and discuss any problems, for now, is the Slack channel below. If you have any issues with the Jupyterhub server, you can always revert to the "old" way of doing things (see below).
+
+> [!TIP]
+> For announcements (e.g. when the server needs to be rebooted etc.) and discussion of issues during testing, please join this Slack: https://join.slack.com/t/cicausers/shared_invite/zt-3b41zlv1c-YZfNaqlmxwgD1nWgBBwF2A
 
 ## Getting started
+
+You need a login account on CICA to use this service. For the time being, this service is only accessible on campus (or through [the VPN](https://github.com/nthu-ioa/cluster/wiki/FAQ%3A-External-connections-to-NTHU#vpn-with-nthu-wlan-account)).
 
 🟢 To access the service, visit [https://cica.astr.nthu.edu.tw/jupyter](https://cica.astr.nthu.edu.tw/jupyter).
 
