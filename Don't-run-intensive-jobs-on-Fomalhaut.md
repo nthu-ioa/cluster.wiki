@@ -1,7 +1,5 @@
 `This is a copy of an announcement sent to the CICA cluster mailing list`
 
-## Don't run intensive jobs on fomalhaut
-
 Dear CICA users,
 
 This is the second CICA announcement in this batch. This one is an
