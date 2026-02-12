@@ -1,4 +1,4 @@
-`This is a copy of an announcement sent to the CICA cluster mailing list`
+`This is a copy of an announcement sent to the CICA cluster mailing list (02/26)`
 
 Dear CICA users,
 
