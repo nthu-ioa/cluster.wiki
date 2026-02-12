@@ -1,3 +1,5 @@
+`This is a copy of an announcement sent to the CICA cluster mailing list (02/26)`
+
 This is the first of a series of small announcements regarding the CICA cluster.
 
 We have set up a JupyterHub server on the CICA cluster that can be
