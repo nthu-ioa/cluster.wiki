@@ -8,7 +8,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
 Recent announcements (Feb 2026) -- please read!
 
-* [[Don't run intensive jobs on fomalhaut | Don't-run-intensive-jobs-on-Fomalhaut]]
+* [📢--Do-not-run-intensive-jobs-on-Fomalhaut]
 
 
 ## Getting started and important information
