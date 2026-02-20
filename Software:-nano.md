@@ -6,5 +6,5 @@ The Centos 7 default version of nano is 2.3, which is ancient and out of touch w
 
 To avoid overlap between the configuration of the default `nano/2.3` and `nano/8.7` from the module, we have set up `nano/8.7` to expect a user configuration file called `~/.nanorc_8.7` instead of the default `~/.nanorc`. If this file does not exist, you will get a warning when you `module load nano`. To make the warning go away, you can create a minimal (empty) `nanorc_8.7`.
 
-[>!TIP]
-[> A]
+> [!TIP]
+> Time spent learning the basics of vim may be a better investment than time spent becoming a super-expert in nano.
