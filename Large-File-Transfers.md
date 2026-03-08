@@ -48,7 +48,7 @@ The same principles apply:
 1. Log on to `s01` and issue all data-moving commands from that node;
 2. Use `rsync` whenever possible.
 
-In this case a suitable `rsync` command would be:
+In this case a suitable `rsync` command to move data *from* CICA *to* another machine would be:
 
 ```
 rsync -avz --partial --progress /data/someuser/files/./source  otheruser@server.far.away:/data/otheruser/dest 
