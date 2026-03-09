@@ -15,13 +15,23 @@ The principle is to *first* copy the data, using the `rsync` tool, and *then* de
 If you are not already familiar with rsync, *please* take some time to learn about it and practice before starting a long-running copy. 
 `rsync` is much, much better than `cp` or `scp`. File transfers with rsync can be stopped and resumed without having to start again from the beginning. Each file copied will be automatically `checksummed' to make sure it is identical to the original. There are many other advantages and options. 
 
-First, log on to the node `s01`. The only purpose of this node is to manage filesystem operations. Never run jobs on this node if they're not related to moving files around. The reason for using `s01` is that it is connected directly to the disks. Using any other node will result in your data doing an extra round-trip across the network for no good reason. 
+First, log on to one of the following nodes, depending on what you want to do:
 
-You probably want to start a `screen` session if the copy is going to take a long time.
+- `s01` for moving data around *inside* the cluster;
+- `d01` for moving data into our out of the cluster;
 
-`screen -S bigcopy`
+The only purpose of these nodes is to manage file transfer operations. Never run jobs on either node if they're not related to moving files around. 
 
-Then launch `rsync` with the `--no-compress` and `-WS` options, plus whatever other options you want. Usually you want `-a` and `--progress`.
+The node `s01` is connected directly to the disks. Using any other node for internal file transfers will be slower, because it will result in your data doing an extra round-trip across the network for no good reason. 
+
+The node `d01` has a dedicated network connection to the outside world.
+
+> [!TIP]
+> If the copy is going to take a long time, you probably want to start a `screen` session on fomalhaut first, then use that to connect to one of the data transfer nodes.
+
+To start screen: `screen -S bigcopy`
+
+Then connect to `s01` or `d01` to launch `rsync` with the `--no-compress` and `-WS` options, plus whatever other options you want. Usually you want `-a` and `--progress`.
 
 An example command:
 
@@ -36,7 +46,7 @@ Do not just copy this command blindly without taking the time to learn what it d
 > [!IMPORTANT]
 > If you are still learning `rsync`, practice with small transfers using the same paths first. It is very easy to get the `rsync` path specification wrong. In particular, a trailing slash on rsync paths is meaningful -- read the manual!
 
-While the files are copying, you can disconnect/close your `screen` session and reconnect to it later with `screen -dr bigcopy` (remember, it's running on `s01`).
+While the files are copying, you can disconnect/close your `screen` session and reconnect to it later with `screen -dr bigcopy`.
 
 > [!NOTE]
 > Within the cluster you can expect transfer speeds of around 120MB/s if the system is quiet. This is limited by the disk read/write speed, not the network.
