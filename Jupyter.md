@@ -2,7 +2,7 @@ Jupyter is a great way to work interactively with python on remote machines.
 
 There are two sets of instructions.
 
-Most users: 
+Most users: https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server
 
 Advanced users who have specific requirements: https://github.com/nthu-ioa/cluster/wiki/Jupyter-(Tunnel-Connections)
 
