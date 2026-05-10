@@ -9,7 +9,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 Recent announcements (Feb 2026) -- please read!
 
 > [!IMPORTANT]
-> The new [[https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server|JupyterHub sever]] is a great way to use Python Jupyter notebooks on the cluster, especially for beginners. If you don't know what it is already, you should check it out!
+> The new [[JupyterHub sever|https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server]] is a great way to use Python Jupyter notebooks on the cluster, especially for beginners. If you don't know what it is already, you should check it out!
 
 > [!IMPORTANT]
 > All users should know about this: [[📢 Don't run intensive jobs on fomalhaut|📢--Do-not-run-intensive-jobs-on-Fomalhaut]]
