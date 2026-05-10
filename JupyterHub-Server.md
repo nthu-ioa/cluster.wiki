@@ -4,12 +4,8 @@ We now offer a centralized Jupyterhub server hosted on the CICA cluster. This ca
 
 The new server is much easier to set up and access than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on the server (which is still possible, but only useful for advanced users). Everything works entirely through your browser. There is no need to open an SSH tunnel through your terminal. There is also no need to write and submit your own Slurm script.
 
-
-> [!IMPORTANT]
-> The Jupyterhub server is still under testing. Although it is ready to use, you may encounter occasional problems. The best place to report and discuss any problems, for now, is the Slack channel below. If you have any issues with the Jupyterhub server, you can always revert to the "old" way of doing things (see below).
-
 > [!TIP]
-> For announcements (e.g. when the server needs to be rebooted etc.) and discussion of issues during testing, please join this Slack: https://join.slack.com/t/cicausers/shared_invite/zt-3b41zlv1c-YZfNaqlmxwgD1nWgBBwF2A. The next-best way to report issues is through the CICA GitHub issues page (see [below](https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server#ask-a-question-not-on-this-list-or-report-a-problem-with-jupyterhub)).
+> For live announcements (e.g. when the server needs to be rebooted etc.) and discussion of issues during testing, please join this Slack channel: https://join.slack.com/t/cicausers/shared_invite/zt-3b41zlv1c-YZfNaqlmxwgD1nWgBBwF2A. The next-best way to report issues is through the CICA GitHub issues page (see [below](https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server#ask-a-question-not-on-this-list-or-report-a-problem-with-jupyterhub)).
 
 ## Getting started
 
