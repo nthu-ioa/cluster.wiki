@@ -1,3 +1,10 @@
+> [!WARNING]
+> These instructions are out of date for most users. We now have a much easier system for running JupyterLab
+> 
+> Plese see https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server
+>
+> The information below is now only relevant to advanced users.
+
 See also [[Juptyer Lab Tips|Jupyter-Lab-Tips]] and [[instructions for setting up SSH keys |https://github.com/nthu-ioa/cluster/wiki/SSH-Keys]]. You could also use Jupyternotebook with [[Visual Studio Code]].
 
 Jupyter is a good way to work interactively with python on remote machines. 
