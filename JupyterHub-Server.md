@@ -1,6 +1,10 @@
 # The CICA Jupyterhub Server
 
-We now offer a centralized Jupyterhub server hosted on the CICA cluster. This can be used for everyday plotting and data analysis. It is not intended for very heavy calculations (more than a day or two of compute on more than 16 cores).
+We now offer a centralized Jupyterhub server hosted on the CICA cluster:
+
+https://cica.astr.nthu.edu.tw/jupyter
+
+This can be used for everyday plotting and data analysis. It is not intended for very heavy calculations (more than a day or two of compute on more than 16 cores).
 
 The new server is much easier to set up and access than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on the server (which is still possible, but only useful for advanced users). Everything works entirely through your browser. There is no need to open an SSH tunnel through your terminal. There is also no need to write and submit your own Slurm script.
 
