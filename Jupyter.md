@@ -5,7 +5,8 @@
 >
 > The information below is now only relevant to advanced users.
 
-See also [[Juptyer Lab Tips|Jupyter-Lab-Tips]] and [[instructions for setting up SSH keys |https://github.com/nthu-ioa/cluster/wiki/SSH-Keys]]. You could also use Jupyternotebook with [[Visual Studio Code]].
+> [!TIP]
+> See also [[Juptyer Lab Tips|Jupyter-Lab-Tips]] and [[instructions for setting up SSH keys |https://github.com/nthu-ioa/cluster/wiki/SSH-Keys]]. You could also use Jupyternotebook with [[Visual Studio Code]].
 
 Jupyter is a good way to work interactively with python on remote machines. 
 
