@@ -23,8 +23,8 @@ This is why the login message says:
 We hope this is clear enough. Many users (especially new users)
 seem to miss it, or struggle with alternatives. Please ask if you are unsure!
 
-We hope the new jupyterhub server can help at least some users who are
-tempted to start jobs on fomalhaut. Please see here:
+We hope the new jupyterhub server can help at least some users who would otherwise be
+tempted to start jobs on fomalhaut. Please see here: https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server
 
 Here are a few more guidelines:
 
