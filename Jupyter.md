@@ -1,5 +1,5 @@
 > [!WARNING]
-> These instructions are out of date for most users. We now have a much easier system for running JupyterLab
+> These instructions are out of date for most users. We now have a much easier system for running JupyterLab!
 > 
 > Plese see https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server
 >
