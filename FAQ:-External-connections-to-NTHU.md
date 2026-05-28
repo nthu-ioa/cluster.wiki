@@ -9,7 +9,8 @@ As an alternative, NTHU has a secure VPN service that allows you to join the cam
  
 [See these instructions from Network Services](https://net.nthu.edu.tw/netsys/sslvpn:info) (and the [English version](https://net.nthu.edu.tw/netsys/en:sslvpn:info))
 
-Short version:
+### Short version (out of date but may still work, see update below)
+
 * Go to: https://nthu.twaren.net/dana-na/auth/url_default/welcome.cgi
 * Fill in your wifi account name and password (including `@wlan.nthu.edu.tw` as shown)
 * If you don't have the Pulse Secure VPN software, you will be prompted to install it.
@@ -22,7 +23,9 @@ Once connected, you should be able to `ssh` to local machines as if you were on 
 
 Pulse Secure is the default software and the only one that works with the webpage above, but you can probably make any general VPN software work with a bit more effort.
 
-Update: NTHU now recommend installing a VPN client (either Ivanti Secure Access or PulseSecure). This software is free to NTHU users but has to be obtained from the NCHC download site. See here: https://net.nthu.edu.tw/netsys/sslvpn:info (the NCHC password is just `nchc`).
+### Update
+
+NTHU now (2026) recommend installing a VPN client (either Ivanti Secure Access or PulseSecure). This software is free to NTHU users but has to be obtained from the NCHC download site. See here: https://net.nthu.edu.tw/netsys/sslvpn:info (the NCHC password is just `nchc`).
 
 Note that only some of the provided versions of either client have Linux software (they all have Mac and Windows). Here are links to folders with Linux versions (but feel free to explore the other folders...):
 
