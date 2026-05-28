@@ -1,7 +1,7 @@
 This page describes how to set up and connect to a jupyterhub server managed by SLURM on any CICA node.
 
 > [!WARNING]
-> These instructions are not suitable for most users. We now have a much easier system for running JupyterLab!
+> **These instructions are not suitable for most users**. We now have a **much easier** system for running JupyterLab! Please use it!
 > 
 > Plese see https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server
 >
