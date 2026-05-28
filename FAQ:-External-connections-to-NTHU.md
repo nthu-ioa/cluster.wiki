@@ -4,7 +4,7 @@ Since `fomalhaut` is accessible from the internet, you can use it as a gateway t
 
 As an alternative, NTHU has a secure VPN service that allows you to join the campus network from outside. 
 
-> [!INFO]  
+> [!INFORMATION]  
 > To use the VPN, you need to be registered for the campus wifi. You should have a username like b999999@wlan.nthu.edu.tw and an associated password (this is the same as the details you would use to connect to eduroam or the nthu-peap network, for example).
  
 [See these instructions from Network Services](https://net.nthu.edu.tw/netsys/sslvpn:info) (and the [English version](https://net.nthu.edu.tw/netsys/en:sslvpn:info))
