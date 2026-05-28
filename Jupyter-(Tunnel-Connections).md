@@ -3,7 +3,7 @@ This page describes how to set up and connect to a jupyterhub server managed by 
 > [!WARNING]
 > **These instructions are not suitable for most users**. We now have a **much easier** system for running JupyterLab! Please use it!
 > 
-> Plese see https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server
+> Please see https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server
 >
 > The information below is now only relevant to advanced users.
 
