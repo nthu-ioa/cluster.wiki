@@ -16,7 +16,7 @@ Welcome to the CICA cluster. CICA is a memory-intensive HPC cluster operated by 
 
  * New users: [[request an account and connect to the cluster for the first time|Cluster-Login--(First-Time)]]
  * Existing users: [[how to connect to the cluster|Cluster-Login]]
- * [[Description|Cluster-Specification]] of the specification and resources available on the cluster
+ * [[Description|Cluster-Specification]] of the resources available on the cluster (including hardware specifications)
  * [[Software|Cluster-Software]] installed on the cluster, and how to use it (Modules)
  * [[Where to put your files|Storage]]
  * [[User policy and best practice|User Policy and Best Practice]]
