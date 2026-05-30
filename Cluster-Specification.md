@@ -5,7 +5,7 @@ The CICA cluster is a memory-intensive system optimized for mid-scale research c
 ## Nodes
 
 * Head node `fomalhaut`: 2 Intel Xeon Silver 4110 CPUs, 16 cores, 200GB RAM.
-* JupyterHub node `a01`: 2 AMD Epyc 9555 CPUs, 128 cores, 730GB RAM, 7.2TB of SSD [scratch space](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space)
+* JupyterHub node `a01`: 2 AMD Epyc 9555 3.2Ghz CPUs, 128 cores, 730GB RAM, 7.2TB of SSD [scratch space](https://github.com/nthu-ioa/cluster/wiki/Scratch-Space)
 * Memory Nodes: 
   * `m01` (1536 GB RAM), `m02` (1536 GB RAM)
     * 2 Xeon Gold 6248 2.5GHz CPUs with hyperthreading: 80 logical cores (2x20 physical cores) per node
