@@ -6,7 +6,7 @@ https://cica.astr.nthu.edu.tw/jupyter
 
 This can be used for everyday plotting and data analysis. It is not intended for very heavy calculations (more than a day or two of compute on more than 16 cores).
 
-The new server is **much** easier to use than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on the server (which is still possible, but only useful for advanced users). Everything works entirely through your browser. There is no need to open an SSH tunnel through your terminal. There is also no need to write and submit your own Slurm script.
+The new server is **much** easier to use than [the previous recommended way](https://github.com/nthu-ioa/cluster/wiki/Jupyter) of running Jupyter notebooks on CICA (the old way is still possible, but only useful for advanced users). Everything works entirely through your browser. There is no need to open an SSH tunnel through your terminal. There is also no need to write and submit your own Slurm script.
 
 > [!TIP]
 > For live announcements (e.g. when the server needs to be rebooted etc.) and discussion of issues during testing, please join this Slack channel: https://join.slack.com/t/cicausers/shared_invite/zt-3b41zlv1c-YZfNaqlmxwgD1nWgBBwF2A. The next-best way to report issues is through the CICA GitHub issues page (see [below](https://github.com/nthu-ioa/cluster/wiki/JupyterHub-Server#ask-a-question-not-on-this-list-or-report-a-problem-with-jupyterhub)).
