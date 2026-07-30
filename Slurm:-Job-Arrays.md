@@ -14,7 +14,9 @@ Of course, you could also call `sbatch` as `sbatch --array=0-9`, rather than put
 
 `sbatch --array=88,99,888,999`
 
-Access the job ID and array index within other `sbatch` commands using wildcards. For example, to write a separate log file for each element of the array, give the logs unique names as follows:
+The magic of array jobs is that special environment variables (e.g. `SLURM_ARRAY_JOB_ID`, `SLURM_ARRAY_TASK_ID`) provide the index number of each job to the environment in which it executes. This means you can pass that unique index as an argument to your code. See https://slurm.schedmd.com/job_array.html for details, especially the section "Job ID and Environment Variables".
+
+You can also access the job ID and array index within other `sbatch` commands, using wildcards. For example, to write a separate log file for each element of the array, give the logs unique names as follows:
 ```
 #SBATCH -o job.%A.%a.out
 #SBATCH -e job.%A.%a.err
@@ -24,8 +26,6 @@ Access the job ID and array index within other `sbatch` commands using wildcards
 `%a` is the job array ID (index) number (different for each element).
 
 For the definitions of other wildcards, see "filename pattern" on this page: https://slurm.schedmd.com/sbatch.html.
-
-Environment variables (e.g. `SLURM_ARRAY_JOB_ID`, `SLURM_ARRAY_TASK_ID`) provide these numbers outside `sbatch`, so you can pass them, for example, as arguments to your code. See https://slurm.schedmd.com/job_array.html for details, especially the section "Job ID and Environment Variables".
 
 > [!WARNING]
 > Always start small -- test your job arrays by launching 2, 4, 8, 16 ... jobs first; don't just jump straight to launching 2000. Make sure the jobs aren't fighting with each other for resources, starting mutiple threads each, or overloading the filesystem network (in other words, check that each of your array job elements is well-behaved and doesn't run much slower than a single job). 
