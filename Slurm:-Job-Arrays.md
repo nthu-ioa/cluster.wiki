@@ -3,7 +3,7 @@ _(See the [[SLURM]] page for general information about the Slurm batch queue sys
 
 Slurm job arrays are useful for running many similar instances of a single program. Each instance has a unique 'index' that it can access through environment variables and wildcards in `sbatch` commands. 
 
-Grouping jobs into arrays is more efficient and easier to control than using your own loop to submit multiple individual instances of a jobscript. For example, you can easily cancel all the jobs at once.
+Grouping jobs into arrays is more efficient and easier to control than using your own loop to submit multiple individual instances of a jobscript. For example, you can cancel all the jobs at once.
 
 The basic syntax for a 10-element array job is:
  
