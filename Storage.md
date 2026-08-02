@@ -8,7 +8,8 @@ These directories are hosted on separate volumes:
 * `/data` is provided by a separate storage server node, `s01`.
 * `/lfs` is provided by a dedicated Lustre fileserver.
 
-> [!INFO]
+> [!TIP]
+>
 > Space on `/lfs` is not created automatically, but anyone who needs it is welcome to ask. Please ask either your supervisor or `cica_admin@phys.nthu.edu.tw`.
 
 > [!WARNING]
