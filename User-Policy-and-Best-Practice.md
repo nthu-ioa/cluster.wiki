@@ -32,14 +32,14 @@ Instead:
 
 ### Symbolic Links
 
-For convenience, many users like to create a symbolic link of the form `/cluster/home/me/data -> /data/me`. This is mostly harmless.
+For convenience, many users like to create a symbolic link of the form `/cluster/home/me/data -> /data/me`. This is a bad idea in principle, because it's very inefficient. However, in this form, it's mostly harmless.
 
 However, please avoid the following:
 
 * :stop_sign: Writing to your `/data` space *through* a symlink under `/home`, particularly from I/O-intensive batch jobs. This creates needless network traffic.
 
-* :stop_sign: Making symbolic links to *files*, especially files that you access with frequent heavy I/O through the symbolic link.
+* :stop_sign: Making symbolic links to *files*, especially files that you access with frequent heavy I/O through the symbolic link. In the worst case (e.g. where one of the ends of the link is on `\lfs` and the load is very heavy) this has been known to bring down the whole cluster and cause a huge mess of deadlocked IO that needs to be cleaned up with reboots. Just don't do it, please.
 
-* :stop_sign: Creating hidden *loops* of symbolic links, especially between `/home` and `/data`; for example linking `/home/me/myproject/data -> /data/me/myproject` and then `/data/me/myproject/scripts -> /home/me/myproject`. The worst loops, of course, *directly* connect symbolic links to each other (do not do that).
+* :stop_sign: Creating hidden *loops* of symbolic links, especially between `/home` and `/data`; for example linking `/home/me/myproject/data -> /data/me/myproject` and then `/data/me/myproject/scripts -> /home/me/myproject`. The worst loops, of course, *directly* connect symbolic links to each other (do not do that, the consequences can be very bad).
 
 **Suggestion**: rather than a symlink under `/home`, consider a shell alias to quickly `cd` to your data space, e.g. `alias cdd='cd /data/me'` and/or an environment variable such as `$DATA = /data/me`.
