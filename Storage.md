@@ -1,10 +1,15 @@
 Users have access storage space under the following paths:
 * `/cluster/home` (for code and other important small files with light, infrequent I/O);
-* `/data` (for large files and heavy I/O, like job output and log files). 
+* `/data` (for many small files or large files, and moderate I/O, including job output and logs). 
+* `/lfs/data` (for very large files and very high data rates)
 
 These directories are hosted on separate volumes:
 * `/cluster/home` is directly attached to our login node;
-* `/data` is provided by a separate storage server.
+* `/data` is provided by a separate storage server node, `s01`.
+* `/lfs` is provided by a dedicated Lustre fileserver.
+
+> [!INFO]
+> Space on `/lfs` is not created automatically, but anyone who needs it is welcome to ask. Please ask either your supervisor or `cica_admin@phys.nthu.edu.tw`.
 
 > [!WARNING]
 > **Never** write job output to `/cluster/home`!
