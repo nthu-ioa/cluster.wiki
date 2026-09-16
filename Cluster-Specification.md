@@ -42,6 +42,9 @@ The CICA cluster is a memory-intensive system optimized for mid-scale research c
     * 2 Xeon Gold 6248R 3.0GHz CPUs with hyperthreading: 96 logical cores (2x24 physical cores) per node
     * 8 GTX-3080 GPUs, 256 GB RAM
   * Total 156 physical cores, 1.2TB RAM
+* Multiuser Jupyter workstation:
+  * `a01`
+     * AMD EPYC  
 * Storage: 
   * `/cluster` (including home): 96TB RAID6 (6Gb/s Seagate IronWolf)
   * `/data`: 240TB RAID6 (6Gb/s Seagate IronWolf Pro)
